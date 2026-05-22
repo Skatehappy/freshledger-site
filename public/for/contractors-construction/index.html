@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Construction Contractors Accounting Software | FreshLedger Pro</title>
+<meta name="description" content="FreshLedger Pro: job costing, 1099-NEC for subs, and full MACRS equipment depreciation. $799 one-time Windows desktop accounting for contractors.">
+<link rel="canonical" href="https://freshledgerpro.com/for/contractors-construction/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Construction Contractors Accounting Software | FreshLedger Pro">
+<meta property="og:description" content="FreshLedger Pro: job costing, 1099-NEC for subs, and full MACRS equipment depreciation. $799 one-time Windows desktop accounting for contractors.">
+<meta property="og:url" content="https://freshledgerpro.com/for/contractors-construction/">
+<meta property="og:image" content="https://freshledgerpro.com/assets/freshledger-og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Construction Contractors Accounting Software | FreshLedger Pro">
+<meta name="twitter:description" content="FreshLedger Pro: job costing, 1099-NEC for subs, and full MACRS equipment depreciation. $799 one-time Windows desktop accounting for contractors.">
+<meta name="twitter:image" content="https://freshledgerpro.com/assets/freshledger-og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"FreshLedger Pro","applicationCategory":"FinanceApplication","operatingSystem":"Windows","offers":{"@type":"Offer","price":"799","priceCurrency":"USD","url":"https://payhip.com/b/xRgK4","availability":"https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can FreshLedger Pro handle AIA-style progress billing and retainage?","acceptedAnswer":{"@type":"Answer","text":"FreshLedger supports progress invoicing - you can invoice a percentage of contract value across multiple draws against the same job, and the system tracks contract value, billed-to-date, and remaining. Retainage can be handled by posting the retained portion to a separate Retainage Receivable account on each draw and releasing it on final billing. It does not produce the AIA G702/G703 forms in their exact published format; if your GC requires those specific forms, you'd fill them in separately using the numbers FreshLedger gives you on the job report."}},{"@type":"Question","name":"How does FreshLedger track labor cost per job, including payroll taxes and workers' comp?","acceptedAnswer":{"@type":"Answer","text":"When you run payroll, each employee's hours can be split across multiple jobs (classes). Gross wages allocate to the jobs proportionally, and you can configure burden rates - employer FICA, FUTA, SUTA, workers' comp, and benefits - to allocate alongside wages automatically. The result is a fully burdened labor cost on each job's P&L, not just gross pay. Workers' comp rates can be set by job class code, which matters if you have employees doing both office work and field work at different comp rates."}},{"@type":"Question","name":"What does the equipment depreciation module actually produce at tax time?","acceptedAnswer":{"@type":"Answer","text":"It produces a Form 4562-ready depreciation schedule listing each asset, its date in service, basis, MACRS class life, convention (half-year or mid-quarter), method (200% DB, 150% DB, or straight-line), prior accumulated depreciation, current-year depreciation, and Section 179 / bonus elections. Your CPA uses this directly to complete Form 4562 and the depreciation lines on Schedule C, Form 1065, or Form 1120-S. The schedule also tracks adjusted basis for when you eventually sell or trade the equipment, which matters for Section 1245 recapture."}},{"@type":"Question","name":"If I pay subs by check and by Zelle, will 1099-NEC tracking still be accurate?","acceptedAnswer":{"@type":"Answer","text":"Yes, as long as you enter every sub payment in FreshLedger - whether it's a printed check, a handwritten check coded into the system, or a Zelle transfer recorded as a bank withdrawal. Note that payments made via credit card or third-party networks like PayPal Business are reported by the processor on 1099-K and should be excluded from your 1099-NEC totals. FreshLedger lets you flag payment method per transaction so the year-end 1099-NEC report excludes card-network payments automatically."}},{"@type":"Question","name":"I have three jobs running and an office manager doing data entry. Can two of us use it at once?","acceptedAnswer":{"@type":"Answer","text":"No - the company file is single-user at a time. One person has it open in read/write mode; others would need to wait or use a read-only export. For most small contractors this isn't a real problem because data entry happens at the office in batches, but if you genuinely need two people in the file simultaneously every day, FreshLedger Pro isn't the right fit and you should look at a hosted or multi-user product. The free Accountant Edition does let your CPA work on a copy and merge changes back, which covers the most common second-user scenario."}}]}</script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#0A1628;line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:#3498DB;text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+.nav{background:#0A1628;color:#fff;padding:16px 0;position:sticky;top:0;z-index:50}
+.nav-inner{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{color:#fff;font-weight:800;font-size:18px;text-decoration:none}
+.brand:hover{text-decoration:none}
+.brand .pro{color:#1ABC9C}
+.nav-links{display:flex;gap:22px;flex-wrap:wrap;align-items:center}
+.nav-links a{color:#cdd5e0;font-size:14px;font-weight:500}
+.nav-links a:hover{color:#fff;text-decoration:none}
+.nav-buy{background:#1ABC9C;color:#0A1628;padding:8px 16px;border-radius:6px;font-weight:700;font-size:14px}
+.nav-buy:hover{background:#15a387;text-decoration:none;color:#0A1628}
+.hero{background:linear-gradient(180deg,#0A1628 0%,#142844 100%);color:#fff;padding:64px 0 56px}
+.hero h1{font-size:40px;line-height:1.15;margin:0 0 16px;font-weight:800;letter-spacing:-0.02em}
+.hero .lead{font-size:19px;color:#cdd5e0;margin:0 0 24px;max-width:760px}
+.pill{display:inline-block;background:rgba(26,188,156,.15);color:#1ABC9C;padding:6px 12px;border-radius:99px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:16px}
+.section{padding:48px 0}
+.section h2{font-size:28px;margin:0 0 18px;letter-spacing:-0.01em}
+.section h3{font-size:20px;margin:24px 0 10px}
+.section p{margin:0 0 14px}
+.prose{font-size:16.5px;line-height:1.7}
+.cta-block{background:#0A1628;color:#fff;padding:40px 0;margin:48px 0;border-radius:14px}
+.cta-block .wrap{display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+.cta-block h3{color:#fff;font-size:24px;margin:0}
+.cta-block .sub{color:#cdd5e0;font-size:15px;margin:0}
+.cta-btn{display:inline-block;background:#1ABC9C;color:#0A1628;padding:14px 28px;border-radius:8px;font-weight:800;font-size:17px;text-decoration:none;transition:background .15s}
+.cta-btn:hover{background:#15a387;text-decoration:none;color:#0A1628}
+.cta-note{color:#94a3b8;font-size:13px;margin-top:6px}
+.grid{display:grid;gap:16px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{background:#f6f8fb;border:1px solid #e3e8ef;border-radius:10px;padding:20px}
+.card h4{margin:0 0 8px;font-size:16px}
+.card p{margin:0;font-size:14.5px;color:#42526e}
+.faq-item{border-bottom:1px solid #e3e8ef;padding:18px 0}
+.faq-item:last-child{border-bottom:none}
+.faq-q{font-weight:700;font-size:16.5px;margin-bottom:8px;color:#0A1628}
+.faq-a{color:#42526e;font-size:15.5px}
+.tag-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.tag{background:#eef2f7;color:#0A1628;padding:5px 11px;border-radius:99px;font-size:12.5px;font-weight:600}
+.tradeoff{background:#fff7ed;border-left:4px solid #f59e0b;padding:18px 22px;border-radius:6px;margin:18px 0}
+.tradeoff h3{margin:0 0 8px;color:#92400e}
+.footer{background:#0A1628;color:#94a3b8;padding:40px 0 32px;margin-top:60px;font-size:14px}
+.footer a{color:#cdd5e0}
+.footer .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.footer h5{color:#fff;font-size:13px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 14px}
+.footer ul{list-style:none;padding:0;margin:0}
+.footer li{margin-bottom:6px}
+.footer .copy{margin-top:30px;padding-top:20px;border-top:1px solid #1f3358;text-align:center;font-size:13px}
+.cross-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+.cross-link{display:block;background:#f6f8fb;border:1px solid #e3e8ef;padding:10px 14px;border-radius:8px;color:#0A1628;font-weight:500;font-size:14.5px;transition:all .15s}
+.cross-link:hover{background:#0A1628;color:#fff;text-decoration:none;border-color:#0A1628}
+@media(max-width:720px){
+  .hero{padding:48px 0 40px}.hero h1{font-size:30px}.hero .lead{font-size:16.5px}
+  .section{padding:36px 0}.section h2{font-size:23px}
+  .grid-3,.grid-2,.cross-grid,.footer .cols{grid-template-columns:1fr}
+  .nav-links{font-size:13px;gap:14px}
+}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="wrap nav-inner">
+<a class="brand" href="/">📒 FreshLedger <span class="pro">Pro</span></a>
+<div class="nav-links">
+  <a href="/features/depreciation-schedule">Features</a>
+  <a href="/pricing">Pricing</a>
+  <a href="/accountants">For Accountants</a>
+  <a href="/about">About</a>
+  <a class="nav-buy" href="https://payhip.com/b/xRgK4">Buy $799</a>
+</div>
+</div></nav>
+<header class="hero"><div class="wrap">
+  <span class="pill">For Construction Contractors</span>
+  <h1>Accounting Software for Construction Contractors: Job Costing, 1099-NEC, and Equipment Depreciation in One Desktop App</h1>
+  <p class="lead">If you run a construction company, your books look nothing like a retail shop&#39;s. Every job is its own profit center. Material receipts pile up in the truck. You pay a rotating crew of subs who all need 1099-NECs in January. You buy a $42,000 skid steer and need to know whether to Section 179 the whole thing, take bonus depreciation, or spread it over seven years. And your CPA wants clean numbers, not a shoebox. FreshLedger Pro is a Windows desktop accounting system built for exactly this kind of business: a real double-entry general ledger with class-based job costing, integrated payroll with 1099-NEC support, and a full MACRS depreciation module including Section 179. It is a one-time $799 purchase, not a monthly subscription, and your CPA gets a free Accountant Edition so you can hand over a real company file at year-end instead of exporting reports.</p>
+  <p><a class="cta-btn" href="https://payhip.com/b/xRgK4">Buy FreshLedger Pro &mdash; $799</a></p>
+</div></header>
+
+<section class="section"><div class="wrap prose">
+  <h2>Why FreshLedger fits Construction Contractors</h2>
+  <p>Construction accounting is mostly about answering one question on every job: did we make money on this one? FreshLedger Pro is built around that question. Here&#39;s how the feature set maps to what a contractor actually does day to day.
+
+Job costing with class tracking. Every transaction - a material invoice, a sub payment, a payroll check, a fuel receipt - can be tagged to a job (class). Run a Profit &amp; Loss by Class and you see gross margin per job, not just for the company. You can split a single Home Depot receipt across three jobs on one bill entry.
+
+1099-NEC for subcontractors. Flag any vendor as 1099-eligible, enter their TIN and address once, and FreshLedger tracks year-to-date payments automatically. In January, print 1099-NECs and the 1096 transmittal on pre-printed forms, or generate the IRS e-file submission. The $600 threshold is enforced so you aren&#39;t filing forms you don&#39;t owe.
+
+Equipment depreciation with Section 179 and MACRS. The fixed-asset module handles 5-year (vehicles, computers), 7-year (most construction equipment), and 15-year (land improvements) MACRS classes with half-year and mid-quarter conventions per IRS Pub 946. You can elect Section 179 expensing up to the annual cap, layer bonus depreciation on top, and the system produces the depreciation schedule your CPA needs for Form 4562.
+
+Integrated payroll for W-2 crew. Run weekly payroll, allocate labor hours to jobs, and the labor cost flows into job costing automatically. Form 941 quarterly and Form 940 annual worksheets are generated from the same data, along with W-2s in January.
+
+Accountant Edition handoff. Your CPA installs the free Accountant Edition, opens your file directly, makes adjusting journal entries, and sends it back. No &quot;export to PDF and email me a backup&quot; loop.</p>
+</div></section>
+
+<section class="section"><div class="wrap prose">
+  <h2>How you'll actually use it</h2>
+  <p>Workflow 1: Bidding and tracking a kitchen remodel. You create a new Job (class) called &quot;Henderson - Kitchen Remodel&quot; with a $48,000 contract value. As work proceeds, you enter material bills from your lumber yard and tile supplier coded to that class. When your framing sub sends an invoice for $3,200, you enter it as a bill to a 1099-flagged vendor, coded to the same class. Your two W-2 carpenters log 60 hours each on this job during payroll entry, so their wages plus employer payroll taxes are allocated to the job automatically. At any point you run Profit &amp; Loss by Class, filter to Henderson, and see contract revenue, direct materials, sub labor, and burdened W-2 labor with a live gross margin.
+
+Workflow 2: Buying a used excavator in October. You purchase a $58,000 used Kubota excavator. In the Fixed Asset module you enter the asset, set MACRS 7-year class with half-year convention, and elect Section 179 for $58,000 (assuming you&#39;re under the annual cap and have enough taxable income). FreshLedger posts the depreciation journal entry, tracks the basis for future sale, and includes the asset on the Form 4562 worksheet your CPA pulls into the return. If the mid-quarter convention is triggered because more than 40% of your year&#39;s asset additions land in Q4, the software flags it and recalculates.
+
+Workflow 3: January 1099-NEC run. You open the 1099 Wizard, which lists every vendor flagged as 1099-eligible with their YTD non-employee compensation. Vendors under the $600 threshold are excluded automatically. Review the list, confirm TINs, then print recipient copies on pre-printed NEC forms and generate the IRS e-file. The 1096 summary prints from the same screen.</p>
+</div></section>
+
+<section class="section"><div class="wrap prose">
+  <h2>Industry-specific accounting handled</h2>
+  <p>A few accounting concepts matter more in construction than in most industries, and FreshLedger Pro is built around them.
+
+Job costing vs. project accounting. True job costing means every direct cost - material, sub labor, W-2 labor with burden, equipment time - hits a specific job in the general ledger, not a spreadsheet on the side. FreshLedger uses class tracking on every transaction line to accomplish this.
+
+Completed contract vs. percentage of completion. Smaller contractors (under the IRS gross receipts threshold, currently $30M averaged over three years) can use the completed contract method. Larger or long-duration jobs may require percentage of completion under IRC Section 460. FreshLedger supports either - you choose how to recognize revenue when you invoice or close the job.
+
+1099-NEC vs. 1099-MISC. Since 2020, non-employee compensation moved from 1099-MISC Box 7 to its own form, 1099-NEC. Rent paid to a landlord still goes on 1099-MISC. FreshLedger tracks both.
+
+Depreciation choices. Heavy equipment is generally 7-year MACRS property; pickup trucks over 6,000 lbs GVW are 5-year and may qualify for Section 179 with the SUV cap; trailers are 5-year. Land improvements (paving, fencing) are 15-year. The half-year convention applies unless mid-quarter is triggered. Section 179 has an annual dollar cap and a taxable-income limitation; bonus depreciation is phasing down (80% in 2023, 60% in 2024, 40% in 2025). FreshLedger applies the right rules per asset.</p>
+</div></section>
+
+<section class="section"><div class="wrap prose">
+  <h2>The pricing math for Construction Contractors</h2>
+  <p>FreshLedger Pro is $799 one-time. The optional payroll tax table update is $99/year and is only needed if you run payroll - it keeps federal withholding tables, Social Security wage base, and state tables current. If you don&#39;t run W-2 payroll (sub-only shop), you can skip the update entirely.
+
+Compare to a typical construction-focused SaaS package at roughly $90-$200/month plus per-user fees: a mid-tier subscription runs $1,500-$2,400 per year, every year. A three-truck contractor running FreshLedger with payroll updates spends $799 up front and $99/year after - roughly $1,200 over five years versus $7,500-$12,000 on subscription. Your CPA&#39;s Accountant Edition is free, so there&#39;s no add-on seat to budget for at tax time.</p>
+</div></section>
+
+<section class="section"><div class="wrap prose">
+  <div class="tradeoff">
+    <h3>Where FreshLedger is NOT the right fit</h3>
+    <p>FreshLedger Pro is not the right tool for every contractor. If you have a project manager in the field who needs to enter time and material from a phone on the jobsite, there is no native mobile app - field entry happens on paper or in a separate tool and gets keyed in at the office. If your bookkeeper and your office manager both need to be in the file at the same time, the single-user file lock will frustrate you. If you want bank transactions to flow in automatically every morning, FreshLedger does not have live bank feeds - you&#39;ll download a CSV, OFX, or QBO file from your bank&#39;s website and import it (typically a 10-minute weekly task). And it&#39;s Windows-only; Mac users run it in Parallels or a VM. Finally, it&#39;s real double-entry accounting, so the learning curve is steeper than an invoice-only app.</p>
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap"><div class="cta-block"><div class="wrap">
+<h3>Ready to own your books?</h3>
+<p class="sub">One-time-purchase accounting software with built-in payroll, full depreciation handling, and a free Accountant Edition for your CPA.</p>
+<a class="cta-btn" href="https://payhip.com/b/xRgK4">Buy FreshLedger Pro &mdash; $799</a>
+<p class="cta-note">One-time purchase. No subscription. Free Accountant Edition included.</p>
+</div></div></div></section>
+
+<section class="section"><div class="wrap">
+  <h2>Frequently asked questions</h2>
+  <div><div class="faq-item"><div class="faq-q">Can FreshLedger Pro handle AIA-style progress billing and retainage?</div><div class="faq-a">FreshLedger supports progress invoicing - you can invoice a percentage of contract value across multiple draws against the same job, and the system tracks contract value, billed-to-date, and remaining. Retainage can be handled by posting the retained portion to a separate Retainage Receivable account on each draw and releasing it on final billing. It does not produce the AIA G702/G703 forms in their exact published format; if your GC requires those specific forms, you&#39;d fill them in separately using the numbers FreshLedger gives you on the job report.</div></div><div class="faq-item"><div class="faq-q">How does FreshLedger track labor cost per job, including payroll taxes and workers&#39; comp?</div><div class="faq-a">When you run payroll, each employee&#39;s hours can be split across multiple jobs (classes). Gross wages allocate to the jobs proportionally, and you can configure burden rates - employer FICA, FUTA, SUTA, workers&#39; comp, and benefits - to allocate alongside wages automatically. The result is a fully burdened labor cost on each job&#39;s P&amp;L, not just gross pay. Workers&#39; comp rates can be set by job class code, which matters if you have employees doing both office work and field work at different comp rates.</div></div><div class="faq-item"><div class="faq-q">What does the equipment depreciation module actually produce at tax time?</div><div class="faq-a">It produces a Form 4562-ready depreciation schedule listing each asset, its date in service, basis, MACRS class life, convention (half-year or mid-quarter), method (200% DB, 150% DB, or straight-line), prior accumulated depreciation, current-year depreciation, and Section 179 / bonus elections. Your CPA uses this directly to complete Form 4562 and the depreciation lines on Schedule C, Form 1065, or Form 1120-S. The schedule also tracks adjusted basis for when you eventually sell or trade the equipment, which matters for Section 1245 recapture.</div></div><div class="faq-item"><div class="faq-q">If I pay subs by check and by Zelle, will 1099-NEC tracking still be accurate?</div><div class="faq-a">Yes, as long as you enter every sub payment in FreshLedger - whether it&#39;s a printed check, a handwritten check coded into the system, or a Zelle transfer recorded as a bank withdrawal. Note that payments made via credit card or third-party networks like PayPal Business are reported by the processor on 1099-K and should be excluded from your 1099-NEC totals. FreshLedger lets you flag payment method per transaction so the year-end 1099-NEC report excludes card-network payments automatically.</div></div><div class="faq-item"><div class="faq-q">I have three jobs running and an office manager doing data entry. Can two of us use it at once?</div><div class="faq-a">No - the company file is single-user at a time. One person has it open in read/write mode; others would need to wait or use a read-only export. For most small contractors this isn&#39;t a real problem because data entry happens at the office in batches, but if you genuinely need two people in the file simultaneously every day, FreshLedger Pro isn&#39;t the right fit and you should look at a hosted or multi-user product. The free Accountant Edition does let your CPA work on a copy and merge changes back, which covers the most common second-user scenario.</div></div></div>
+</div></section>
+
+<footer class="footer"><div class="wrap">
+<div class="cols">
+<div><h5>Product</h5><ul>
+<li><a href="/pricing">Pricing</a></li>
+<li><a href="/features/depreciation-schedule">Depreciation</a></li>
+<li><a href="/features/payroll-built-in">Payroll</a></li>
+<li><a href="/features/free-accountant-edition">Accountant Edition</a></li>
+<li><a href="/features/iif-csv-import">QuickBooks Import</a></li>
+</ul></div>
+<div><h5>Compare</h5><ul>
+<li><a href="/vs/quickbooks-online">vs QuickBooks Online</a></li>
+<li><a href="/vs/quickbooks-desktop">vs QuickBooks Desktop</a></li>
+<li><a href="/vs/xero">vs Xero</a></li>
+<li><a href="/vs/wave">vs Wave</a></li>
+<li><a href="/vs/sage-50">vs Sage 50</a></li>
+</ul></div>
+<div><h5>Company</h5><ul>
+<li><a href="/about">About</a></li>
+<li><a href="/accountants">For CPAs</a></li>
+<li><a href="mailto:support@buyappsonce.com">Support</a></li>
+<li><a href="https://payhip.com/b/xRgK4">Buy on Payhip</a></li>
+</ul></div>
+</div>
+<p class="copy">&copy; 2026 The Super Simple Software Company &middot; FreshLedger Pro is a one-time purchase. Optional payroll tax-table updates $99/year.</p>
+</div></footer>
+</body></html>

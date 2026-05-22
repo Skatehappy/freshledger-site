@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bank Reconciliation Software | FreshLedger Pro</title>
+<meta name="description" content="Reconcile bank accounts faster with FreshLedger Pro&#39;s smart auto-categorization, customizable rules, and clean manual matching for the edge cases.">
+<link rel="canonical" href="https://freshledgerpro.com/features/bank-reconciliation/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Bank Reconciliation Software | FreshLedger Pro">
+<meta property="og:description" content="Reconcile bank accounts faster with FreshLedger Pro&#39;s smart auto-categorization, customizable rules, and clean manual matching for the edge cases.">
+<meta property="og:url" content="https://freshledgerpro.com/features/bank-reconciliation/">
+<meta property="og:image" content="https://freshledgerpro.com/assets/freshledger-og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bank Reconciliation Software | FreshLedger Pro">
+<meta name="twitter:description" content="Reconcile bank accounts faster with FreshLedger Pro&#39;s smart auto-categorization, customizable rules, and clean manual matching for the edge cases.">
+<meta name="twitter:image" content="https://freshledgerpro.com/assets/freshledger-og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"FreshLedger Pro","applicationCategory":"FinanceApplication","operatingSystem":"Windows","offers":{"@type":"Offer","price":"799","priceCurrency":"USD","url":"https://payhip.com/b/xRgK4","availability":"https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can FreshLedger Pro connect directly to my bank like QuickBooks does?","acceptedAnswer":{"@type":"Answer","text":"No. FreshLedger Pro does not offer live bank feeds. You log into your bank's website, download a CSV, OFX, QFX, or QBO file for the period, and import it. This is a deliberate design choice - bank feeds break often, post duplicates after reconnects, and can silently change historical data. Manual import takes roughly a minute per account per month for most small businesses, and you always know exactly what came in. If real-time feeds are a hard requirement, QuickBooks Online or Xero will fit you better than FreshLedger Pro will."}},{"@type":"Question","name":"How customizable are the auto-categorization rules?","acceptedAnswer":{"@type":"Answer","text":"Rules combine conditions (payee contains, memo contains, amount equals, amount between, transaction type, bank account) with actions (assign one GL account, split across multiple GL accounts by percentage or fixed amount, assign a class or job code, flag as transfer between accounts, mark for review). Rules run in the order you set, and you can scope a rule to a single bank account or apply it globally. There is no limit on the number of rules. The engine is deterministic - it does not learn or change behavior on its own, which makes audit trails clean."}},{"@type":"Question","name":"What happens if I edit a transaction after the period is reconciled?","acceptedAnswer":{"@type":"Answer","text":"Reconciled transactions are locked against casual edits. To change one, you must explicitly unlock the reconciliation, which is logged. If an amount or date change affects a previously reconciled period, that reconciliation is flagged as broken on the Reconciliation History report so you know to re-verify the ending balance. This protects prior-period numbers that have already flowed into filed tax returns (Form 1120, 1120-S, 1065, or Schedule C) and prevents the silent restatement problem common in cloud tools."}},{"@type":"Question","name":"Can I split one bank transaction across multiple expense accounts?","acceptedAnswer":{"@type":"Answer","text":"Yes. Splits are first-class in both the rules engine and the manual matcher. A typical use case is a credit-card payment that covers fuel, meals, and office supplies in one withdrawal - you split the single bank line into three GL postings with the correct amounts. You can also build a rule that auto-splits a recurring transaction by fixed percentages, useful for things like a utility bill where a known share is personal-use add-back or a home-office allocation feeding Form 8829."}},{"@type":"Question","name":"Does FreshLedger Pro cost a monthly subscription?","acceptedAnswer":{"@type":"Answer","text":"No. FreshLedger Pro is a one-time purchase of $799 for the Windows desktop license. The only recurring cost is optional: $99 per year for updated payroll tax tables, which you only need if you run payroll in FreshLedger Pro and want current federal and state withholding tables, current Form 941 line references, and current W-2 and 1099-NEC layouts. If you don't run payroll, you never need the annual update. Reconciliation, rules, and core accounting features keep working on the version you bought without any subscription."}}]}</script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#0A1628;line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:#3498DB;text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+.nav{background:#0A1628;color:#fff;padding:16px 0;position:sticky;top:0;z-index:50}
+.nav-inner{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{color:#fff;font-weight:800;font-size:18px;text-decoration:none}
+.brand:hover{text-decoration:none}
+.brand .pro{color:#1ABC9C}
+.nav-links{display:flex;gap:22px;flex-wrap:wrap;align-items:center}
+.nav-links a{color:#cdd5e0;font-size:14px;font-weight:500}
+.nav-links a:hover{color:#fff;text-decoration:none}
+.nav-buy{background:#1ABC9C;color:#0A1628;padding:8px 16px;border-radius:6px;font-weight:700;font-size:14px}
+.nav-buy:hover{background:#15a387;text-decoration:none;color:#0A1628}
+.hero{background:linear-gradient(180deg,#0A1628 0%,#142844 100%);color:#fff;padding:64px 0 56px}
+.hero h1{font-size:40px;line-height:1.15;margin:0 0 16px;font-weight:800;letter-spacing:-0.02em}
+.hero .lead{font-size:19px;color:#cdd5e0;margin:0 0 24px;max-width:760px}
+.pill{display:inline-block;background:rgba(26,188,156,.15);color:#1ABC9C;padding:6px 12px;border-radius:99px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:16px}
+.section{padding:48px 0}
+.section h2{font-size:28px;margin:0 0 18px;letter-spacing:-0.01em}
+.section h3{font-size:20px;margin:24px 0 10px}
+.section p{margin:0 0 14px}
+.prose{font-size:16.5px;line-height:1.7}
+.cta-block{background:#0A1628;color:#fff;padding:40px 0;margin:48px 0;border-radius:14px}
+.cta-block .wrap{display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+.cta-block h3{color:#fff;font-size:24px;margin:0}
+.cta-block .sub{color:#cdd5e0;font-size:15px;margin:0}
+.cta-btn{display:inline-block;background:#1ABC9C;color:#0A1628;padding:14px 28px;border-radius:8px;font-weight:800;font-size:17px;text-decoration:none;transition:background .15s}
+.cta-btn:hover{background:#15a387;text-decoration:none;color:#0A1628}
+.cta-note{color:#94a3b8;font-size:13px;margin-top:6px}
+.grid{display:grid;gap:16px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{background:#f6f8fb;border:1px solid #e3e8ef;border-radius:10px;padding:20px}
+.card h4{margin:0 0 8px;font-size:16px}
+.card p{margin:0;font-size:14.5px;color:#42526e}
+.faq-item{border-bottom:1px solid #e3e8ef;padding:18px 0}
+.faq-item:last-child{border-bottom:none}
+.faq-q{font-weight:700;font-size:16.5px;margin-bottom:8px;color:#0A1628}
+.faq-a{color:#42526e;font-size:15.5px}
+.tag-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.tag{background:#eef2f7;color:#0A1628;padding:5px 11px;border-radius:99px;font-size:12.5px;font-weight:600}
+.tradeoff{background:#fff7ed;border-left:4px solid #f59e0b;padding:18px 22px;border-radius:6px;margin:18px 0}
+.tradeoff h3{margin:0 0 8px;color:#92400e}
+.footer{background:#0A1628;color:#94a3b8;padding:40px 0 32px;margin-top:60px;font-size:14px}
+.footer a{color:#cdd5e0}
+.footer .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.footer h5{color:#fff;font-size:13px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 14px}
+.footer ul{list-style:none;padding:0;margin:0}
+.footer li{margin-bottom:6px}
+.footer .copy{margin-top:30px;padding-top:20px;border-top:1px solid #1f3358;text-align:center;font-size:13px}
+.cross-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+.cross-link{display:block;background:#f6f8fb;border:1px solid #e3e8ef;padding:10px 14px;border-radius:8px;color:#0A1628;font-weight:500;font-size:14.5px;transition:all .15s}
+.cross-link:hover{background:#0A1628;color:#fff;text-decoration:none;border-color:#0A1628}
+@media(max-width:720px){
+  .hero{padding:48px 0 40px}.hero h1{font-size:30px}.hero .lead{font-size:16.5px}
+  .section{padding:36px 0}.section h2{font-size:23px}
+  .grid-3,.grid-2,.cross-grid,.footer .cols{grid-template-columns:1fr}
+  .nav-links{font-size:13px;gap:14px}
+}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="wrap nav-inner">
+<a class="brand" href="/">📒 FreshLedger <span class="pro">Pro</span></a>
+<div class="nav-links">
+  <a href="/features/depreciation-schedule">Features</a>
+  <a href="/pricing">Pricing</a>
+  <a href="/accountants">For Accountants</a>
+  <a href="/about">About</a>
+  <a class="nav-buy" href="https://payhip.com/b/xRgK4">Buy $799</a>
+</div>
+</div></nav>
+<header class="hero"><div class="wrap">
+  <span class="pill">Feature</span>
+  <h1>Bank Reconciliation in FreshLedger Pro</h1>
+  <p class="lead">Bank reconciliation is where most small-business books go wrong - duplicate entries, missed deposits, and category drift that nobody catches until tax time. FreshLedger Pro&#39;s Bank Reconciliation module imports your transactions from a CSV, OFX, QFX, or QBO file downloaded from your bank, then applies your rules to auto-categorize each line into the right ledger account. What the rules can&#39;t decide, you match by hand in a clean two-pane view: bank transactions on the left, your general ledger on the right. The result is a real reconciled period - opening balance, cleared items, outstanding checks and deposits, and an ending balance that ties to your bank statement to the penny. If you&#39;ve ever spent a Saturday hunting a $3.47 discrepancy in QuickBooks, you&#39;ll appreciate how directly this works. No bank feed surprises, no silent re-categorizations, no auto-syncing transactions you didn&#39;t approve.</p>
+  <p><a class="cta-btn" href="https://payhip.com/b/xRgK4">Buy FreshLedger Pro &mdash; $799</a></p>
+</div></header>
+
+<section class="section"><div class="wrap prose">
+  <h2>How it works</h2>
+  <p>The workflow has five concrete steps. First, download a transaction file from your bank&#39;s website - FreshLedger Pro accepts CSV, OFX, QFX, and QBO formats, which covers essentially every U.S. bank and credit union. There is no automatic bank feed; you control when and what gets imported, which also means no surprise duplicate transactions when a feed reconnects. Second, on import, the rules engine runs each line through your rule list in order. A rule is a simple condition (payee contains, amount equals, amount between, memo contains, or transaction type) plus an action (assign to GL account, split across accounts by percentage or fixed amount, assign a class or job, mark as transfer). Rules can be account-specific or global. Third, anything the rules categorize with high confidence drops into a Proposed batch; anything ambiguous lands in an Unmatched queue. You review the Proposed batch in a single grid - approve all, edit inline, or kick items back to Unmatched. Fourth, for unmatched items, the manual matcher shows likely candidates from open invoices, bills, and uncleared journal entries based on amount and date proximity. You click to match, or you create a new entry on the spot - a deposit, an expense, a transfer between accounts, or a split transaction across multiple GL accounts (useful for credit-card payments that cover several expense categories, or for owner draws mixed with reimbursable expenses). Fifth, you run Reconcile: enter the statement ending balance and statement date, check off cleared items, and FreshLedger Pro shows the running difference. When the difference hits zero, you post the reconciliation, which locks those cleared transactions against accidental edits. A reconciliation report prints with cleared totals, outstanding checks list, outstanding deposits list, and a beginning-to-ending balance proof. If a prior-period transaction is later edited, the affected reconciliation is flagged so you know to re-verify.</p>
+</div></section>
+
+<section class="section"><div class="wrap prose">
+  <h2>Why it matters</h2>
+  <p>Bank reconciliation isn&#39;t optional bookkeeping hygiene - it&#39;s the control that makes every other number in your books trustworthy. Your Schedule C gross receipts, your Form 1120-S distributions, your Form 941 wage totals, and your sales tax remittances all roll up from the general ledger. If the GL doesn&#39;t tie to the bank, none of those filings are defensible in an audit. The IRS expects taxpayers to maintain books and records sufficient to substantiate income and deductions (IRC Section 6001 and the regulations under it), and in practice the first thing an examiner asks for is bank statements alongside the GL. A clean monthly reconciliation produces exactly that evidence trail. Auto-categorization matters because consistency matters: the same vendor should hit the same expense account every time, so your Schedule C line 22 (supplies), line 24a (travel), and line 24b (meals - still 50% deductible for most meals under current rules) reflect real category totals rather than guesses. Rules also prevent the classic mistake of expensing a fixed-asset purchase that should have been capitalized and depreciated under MACRS - if your rule routes purchases from a specific vendor (say, an equipment dealer) to a Fixed Assets account rather than Supplies Expense, you catch it at import instead of at year-end. Finally, locking reconciled periods protects prior-year tax returns from silent restatement, which is the failure mode behind most amended-return nightmares.</p>
+</div></section>
+
+<section class="section"><div class="wrap prose">
+  <h2>Compared to other accounting software</h2>
+  <p>QuickBooks Online relies heavily on its bank feed and a machine-learning categorizer that improves with use, but rule customization is shallow - rules trigger on description, amount, or bank text, and split rules are limited. QBO&#39;s auto-add behavior has also been known to post transactions before you&#39;ve reviewed them, which creates cleanup work. QuickBooks Desktop has stronger rules and a more transparent reconciliation window similar to FreshLedger Pro&#39;s, but Intuit is sunsetting Desktop subscriptions for new U.S. users and pushing everyone to QBO. Xero has clean bank-rule UX and good split support, but you&#39;re paying a monthly subscription indefinitely, and Xero&#39;s bank feeds in the U.S. have historically been less reliable than in other markets. Wave is free but limited - rules are basic, and there&#39;s no concept of locking a reconciled period, so prior months can drift. FreshLedger Pro&#39;s trade-off is explicit: you give up automatic bank feeds, and in exchange you get unlimited, ordered, condition-rich rules (including multi-line splits and class/job assignment), a desktop reconciliation flow that locks closed periods, and a one-time $799 license instead of a perpetual subscription. If your bank&#39;s website lets you download an OFX or QBO file, the manual import takes about ninety seconds per account per month.</p>
+</div></section>
+
+<section class="section"><div class="wrap prose">
+  <div class="tradeoff">
+    <h3>Honest limitations</h3>
+    <p>Honest list: FreshLedger Pro does not connect to bank feeds - you import files manually each period. It is Windows-only; macOS users run it in Parallels, VMware Fusion, or UTM. The company file is single-user at a time, so two people cannot reconcile different accounts in the same file simultaneously over a network. The rules engine does not use machine learning - it does exactly what your written rules say, no more and no less, which is a feature for auditability but means you build your rule list yourself. Foreign-currency bank accounts are supported for import but FX gain/loss journal entries on reconciliation are not automated; you post those manually. There is no mobile receipt-capture app that feeds transactions into reconciliation.</p>
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap"><div class="cta-block"><div class="wrap">
+<h3>Ready to own your books?</h3>
+<p class="sub">One-time-purchase accounting software with built-in payroll, full depreciation handling, and a free Accountant Edition for your CPA.</p>
+<a class="cta-btn" href="https://payhip.com/b/xRgK4">Buy FreshLedger Pro &mdash; $799</a>
+<p class="cta-note">One-time purchase. No subscription. Free Accountant Edition included.</p>
+</div></div></div></section>
+
+<section class="section"><div class="wrap">
+  <h2>Frequently asked questions</h2>
+  <div><div class="faq-item"><div class="faq-q">Can FreshLedger Pro connect directly to my bank like QuickBooks does?</div><div class="faq-a">No. FreshLedger Pro does not offer live bank feeds. You log into your bank&#39;s website, download a CSV, OFX, QFX, or QBO file for the period, and import it. This is a deliberate design choice - bank feeds break often, post duplicates after reconnects, and can silently change historical data. Manual import takes roughly a minute per account per month for most small businesses, and you always know exactly what came in. If real-time feeds are a hard requirement, QuickBooks Online or Xero will fit you better than FreshLedger Pro will.</div></div><div class="faq-item"><div class="faq-q">How customizable are the auto-categorization rules?</div><div class="faq-a">Rules combine conditions (payee contains, memo contains, amount equals, amount between, transaction type, bank account) with actions (assign one GL account, split across multiple GL accounts by percentage or fixed amount, assign a class or job code, flag as transfer between accounts, mark for review). Rules run in the order you set, and you can scope a rule to a single bank account or apply it globally. There is no limit on the number of rules. The engine is deterministic - it does not learn or change behavior on its own, which makes audit trails clean.</div></div><div class="faq-item"><div class="faq-q">What happens if I edit a transaction after the period is reconciled?</div><div class="faq-a">Reconciled transactions are locked against casual edits. To change one, you must explicitly unlock the reconciliation, which is logged. If an amount or date change affects a previously reconciled period, that reconciliation is flagged as broken on the Reconciliation History report so you know to re-verify the ending balance. This protects prior-period numbers that have already flowed into filed tax returns (Form 1120, 1120-S, 1065, or Schedule C) and prevents the silent restatement problem common in cloud tools.</div></div><div class="faq-item"><div class="faq-q">Can I split one bank transaction across multiple expense accounts?</div><div class="faq-a">Yes. Splits are first-class in both the rules engine and the manual matcher. A typical use case is a credit-card payment that covers fuel, meals, and office supplies in one withdrawal - you split the single bank line into three GL postings with the correct amounts. You can also build a rule that auto-splits a recurring transaction by fixed percentages, useful for things like a utility bill where a known share is personal-use add-back or a home-office allocation feeding Form 8829.</div></div><div class="faq-item"><div class="faq-q">Does FreshLedger Pro cost a monthly subscription?</div><div class="faq-a">No. FreshLedger Pro is a one-time purchase of $799 for the Windows desktop license. The only recurring cost is optional: $99 per year for updated payroll tax tables, which you only need if you run payroll in FreshLedger Pro and want current federal and state withholding tables, current Form 941 line references, and current W-2 and 1099-NEC layouts. If you don&#39;t run payroll, you never need the annual update. Reconciliation, rules, and core accounting features keep working on the version you bought without any subscription.</div></div></div>
+</div></section>
+
+<footer class="footer"><div class="wrap">
+<div class="cols">
+<div><h5>Product</h5><ul>
+<li><a href="/pricing">Pricing</a></li>
+<li><a href="/features/depreciation-schedule">Depreciation</a></li>
+<li><a href="/features/payroll-built-in">Payroll</a></li>
+<li><a href="/features/free-accountant-edition">Accountant Edition</a></li>
+<li><a href="/features/iif-csv-import">QuickBooks Import</a></li>
+</ul></div>
+<div><h5>Compare</h5><ul>
+<li><a href="/vs/quickbooks-online">vs QuickBooks Online</a></li>
+<li><a href="/vs/quickbooks-desktop">vs QuickBooks Desktop</a></li>
+<li><a href="/vs/xero">vs Xero</a></li>
+<li><a href="/vs/wave">vs Wave</a></li>
+<li><a href="/vs/sage-50">vs Sage 50</a></li>
+</ul></div>
+<div><h5>Company</h5><ul>
+<li><a href="/about">About</a></li>
+<li><a href="/accountants">For CPAs</a></li>
+<li><a href="mailto:support@buyappsonce.com">Support</a></li>
+<li><a href="https://payhip.com/b/xRgK4">Buy on Payhip</a></li>
+</ul></div>
+</div>
+<p class="copy">&copy; 2026 The Super Simple Software Company &middot; FreshLedger Pro is a one-time purchase. Optional payroll tax-table updates $99/year.</p>
+</div></footer>
+</body></html>

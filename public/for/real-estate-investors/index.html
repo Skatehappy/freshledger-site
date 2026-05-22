@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accounting Software for Real Estate Investors | FreshLedger</title>
+<meta name="description" content="FreshLedger Pro tracks property-level P&amp;L, MACRS depreciation (27.5-yr and 39-yr), and rental expenses. $799 one-time. Free CPA edition included.">
+<link rel="canonical" href="https://freshledgerpro.com/for/real-estate-investors/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Accounting Software for Real Estate Investors | FreshLedger">
+<meta property="og:description" content="FreshLedger Pro tracks property-level P&amp;L, MACRS depreciation (27.5-yr and 39-yr), and rental expenses. $799 one-time. Free CPA edition included.">
+<meta property="og:url" content="https://freshledgerpro.com/for/real-estate-investors/">
+<meta property="og:image" content="https://freshledgerpro.com/assets/freshledger-og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Accounting Software for Real Estate Investors | FreshLedger">
+<meta name="twitter:description" content="FreshLedger Pro tracks property-level P&amp;L, MACRS depreciation (27.5-yr and 39-yr), and rental expenses. $799 one-time. Free CPA edition included.">
+<meta name="twitter:image" content="https://freshledgerpro.com/assets/freshledger-og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"FreshLedger Pro","applicationCategory":"FinanceApplication","operatingSystem":"Windows","offers":{"@type":"Offer","price":"799","priceCurrency":"USD","url":"https://payhip.com/b/xRgK4","availability":"https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can FreshLedger handle a 1031 like-kind exchange?","acceptedAnswer":{"@type":"Answer","text":"It can record the accounting side of a 1031 exchange - retiring the relinquished property's asset record, setting up the replacement property with the correct carryover basis, and continuing depreciation on the carryover portion while starting a new schedule on any excess basis (boot). The software does not prepare Form 8824; your CPA does that. But the fixed-asset module supports the basis adjustments and split depreciation schedules that a properly structured 1031 produces, and the Accountant Edition lets your CPA post the exchange entries directly into your file."}},{"@type":"Question","name":"How do I handle mortgage payments correctly?","acceptedAnswer":{"@type":"Answer","text":"Set up a memorized split transaction. Each monthly payment is split between mortgage interest expense (deductible on Schedule E), principal reduction against the mortgage liability account (balance sheet, not deductible), escrow for property taxes and insurance (booked to an escrow asset account, then expensed when the escrow agent actually pays the bill), and any PMI. At year-end your lender's Form 1098 should match your interest expense account exactly. If it doesn't, you have a coding error to find before your CPA does."}},{"@type":"Question","name":"What if I have an LLC for each property?","acceptedAnswer":{"@type":"Answer","text":"You have two reasonable options. Run one FreshLedger company file per LLC, which gives true legal separation and clean separate balance sheets - appropriate if each LLC files its own return or has outside partners. Or run a single file with each property as a class if all LLCs are disregarded entities flowing to the same 1040 Schedule E. The class approach is simpler operationally; the separate-file approach is cleaner legally. Most single-member-LLC landlords use classes. Talk to your CPA before deciding."}},{"@type":"Question","name":"Does it calculate depreciation recapture when I sell?","acceptedAnswer":{"@type":"Answer","text":"The fixed-asset module tracks accumulated depreciation per asset throughout the holding period, so when you sell you have the exact accumulated depreciation figure needed for the Section 1250 unrecaptured gain calculation (taxed at up to 25%) and any Section 1245 recapture on personal property components. FreshLedger produces the numbers; your CPA computes the actual tax on Form 4797 and Schedule D. Disposing of an asset in the software properly closes out the asset record and books the gain or loss to your books."}},{"@type":"Question","name":"Can my CPA really use the free Accountant Edition, or is it crippled?","acceptedAnswer":{"@type":"Answer","text":"It's a full copy with the accountant-specific features turned on: adjusting journal entries flagged as such, reclassification tools, trial balance with prior-year comparison, and the ability to open a client file, post entries, and send it back. It's free for the CPA, with no seat limit on how many client files they open. The catch is it's also Windows desktop - your CPA needs a Windows machine or a VM. Most accounting firms still have Windows in the office for exactly this reason; tax software is overwhelmingly Windows-based."}}]}</script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#0A1628;line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:#3498DB;text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+.nav{background:#0A1628;color:#fff;padding:16px 0;position:sticky;top:0;z-index:50}
+.nav-inner{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{color:#fff;font-weight:800;font-size:18px;text-decoration:none}
+.brand:hover{text-decoration:none}
+.brand .pro{color:#1ABC9C}
+.nav-links{display:flex;gap:22px;flex-wrap:wrap;align-items:center}
+.nav-links a{color:#cdd5e0;font-size:14px;font-weight:500}
+.nav-links a:hover{color:#fff;text-decoration:none}
+.nav-buy{background:#1ABC9C;color:#0A1628;padding:8px 16px;border-radius:6px;font-weight:700;font-size:14px}
+.nav-buy:hover{background:#15a387;text-decoration:none;color:#0A1628}
+.hero{background:linear-gradient(180deg,#0A1628 0%,#142844 100%);color:#fff;padding:64px 0 56px}
+.hero h1{font-size:40px;line-height:1.15;margin:0 0 16px;font-weight:800;letter-spacing:-0.02em}
+.hero .lead{font-size:19px;color:#cdd5e0;margin:0 0 24px;max-width:760px}
+.pill{display:inline-block;background:rgba(26,188,156,.15);color:#1ABC9C;padding:6px 12px;border-radius:99px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:16px}
+.section{padding:48px 0}
+.section h2{font-size:28px;margin:0 0 18px;letter-spacing:-0.01em}
+.section h3{font-size:20px;margin:24px 0 10px}
+.section p{margin:0 0 14px}
+.prose{font-size:16.5px;line-height:1.7}
+.cta-block{background:#0A1628;color:#fff;padding:40px 0;margin:48px 0;border-radius:14px}
+.cta-block .wrap{display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+.cta-block h3{color:#fff;font-size:24px;margin:0}
+.cta-block .sub{color:#cdd5e0;font-size:15px;margin:0}
+.cta-btn{display:inline-block;background:#1ABC9C;color:#0A1628;padding:14px 28px;border-radius:8px;font-weight:800;font-size:17px;text-decoration:none;transition:background .15s}
+.cta-btn:hover{background:#15a387;text-decoration:none;color:#0A1628}
+.cta-note{color:#94a3b8;font-size:13px;margin-top:6px}
+.grid{display:grid;gap:16px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{background:#f6f8fb;border:1px solid #e3e8ef;border-radius:10px;padding:20px}
+.card h4{margin:0 0 8px;font-size:16px}
+.card p{margin:0;font-size:14.5px;color:#42526e}
+.faq-item{border-bottom:1px solid #e3e8ef;padding:18px 0}
+.faq-item:last-child{border-bottom:none}
+.faq-q{font-weight:700;font-size:16.5px;margin-bottom:8px;color:#0A1628}
+.faq-a{color:#42526e;font-size:15.5px}
+.tag-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.tag{background:#eef2f7;color:#0A1628;padding:5px 11px;border-radius:99px;font-size:12.5px;font-weight:600}
+.tradeoff{background:#fff7ed;border-left:4px solid #f59e0b;padding:18px 22px;border-radius:6px;margin:18px 0}
+.tradeoff h3{margin:0 0 8px;color:#92400e}
+.footer{background:#0A1628;color:#94a3b8;padding:40px 0 32px;margin-top:60px;font-size:14px}
+.footer a{color:#cdd5e0}
+.footer .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.footer h5{color:#fff;font-size:13px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 14px}
+.footer ul{list-style:none;padding:0;margin:0}
+.footer li{margin-bottom:6px}
+.footer .copy{margin-top:30px;padding-top:20px;border-top:1px solid #1f3358;text-align:center;font-size:13px}
+.cross-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+.cross-link{display:block;background:#f6f8fb;border:1px solid #e3e8ef;padding:10px 14px;border-radius:8px;color:#0A1628;font-weight:500;font-size:14.5px;transition:all .15s}
+.cross-link:hover{background:#0A1628;color:#fff;text-decoration:none;border-color:#0A1628}
+@media(max-width:720px){
+  .hero{padding:48px 0 40px}.hero h1{font-size:30px}.hero .lead{font-size:16.5px}
+  .section{padding:36px 0}.section h2{font-size:23px}
+  .grid-3,.grid-2,.cross-grid,.footer .cols{grid-template-columns:1fr}
+  .nav-links{font-size:13px;gap:14px}
+}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="wrap nav-inner">
+<a class="brand" href="/">📒 FreshLedger <span class="pro">Pro</span></a>
+<div class="nav-links">
+  <a href="/features/depreciation-schedule">Features</a>
+  <a href="/pricing">Pricing</a>
+  <a href="/accountants">For Accountants</a>
+  <a href="/about">About</a>
+  <a class="nav-buy" href="https://payhip.com/b/xRgK4">Buy $799</a>
+</div>
+</div></nav>
+<header class="hero"><div class="wrap">
+  <span class="pill">For Real Estate Investors</span>
+  <h1>Accounting Software for Real Estate Investors: Property-Level P&amp;L and MACRS Depreciation That Actually Works</h1>
+  <p class="lead">If you own rental property, your bookkeeping problem isn&#39;t really bookkeeping - it&#39;s allocation. Every roof repair, every property-tax bill, every mortgage interest payment has to land against a specific building, not get dumped into a generic &#39;Repairs&#39; bucket. At tax time your CPA wants a clean Schedule E per property, with depreciation schedules that tie back to original basis, in-service date, and the correct MACRS recovery period. Most subscription accounting tools either ignore depreciation entirely or hand you a single lump number. FreshLedger Pro is built around a real double-entry general ledger with per-property classes, full MACRS depreciation (including 27.5-year residential and 39-year nonresidential real property), and a free Accountant Edition you hand to your CPA in January. You buy it once for $799 and run it on your own Windows machine - no per-property fees, no per-user fees, no annual subscription that creeps up every renewal.</p>
+  <p><a class="cta-btn" href="https://payhip.com/b/xRgK4">Buy FreshLedger Pro &mdash; $799</a></p>
+</div></header>
+
+<section class="section"><div class="wrap prose">
+  <h2>Why FreshLedger fits Real Estate Investors</h2>
+  <p>Four capabilities matter most for landlords and small real estate investors, and FreshLedger Pro maps to each one directly.
+
+First, property-level P&amp;L through classes. Every rental address gets its own class code. When you enter a $4,200 HVAC replacement, you tag it to &#39;212 Maple St&#39; and it flows into that property&#39;s income statement only. Run a P&amp;L by class at year-end and you have the per-property numbers your CPA needs to fill out one Schedule E column per property. No spreadsheet reconciliation.
+
+Second, real MACRS depreciation. The fixed-asset module supports 5-year (appliances, carpet), 7-year (office furniture), 15-year (land improvements like fencing and parking lots), 27.5-year residential rental, and 39-year nonresidential real property. It applies the correct convention - half-year, mid-quarter, or mid-month for real property - based on in-service date. Section 179 elections and bonus depreciation are supported on qualifying assets.
+
+Third, expense categorization that mirrors Schedule E. Default chart-of-accounts templates include the categories the IRS actually asks for: advertising, auto and travel, cleaning and maintenance, commissions, insurance, legal and professional fees, management fees, mortgage interest paid to banks, repairs, supplies, taxes, utilities, depreciation. You can post directly into accounts that line up with the form.
+
+Fourth, the free Accountant Edition. In January you export a portable company file and your CPA opens it in their own free copy of FreshLedger. They post adjusting journal entries - reclassify a capital improvement you mistakenly expensed, true up depreciation, book a 1031-exchange basis adjustment - and send the file back. No screen-share sessions, no read-only PDF exports, no paying for an extra seat.
+
+Fifth, 1099-NEC tracking for contractors. Tag your plumber, your property manager, your handyman as 1099 vendors and the year-end report tells you exactly who crossed the $600 threshold.</p>
+</div></section>
+
+<section class="section"><div class="wrap prose">
+  <h2>How you'll actually use it</h2>
+  <p>Workflow one: bringing a new rental into service. You close on a duplex for $310,000 on June 15. In FreshLedger you create the property as a class, then add two fixed assets: land at $62,000 (non-depreciable) and building at $248,000 on a 27.5-year residential schedule, in-service date 6/15, mid-month convention. The system calculates first-year depreciation automatically - for residential property placed in service in June, that&#39;s roughly 6.5 months of the first year&#39;s allowance. You also add the new $1,800 refrigerator and stove as a 5-year asset class and elect Section 179 if you want to expense it immediately, or take 60% bonus depreciation under current rules, or straight-line MACRS - your call.
+
+Workflow two: monthly close for a four-property portfolio. You download an OFX file from your bank, import it into FreshLedger, and code each transaction to a property class and a Schedule E expense category. Mortgage payments get split between interest (deductible) and principal (balance-sheet reduction) using a memorized split transaction. You reconcile the bank account against the statement. Then you run a P&amp;L by class to see which properties are cash-flowing and which are bleeding.
+
+Workflow three: year-end handoff. In early January you run the depreciation report (shows current-year depreciation, accumulated depreciation, and remaining basis per asset), the P&amp;L by class, the balance sheet, and a 1099-NEC vendor summary. You export the company file and email it to your CPA along with their free Accountant Edition download link. They post adjusting entries - maybe they reclassify that $8,000 &#39;repair&#39; you booked as a capital improvement requiring its own 27.5-year schedule - and return the file. You import their entries and your books match the return that gets filed.</p>
+</div></section>
+
+<section class="section"><div class="wrap prose">
+  <h2>Industry-specific accounting handled</h2>
+  <p>Real estate has accounting rules that don&#39;t apply to other small businesses, and getting them wrong is expensive.
+
+Depreciation conventions: Residential rental real property uses straight-line over 27.5 years with the mid-month convention (IRS Pub 946, Table A-6). Nonresidential real property - your commercial strip center or office condo - uses 39 years, also mid-month. Personal property inside the rental (appliances, carpet) typically uses 5-year MACRS with half-year convention, unless more than 40% of personal property was placed in service in Q4, which triggers mid-quarter convention across the whole year&#39;s additions.
+
+Repair vs. capitalization: The IRS tangible property regulations (often called the &#39;repair regs&#39;) under §1.263(a)-3 distinguish deductible repairs from capitalized improvements (betterments, restorations, adaptations). A new roof is capitalized. Patching a roof is expensed. The de minimis safe harbor lets you expense items up to $2,500 per invoice with an accounting policy in place.
+
+Passive activity loss rules: Rental losses are generally passive under §469 and limited to $25,000 phased out between $100k-$150k AGI, unless you qualify as a real estate professional (750 hours, more than half your personal services).
+
+Schedule E vs. Schedule C: Long-term rentals go on Schedule E (no self-employment tax). Short-term rentals with substantial services can land on Schedule C with SE tax.
+
+FreshLedger doesn&#39;t file your return, but it produces the underlying numbers in a structure that maps cleanly to these forms and rules.</p>
+</div></section>
+
+<section class="section"><div class="wrap prose">
+  <h2>The pricing math for Real Estate Investors</h2>
+  <p>Run the math against a typical small-landlord subscription stack. The leading cloud accounting tool runs roughly $35-$100/month depending on tier, plus add-ons for fixed-asset depreciation that subscription tools often don&#39;t include natively. Call it $700-$1,200 per year, every year, indefinitely. Over five years that&#39;s $3,500 to $6,000. FreshLedger Pro is $799 one-time. If you run payroll - some investors put themselves on payroll through an S-corp holding the property-management LLC - the optional $99/year keeps the federal and state withholding tables current. Skip the payroll update in any year you don&#39;t run payroll. For an investor with three or four rentals who plans to keep them long-term, the break-even against a $50/month subscription is about 16 months. Everything after that is money you don&#39;t send to a software vendor.</p>
+</div></section>
+
+<section class="section"><div class="wrap prose">
+  <div class="tradeoff">
+    <h3>Where FreshLedger is NOT the right fit</h3>
+    <p>FreshLedger Pro is not the right tool for everyone. It&#39;s Windows-only desktop software; Mac users run it in Parallels or a VM, and there&#39;s no native mobile app, so you can&#39;t photograph a receipt at Home Depot and have it auto-categorize. There are no automatic bank feeds - you download an OFX, QFX, QBO, or CSV file from your bank and import it, which takes two minutes per account per month but is not zero. The company file is single-user at a time, so if you and a property manager both need to be in the books simultaneously from different locations, this isn&#39;t it. And because it&#39;s a real double-entry general ledger, the first week has a learning curve compared to invoice-only apps. If those constraints are dealbreakers, buy something else.</p>
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap"><div class="cta-block"><div class="wrap">
+<h3>Ready to own your books?</h3>
+<p class="sub">One-time-purchase accounting software with built-in payroll, full depreciation handling, and a free Accountant Edition for your CPA.</p>
+<a class="cta-btn" href="https://payhip.com/b/xRgK4">Buy FreshLedger Pro &mdash; $799</a>
+<p class="cta-note">One-time purchase. No subscription. Free Accountant Edition included.</p>
+</div></div></div></section>
+
+<section class="section"><div class="wrap">
+  <h2>Frequently asked questions</h2>
+  <div><div class="faq-item"><div class="faq-q">Can FreshLedger handle a 1031 like-kind exchange?</div><div class="faq-a">It can record the accounting side of a 1031 exchange - retiring the relinquished property&#39;s asset record, setting up the replacement property with the correct carryover basis, and continuing depreciation on the carryover portion while starting a new schedule on any excess basis (boot). The software does not prepare Form 8824; your CPA does that. But the fixed-asset module supports the basis adjustments and split depreciation schedules that a properly structured 1031 produces, and the Accountant Edition lets your CPA post the exchange entries directly into your file.</div></div><div class="faq-item"><div class="faq-q">How do I handle mortgage payments correctly?</div><div class="faq-a">Set up a memorized split transaction. Each monthly payment is split between mortgage interest expense (deductible on Schedule E), principal reduction against the mortgage liability account (balance sheet, not deductible), escrow for property taxes and insurance (booked to an escrow asset account, then expensed when the escrow agent actually pays the bill), and any PMI. At year-end your lender&#39;s Form 1098 should match your interest expense account exactly. If it doesn&#39;t, you have a coding error to find before your CPA does.</div></div><div class="faq-item"><div class="faq-q">What if I have an LLC for each property?</div><div class="faq-a">You have two reasonable options. Run one FreshLedger company file per LLC, which gives true legal separation and clean separate balance sheets - appropriate if each LLC files its own return or has outside partners. Or run a single file with each property as a class if all LLCs are disregarded entities flowing to the same 1040 Schedule E. The class approach is simpler operationally; the separate-file approach is cleaner legally. Most single-member-LLC landlords use classes. Talk to your CPA before deciding.</div></div><div class="faq-item"><div class="faq-q">Does it calculate depreciation recapture when I sell?</div><div class="faq-a">The fixed-asset module tracks accumulated depreciation per asset throughout the holding period, so when you sell you have the exact accumulated depreciation figure needed for the Section 1250 unrecaptured gain calculation (taxed at up to 25%) and any Section 1245 recapture on personal property components. FreshLedger produces the numbers; your CPA computes the actual tax on Form 4797 and Schedule D. Disposing of an asset in the software properly closes out the asset record and books the gain or loss to your books.</div></div><div class="faq-item"><div class="faq-q">Can my CPA really use the free Accountant Edition, or is it crippled?</div><div class="faq-a">It&#39;s a full copy with the accountant-specific features turned on: adjusting journal entries flagged as such, reclassification tools, trial balance with prior-year comparison, and the ability to open a client file, post entries, and send it back. It&#39;s free for the CPA, with no seat limit on how many client files they open. The catch is it&#39;s also Windows desktop - your CPA needs a Windows machine or a VM. Most accounting firms still have Windows in the office for exactly this reason; tax software is overwhelmingly Windows-based.</div></div></div>
+</div></section>
+
+<footer class="footer"><div class="wrap">
+<div class="cols">
+<div><h5>Product</h5><ul>
+<li><a href="/pricing">Pricing</a></li>
+<li><a href="/features/depreciation-schedule">Depreciation</a></li>
+<li><a href="/features/payroll-built-in">Payroll</a></li>
+<li><a href="/features/free-accountant-edition">Accountant Edition</a></li>
+<li><a href="/features/iif-csv-import">QuickBooks Import</a></li>
+</ul></div>
+<div><h5>Compare</h5><ul>
+<li><a href="/vs/quickbooks-online">vs QuickBooks Online</a></li>
+<li><a href="/vs/quickbooks-desktop">vs QuickBooks Desktop</a></li>
+<li><a href="/vs/xero">vs Xero</a></li>
+<li><a href="/vs/wave">vs Wave</a></li>
+<li><a href="/vs/sage-50">vs Sage 50</a></li>
+</ul></div>
+<div><h5>Company</h5><ul>
+<li><a href="/about">About</a></li>
+<li><a href="/accountants">For CPAs</a></li>
+<li><a href="mailto:support@buyappsonce.com">Support</a></li>
+<li><a href="https://payhip.com/b/xRgK4">Buy on Payhip</a></li>
+</ul></div>
+</div>
+<p class="copy">&copy; 2026 The Super Simple Software Company &middot; FreshLedger Pro is a one-time purchase. Optional payroll tax-table updates $99/year.</p>
+</div></footer>
+</body></html>

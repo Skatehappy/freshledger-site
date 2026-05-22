@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Multi-Company File Support - FreshLedger Pro</title>
+<meta name="description" content="Manage unlimited company files in FreshLedger Pro. One $799 install for bookkeepers and CPAs - no per-company subscription, no per-client tax.">
+<link rel="canonical" href="https://freshledgerpro.com/features/multi-company-files/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Multi-Company File Support - FreshLedger Pro">
+<meta property="og:description" content="Manage unlimited company files in FreshLedger Pro. One $799 install for bookkeepers and CPAs - no per-company subscription, no per-client tax.">
+<meta property="og:url" content="https://freshledgerpro.com/features/multi-company-files/">
+<meta property="og:image" content="https://freshledgerpro.com/assets/freshledger-og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Multi-Company File Support - FreshLedger Pro">
+<meta name="twitter:description" content="Manage unlimited company files in FreshLedger Pro. One $799 install for bookkeepers and CPAs - no per-company subscription, no per-client tax.">
+<meta name="twitter:image" content="https://freshledgerpro.com/assets/freshledger-og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"FreshLedger Pro","applicationCategory":"FinanceApplication","operatingSystem":"Windows","offers":{"@type":"Offer","price":"799","priceCurrency":"USD","url":"https://payhip.com/b/xRgK4","availability":"https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is there really no limit on the number of company files?","acceptedAnswer":{"@type":"Answer","text":"Correct. The license does not meter company files. We have firms running 80+ client files on a single install. Practical limits come from your hardware and your file organization, not from the software. Each .flp file is independent, so total disk usage scales with the number and size of files. A typical small-business file with a few years of history runs 20-200 MB. You can store files on a local drive, an external drive, or a network share. There is no phone-home check that counts files or charges per file."}},{"@type":"Question","name":"Can two bookkeepers work in the same client file at the same time?","acceptedAnswer":{"@type":"Answer","text":"No. FreshLedger Pro files are single-user at a time. If the file lives on a shared drive, Windows file locking prevents a second user from opening it for editing while the first user is in it. The second user can open a backup copy read-only for reporting, but live concurrent editing is not supported. For firms that need concurrent multi-user access to one client's books, this is a real limitation - the workaround is scheduling, or using separate files per staff member and merging via journal entries."}},{"@type":"Question","name":"How do I handle a client with multiple related entities - say an operating LLC and a holding company?","acceptedAnswer":{"@type":"Answer","text":"Create one company file per legal entity. Each file has its own EIN, chart of accounts, and fiscal year. Intercompany transactions are booked as matching journal entries in each file - a debit to Due From Affiliate in one, a credit to Due To Affiliate in the other. At year-end, you reconcile the intercompany accounts before producing each entity's financials and tax workpapers. For consolidated reporting, export each trial balance to CSV and combine in a worksheet. FreshLedger does not auto-consolidate."}},{"@type":"Question","name":"What happens to my client files if I stop paying for updates?","acceptedAnswer":{"@type":"Answer","text":"Nothing. The $799 is a one-time license; the software keeps running indefinitely. The optional $99/year update covers current-year payroll tax tables (federal withholding tables, Form 941 and Form 940 line changes, state withholding updates for supported states) and any bug fixes released that year. If you skip a year, the application still runs and your files still open - you just won't have current-year payroll calculations. Firms that don't process payroll often skip the renewal entirely. Non-payroll accounting functions do not depend on the annual update."}},{"@type":"Question","name":"Can I move a client file to another computer or hand it off to the client?","acceptedAnswer":{"@type":"Answer","text":"Yes. The .flp file is portable. Use File > Backup to produce a compressed archive, copy it to the destination, and restore it on any machine running FreshLedger Pro. There is no cloud lock-in and no export fee. If a client leaves your firm, you hand them the backup file and they can open it on their own licensed install. This is one of the practical advantages of file-based architecture - you own the data as a file, not as a row in someone else's database."}}]}</script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#0A1628;line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:#3498DB;text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+.nav{background:#0A1628;color:#fff;padding:16px 0;position:sticky;top:0;z-index:50}
+.nav-inner{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{color:#fff;font-weight:800;font-size:18px;text-decoration:none}
+.brand:hover{text-decoration:none}
+.brand .pro{color:#1ABC9C}
+.nav-links{display:flex;gap:22px;flex-wrap:wrap;align-items:center}
+.nav-links a{color:#cdd5e0;font-size:14px;font-weight:500}
+.nav-links a:hover{color:#fff;text-decoration:none}
+.nav-buy{background:#1ABC9C;color:#0A1628;padding:8px 16px;border-radius:6px;font-weight:700;font-size:14px}
+.nav-buy:hover{background:#15a387;text-decoration:none;color:#0A1628}
+.hero{background:linear-gradient(180deg,#0A1628 0%,#142844 100%);color:#fff;padding:64px 0 56px}
+.hero h1{font-size:40px;line-height:1.15;margin:0 0 16px;font-weight:800;letter-spacing:-0.02em}
+.hero .lead{font-size:19px;color:#cdd5e0;margin:0 0 24px;max-width:760px}
+.pill{display:inline-block;background:rgba(26,188,156,.15);color:#1ABC9C;padding:6px 12px;border-radius:99px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:16px}
+.section{padding:48px 0}
+.section h2{font-size:28px;margin:0 0 18px;letter-spacing:-0.01em}
+.section h3{font-size:20px;margin:24px 0 10px}
+.section p{margin:0 0 14px}
+.prose{font-size:16.5px;line-height:1.7}
+.cta-block{background:#0A1628;color:#fff;padding:40px 0;margin:48px 0;border-radius:14px}
+.cta-block .wrap{display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+.cta-block h3{color:#fff;font-size:24px;margin:0}
+.cta-block .sub{color:#cdd5e0;font-size:15px;margin:0}
+.cta-btn{display:inline-block;background:#1ABC9C;color:#0A1628;padding:14px 28px;border-radius:8px;font-weight:800;font-size:17px;text-decoration:none;transition:background .15s}
+.cta-btn:hover{background:#15a387;text-decoration:none;color:#0A1628}
+.cta-note{color:#94a3b8;font-size:13px;margin-top:6px}
+.grid{display:grid;gap:16px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{background:#f6f8fb;border:1px solid #e3e8ef;border-radius:10px;padding:20px}
+.card h4{margin:0 0 8px;font-size:16px}
+.card p{margin:0;font-size:14.5px;color:#42526e}
+.faq-item{border-bottom:1px solid #e3e8ef;padding:18px 0}
+.faq-item:last-child{border-bottom:none}
+.faq-q{font-weight:700;font-size:16.5px;margin-bottom:8px;color:#0A1628}
+.faq-a{color:#42526e;font-size:15.5px}
+.tag-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.tag{background:#eef2f7;color:#0A1628;padding:5px 11px;border-radius:99px;font-size:12.5px;font-weight:600}
+.tradeoff{background:#fff7ed;border-left:4px solid #f59e0b;padding:18px 22px;border-radius:6px;margin:18px 0}
+.tradeoff h3{margin:0 0 8px;color:#92400e}
+.footer{background:#0A1628;color:#94a3b8;padding:40px 0 32px;margin-top:60px;font-size:14px}
+.footer a{color:#cdd5e0}
+.footer .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.footer h5{color:#fff;font-size:13px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 14px}
+.footer ul{list-style:none;padding:0;margin:0}
+.footer li{margin-bottom:6px}
+.footer .copy{margin-top:30px;padding-top:20px;border-top:1px solid #1f3358;text-align:center;font-size:13px}
+.cross-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+.cross-link{display:block;background:#f6f8fb;border:1px solid #e3e8ef;padding:10px 14px;border-radius:8px;color:#0A1628;font-weight:500;font-size:14.5px;transition:all .15s}
+.cross-link:hover{background:#0A1628;color:#fff;text-decoration:none;border-color:#0A1628}
+@media(max-width:720px){
+  .hero{padding:48px 0 40px}.hero h1{font-size:30px}.hero .lead{font-size:16.5px}
+  .section{padding:36px 0}.section h2{font-size:23px}
+  .grid-3,.grid-2,.cross-grid,.footer .cols{grid-template-columns:1fr}
+  .nav-links{font-size:13px;gap:14px}
+}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="wrap nav-inner">
+<a class="brand" href="/">📒 FreshLedger <span class="pro">Pro</span></a>
+<div class="nav-links">
+  <a href="/features/depreciation-schedule">Features</a>
+  <a href="/pricing">Pricing</a>
+  <a href="/accountants">For Accountants</a>
+  <a href="/about">About</a>
+  <a class="nav-buy" href="https://payhip.com/b/xRgK4">Buy $799</a>
+</div>
+</div></nav>
+<header class="hero"><div class="wrap">
+  <span class="pill">Feature</span>
+  <h1>Multi-Company File Support in FreshLedger Pro</h1>
+  <p class="lead">FreshLedger Pro lets you create and manage an unlimited number of company files from a single Windows install. If you keep books for ten clients or a hundred, each company gets its own self-contained data file with its own chart of accounts, customers, vendors, employees, fiscal year, and tax settings. You switch between files from a File menu - no separate logins, no per-client billing, no add-on seats. For independent bookkeepers, CPA firms, and controllers running multiple entities (operating company, holding LLC, rental properties, a side S-corp), this eliminates the per-org subscription tax that subscription cloud tools charge. You pay once, $799, and add the eleventh, fiftieth, or two-hundredth company file at no additional license cost. Each file is a real double-entry ledger with full journal, trial balance, and reporting - not a stripped-down &#39;client view.&#39; This page walks through how multi-company works, why it matters for client work, how the major alternatives handle (or don&#39;t handle) the same need, and where the limits actually are.</p>
+  <p><a class="cta-btn" href="https://payhip.com/b/xRgK4">Buy FreshLedger Pro &mdash; $799</a></p>
+</div></header>
+
+<section class="section"><div class="wrap prose">
+  <h2>How it works</h2>
+  <p>When you launch FreshLedger Pro, you land on a company-file picker showing recently opened files and a &#39;New Company&#39; button. Each company file is a single .flp database stored anywhere you choose - a local drive, a mapped network share, a synced folder (Dropbox, OneDrive, a firm-managed file server). There is no central cloud registry. The file is the record.
+
+Creating a new company runs a setup wizard: legal name, EIN, entity type (sole prop, partnership, S-corp, C-corp, LLC taxed as X), fiscal year start, accounting method (cash or accrual), and industry-based chart-of-accounts template. You can import a chart from an existing client as a CSV if you maintain a firm-standard COA. Each file maintains its own customer list, vendor list (with 1099-NEC tracking flags), employee roster with W-4 (2020+) withholding settings, item list, and class/location tracking if you use it.
+
+Switching between clients is File &gt; Open Company or Ctrl+O. The previous file closes cleanly - FreshLedger writes a transaction log on close so you can recover from an interrupted session. You can have only one file open at a time per running instance, but you can launch a second instance of the application to view two clients side-by-side (read/write on one, read-only on the second copy is the safe pattern when both point at the same file - see Limitations).
+
+Reporting is per-file. There is no automatic consolidated parent/subsidiary roll-up across files; for a consolidation, you export trial balances from each entity to CSV and combine them in a worksheet or in a dedicated consolidation tool. Year-end close, 1099-NEC generation, W-2 production, Form 941 quarterly worksheets, and Form 940 annual worksheets all run against the currently open file, using that company&#39;s EIN and state IDs. Backups are per-file (File &gt; Backup) and produce a single compressed archive you can email, archive, or hand to a client.</p>
+</div></section>
+
+<section class="section"><div class="wrap prose">
+  <h2>Why it matters</h2>
+  <p>Bookkeeping and CPA economics are brutal when your software vendor charges per client. At roughly $30-$90 per company per month on the major cloud platforms, a 40-client book of business costs $14,000-$43,000 a year in software alone, before payroll add-ons. That cost either compresses your margin or gets passed to clients who then question the bill. A one-time license that supports unlimited files flips the math: the software becomes a fixed cost of practice, not a variable cost per engagement.
+
+There is also a structural reason multi-entity support matters: tax law treats entities separately. An S-corp files Form 1120-S with a separate EIN; a single-member LLC disregarded for tax purposes still often keeps separate books for liability and basis tracking; rental real estate held in an LLC reports on Schedule E with its own depreciation schedule (27.5-year residential or 39-year commercial under MACRS, per IRS Pub 946). Commingling these in one ledger creates audit risk and makes basis, at-risk, and passive-activity calculations under IRC §465 and §469 nearly impossible to reconstruct. Separate files per entity is the defensible structure.
+
+For CPA firms, separate files also support engagement-letter scoping, workpaper retention (AICPA SSARS requirements for compilation and review engagements typically expect seven-year retention of the underlying records), and clean client handoff. When a client leaves, you hand them their .flp file and a backup - you are not negotiating data export from a SaaS vendor or losing access to historical detail when a subscription lapses.</p>
+</div></section>
+
+<section class="section"><div class="wrap prose">
+  <h2>Compared to other accounting software</h2>
+  <p>QuickBooks Online charges a separate subscription per company file. A QBO Plus subscription runs roughly $99/month per company at list price; the ProAdvisor program offers wholesale discounts but the per-company structure remains. Twenty clients on QBO Plus is a five-figure annual line item.
+
+Xero is structured similarly: each organization is its own paid subscription. Xero&#39;s partner program gives accountants discounted rates and a single sign-on across client orgs, but every active organization still consumes a paid slot. Inactive or archived orgs may be free, but live bookkeeping is metered.
+
+QuickBooks Desktop (Pro and Premier) historically allowed multiple company files in one install with no per-file charge, similar to FreshLedger Pro. Intuit has discontinued new Pro/Premier subscriptions for most users and pushed toward QuickBooks Enterprise (subscription) and QBO. Existing Desktop users can keep running their installed version, but new buyers face the subscription model. QuickBooks Enterprise allows multiple files but is priced per user-year in the four-figure range annually.
+
+Wave is free for the base product but is structured around a single business per account; managing many client businesses requires separate accounts, and Wave is not designed as a bookkeeper&#39;s multi-client workbench. Its accounting depth is also lighter than the others.
+
+FreshLedger Pro&#39;s position is straightforward: one $799 license, unlimited company files, your data stored as files you control. The trade-off is honest - it is a Windows desktop application, not a cloud platform, and that has real implications covered in Limitations.</p>
+</div></section>
+
+<section class="section"><div class="wrap prose">
+  <div class="tradeoff">
+    <h3>Honest limitations</h3>
+    <p>Multi-company in FreshLedger Pro does not include automatic consolidated financial statements across files - you export trial balances and combine externally. It does not provide cross-file transaction posting (an intercompany transfer must be booked as two separate journal entries, one in each file). It does not deduplicate vendor or customer lists across files; each file is independent by design. The application is Windows-only; macOS users run it in a VM. Files are single-user at a time - two staff cannot edit the same client file simultaneously, and there is no built-in record locking for concurrent network access beyond Windows file locking. There is no automatic bank feed; transactions import via CSV/OFX/QFX/QBO downloaded from the bank. Payroll tax tables for current-year Form 941, Form 940, and W-2 withholding require the optional $99/year update to stay current.</p>
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap"><div class="cta-block"><div class="wrap">
+<h3>Ready to own your books?</h3>
+<p class="sub">One-time-purchase accounting software with built-in payroll, full depreciation handling, and a free Accountant Edition for your CPA.</p>
+<a class="cta-btn" href="https://payhip.com/b/xRgK4">Buy FreshLedger Pro &mdash; $799</a>
+<p class="cta-note">One-time purchase. No subscription. Free Accountant Edition included.</p>
+</div></div></div></section>
+
+<section class="section"><div class="wrap">
+  <h2>Frequently asked questions</h2>
+  <div><div class="faq-item"><div class="faq-q">Is there really no limit on the number of company files?</div><div class="faq-a">Correct. The license does not meter company files. We have firms running 80+ client files on a single install. Practical limits come from your hardware and your file organization, not from the software. Each .flp file is independent, so total disk usage scales with the number and size of files. A typical small-business file with a few years of history runs 20-200 MB. You can store files on a local drive, an external drive, or a network share. There is no phone-home check that counts files or charges per file.</div></div><div class="faq-item"><div class="faq-q">Can two bookkeepers work in the same client file at the same time?</div><div class="faq-a">No. FreshLedger Pro files are single-user at a time. If the file lives on a shared drive, Windows file locking prevents a second user from opening it for editing while the first user is in it. The second user can open a backup copy read-only for reporting, but live concurrent editing is not supported. For firms that need concurrent multi-user access to one client&#39;s books, this is a real limitation - the workaround is scheduling, or using separate files per staff member and merging via journal entries.</div></div><div class="faq-item"><div class="faq-q">How do I handle a client with multiple related entities - say an operating LLC and a holding company?</div><div class="faq-a">Create one company file per legal entity. Each file has its own EIN, chart of accounts, and fiscal year. Intercompany transactions are booked as matching journal entries in each file - a debit to Due From Affiliate in one, a credit to Due To Affiliate in the other. At year-end, you reconcile the intercompany accounts before producing each entity&#39;s financials and tax workpapers. For consolidated reporting, export each trial balance to CSV and combine in a worksheet. FreshLedger does not auto-consolidate.</div></div><div class="faq-item"><div class="faq-q">What happens to my client files if I stop paying for updates?</div><div class="faq-a">Nothing. The $799 is a one-time license; the software keeps running indefinitely. The optional $99/year update covers current-year payroll tax tables (federal withholding tables, Form 941 and Form 940 line changes, state withholding updates for supported states) and any bug fixes released that year. If you skip a year, the application still runs and your files still open - you just won&#39;t have current-year payroll calculations. Firms that don&#39;t process payroll often skip the renewal entirely. Non-payroll accounting functions do not depend on the annual update.</div></div><div class="faq-item"><div class="faq-q">Can I move a client file to another computer or hand it off to the client?</div><div class="faq-a">Yes. The .flp file is portable. Use File &gt; Backup to produce a compressed archive, copy it to the destination, and restore it on any machine running FreshLedger Pro. There is no cloud lock-in and no export fee. If a client leaves your firm, you hand them the backup file and they can open it on their own licensed install. This is one of the practical advantages of file-based architecture - you own the data as a file, not as a row in someone else&#39;s database.</div></div></div>
+</div></section>
+
+<footer class="footer"><div class="wrap">
+<div class="cols">
+<div><h5>Product</h5><ul>
+<li><a href="/pricing">Pricing</a></li>
+<li><a href="/features/depreciation-schedule">Depreciation</a></li>
+<li><a href="/features/payroll-built-in">Payroll</a></li>
+<li><a href="/features/free-accountant-edition">Accountant Edition</a></li>
+<li><a href="/features/iif-csv-import">QuickBooks Import</a></li>
+</ul></div>
+<div><h5>Compare</h5><ul>
+<li><a href="/vs/quickbooks-online">vs QuickBooks Online</a></li>
+<li><a href="/vs/quickbooks-desktop">vs QuickBooks Desktop</a></li>
+<li><a href="/vs/xero">vs Xero</a></li>
+<li><a href="/vs/wave">vs Wave</a></li>
+<li><a href="/vs/sage-50">vs Sage 50</a></li>
+</ul></div>
+<div><h5>Company</h5><ul>
+<li><a href="/about">About</a></li>
+<li><a href="/accountants">For CPAs</a></li>
+<li><a href="mailto:support@buyappsonce.com">Support</a></li>
+<li><a href="https://payhip.com/b/xRgK4">Buy on Payhip</a></li>
+</ul></div>
+</div>
+<p class="copy">&copy; 2026 The Super Simple Software Company &middot; FreshLedger Pro is a one-time purchase. Optional payroll tax-table updates $99/year.</p>
+</div></footer>
+</body></html>

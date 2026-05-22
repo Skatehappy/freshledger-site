@@ -1,0 +1,42 @@
+Generating content for FreshLedger Pro...
+Total pages: 33 (13 vs + 11 for + 9 features)
+(node:22376) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+  OK   vs/quickbooks-online
+  OK   vs/quickbooks-desktop
+  OK   vs/xero
+  OK   vs/wave
+  OK   vs/freshbooks
+  OK   vs/sage-50
+  OK   vs/zoho-books
+  OK   vs/zipbooks
+  OK   vs/bench
+  OK   vs/gnucash
+  OK   vs/manager-io
+  OK   vs/bookkeeper360
+  OK   vs/patriot-software
+  OK   for/s-corps
+  OK   for/freelancers
+  OK   for/llc-owners
+  OK   for/bookkeepers
+  OK   for/cpas-tax-preparers
+  OK   for/nonprofits
+  OK   for/real-estate-investors
+  OK   for/restaurants
+  OK   for/contractors-construction
+  OK   for/ecommerce-sellers
+  OK   for/property-management
+  OK   features/depreciation-schedule
+  OK   features/payroll-built-in
+  OK   features/iif-csv-import
+  OK   features/bank-reconciliation
+  OK   features/free-accountant-edition
+  OK   features/single-file-backup
+  OK   features/no-subscription
+  OK   features/941-tax-forms
+  OK   features/multi-company-files
+
+=== Summary ===
+Success: 33
+Failed:  0
+Skipped: 0

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QuickBooks IIF &amp; CSV Import - FreshLedger Pro Migration</title>
+<meta name="description" content="Migrate from QuickBooks Desktop with IIF import or move from any system using CSV. No paid migration service, no manual re-entry. One-time $799.">
+<link rel="canonical" href="https://freshledgerpro.com/features/iif-csv-import/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="QuickBooks IIF &amp; CSV Import - FreshLedger Pro Migration">
+<meta property="og:description" content="Migrate from QuickBooks Desktop with IIF import or move from any system using CSV. No paid migration service, no manual re-entry. One-time $799.">
+<meta property="og:url" content="https://freshledgerpro.com/features/iif-csv-import/">
+<meta property="og:image" content="https://freshledgerpro.com/assets/freshledger-og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="QuickBooks IIF &amp; CSV Import - FreshLedger Pro Migration">
+<meta name="twitter:description" content="Migrate from QuickBooks Desktop with IIF import or move from any system using CSV. No paid migration service, no manual re-entry. One-time $799.">
+<meta name="twitter:image" content="https://freshledgerpro.com/assets/freshledger-og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"FreshLedger Pro","applicationCategory":"FinanceApplication","operatingSystem":"Windows","offers":{"@type":"Offer","price":"799","priceCurrency":"USD","url":"https://payhip.com/b/xRgK4","availability":"https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which QuickBooks Desktop versions can I migrate from?","acceptedAnswer":{"@type":"Answer","text":"FreshLedger Pro's IIF importer has been tested against IIF files exported from QuickBooks Desktop Pro, Premier, and Enterprise, US editions, from roughly the 2015 release through the current year. Because IIF is a documented tab-delimited text format, older exports generally work too, though very old files sometimes use account-type codes that need manual review in the mapping preview. Canadian and UK editions export IIF in the same shape but with different default account types and tax codes; those import but require more mapping attention. We do not read encrypted .QBW or .QBB files directly - you must open the company file in QuickBooks and export to IIF first."}},{"@type":"Question","name":"Can I migrate from Xero, Wave, or FreshBooks?","acceptedAnswer":{"@type":"Answer","text":"Yes, through the CSV importer. Export your chart of accounts, customer list, vendor list, and a general ledger detail report from your current system as CSV. In FreshLedger Pro, the CSV wizard walks you through mapping source columns to target fields - account, date, debit, credit, memo, reference, customer or vendor, class. Save the mapping as a reusable template. For opening balances without full transaction history, post a single dated journal entry to set each account to its tie-out balance with the offset to Opening Balance Equity, then close that to Retained Earnings. Run a trial balance to confirm the import matches your source reports."}},{"@type":"Question","name":"Will my reconciliation history come across?","acceptedAnswer":{"@type":"Answer","text":"No. The IIF format does not export per-transaction reconciliation status with the cleared-date detail needed to reconstruct historical bank reconciliations inside another system. After import, your imported bank and credit card transactions will appear as un-reconciled. The practical workflow is to treat your cutover date as a fresh starting point: confirm the cutover bank balance ties to your last reconciled QuickBooks statement, then reconcile forward from there using statements you download from your bank. Pre-cutover statements remain auditable in your archived QuickBooks file, which you should retain for the IRS recordkeeping window."}},{"@type":"Question","name":"How much does migration cost compared to QuickBooks Online or Xero conversion services?","acceptedAnswer":{"@type":"Answer","text":"It is included in the $799 one-time FreshLedger Pro license. There is no per-company-file fee, no per-year-of-history fee, and no separate migration package. By contrast, Intuit-recommended QuickBooks Desktop to QuickBooks Online conversion services and Xero's recommended conversion partners typically charge several hundred dollars per company file, sometimes more if you have multiple years of history or payroll. If your import does not tie out on the first attempt, you can re-import into a sandbox copy of your FreshLedger company file as many times as you need at no additional cost until the trial balance reconciles."}},{"@type":"Question","name":"Do I need accounting knowledge to run the migration?","acceptedAnswer":{"@type":"Answer","text":"Some. FreshLedger Pro is a real double-entry general ledger, not an invoice-only tool, so you should be comfortable reading a trial balance and a balance sheet, and you should understand the difference between a debit and a credit on each account type. If you currently rely on QuickBooks because someone else set it up and you only enter invoices and pay bills, the migration is doable but plan to either work with your bookkeeper for cutover or budget reading time for the included accounting primer. Once the file is set up and tied out, day-to-day data entry is straightforward."}}]}</script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#0A1628;line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:#3498DB;text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+.nav{background:#0A1628;color:#fff;padding:16px 0;position:sticky;top:0;z-index:50}
+.nav-inner{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{color:#fff;font-weight:800;font-size:18px;text-decoration:none}
+.brand:hover{text-decoration:none}
+.brand .pro{color:#1ABC9C}
+.nav-links{display:flex;gap:22px;flex-wrap:wrap;align-items:center}
+.nav-links a{color:#cdd5e0;font-size:14px;font-weight:500}
+.nav-links a:hover{color:#fff;text-decoration:none}
+.nav-buy{background:#1ABC9C;color:#0A1628;padding:8px 16px;border-radius:6px;font-weight:700;font-size:14px}
+.nav-buy:hover{background:#15a387;text-decoration:none;color:#0A1628}
+.hero{background:linear-gradient(180deg,#0A1628 0%,#142844 100%);color:#fff;padding:64px 0 56px}
+.hero h1{font-size:40px;line-height:1.15;margin:0 0 16px;font-weight:800;letter-spacing:-0.02em}
+.hero .lead{font-size:19px;color:#cdd5e0;margin:0 0 24px;max-width:760px}
+.pill{display:inline-block;background:rgba(26,188,156,.15);color:#1ABC9C;padding:6px 12px;border-radius:99px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:16px}
+.section{padding:48px 0}
+.section h2{font-size:28px;margin:0 0 18px;letter-spacing:-0.01em}
+.section h3{font-size:20px;margin:24px 0 10px}
+.section p{margin:0 0 14px}
+.prose{font-size:16.5px;line-height:1.7}
+.cta-block{background:#0A1628;color:#fff;padding:40px 0;margin:48px 0;border-radius:14px}
+.cta-block .wrap{display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+.cta-block h3{color:#fff;font-size:24px;margin:0}
+.cta-block .sub{color:#cdd5e0;font-size:15px;margin:0}
+.cta-btn{display:inline-block;background:#1ABC9C;color:#0A1628;padding:14px 28px;border-radius:8px;font-weight:800;font-size:17px;text-decoration:none;transition:background .15s}
+.cta-btn:hover{background:#15a387;text-decoration:none;color:#0A1628}
+.cta-note{color:#94a3b8;font-size:13px;margin-top:6px}
+.grid{display:grid;gap:16px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{background:#f6f8fb;border:1px solid #e3e8ef;border-radius:10px;padding:20px}
+.card h4{margin:0 0 8px;font-size:16px}
+.card p{margin:0;font-size:14.5px;color:#42526e}
+.faq-item{border-bottom:1px solid #e3e8ef;padding:18px 0}
+.faq-item:last-child{border-bottom:none}
+.faq-q{font-weight:700;font-size:16.5px;margin-bottom:8px;color:#0A1628}
+.faq-a{color:#42526e;font-size:15.5px}
+.tag-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.tag{background:#eef2f7;color:#0A1628;padding:5px 11px;border-radius:99px;font-size:12.5px;font-weight:600}
+.tradeoff{background:#fff7ed;border-left:4px solid #f59e0b;padding:18px 22px;border-radius:6px;margin:18px 0}
+.tradeoff h3{margin:0 0 8px;color:#92400e}
+.footer{background:#0A1628;color:#94a3b8;padding:40px 0 32px;margin-top:60px;font-size:14px}
+.footer a{color:#cdd5e0}
+.footer .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.footer h5{color:#fff;font-size:13px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 14px}
+.footer ul{list-style:none;padding:0;margin:0}
+.footer li{margin-bottom:6px}
+.footer .copy{margin-top:30px;padding-top:20px;border-top:1px solid #1f3358;text-align:center;font-size:13px}
+.cross-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+.cross-link{display:block;background:#f6f8fb;border:1px solid #e3e8ef;padding:10px 14px;border-radius:8px;color:#0A1628;font-weight:500;font-size:14.5px;transition:all .15s}
+.cross-link:hover{background:#0A1628;color:#fff;text-decoration:none;border-color:#0A1628}
+@media(max-width:720px){
+  .hero{padding:48px 0 40px}.hero h1{font-size:30px}.hero .lead{font-size:16.5px}
+  .section{padding:36px 0}.section h2{font-size:23px}
+  .grid-3,.grid-2,.cross-grid,.footer .cols{grid-template-columns:1fr}
+  .nav-links{font-size:13px;gap:14px}
+}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="wrap nav-inner">
+<a class="brand" href="/">📒 FreshLedger <span class="pro">Pro</span></a>
+<div class="nav-links">
+  <a href="/features/depreciation-schedule">Features</a>
+  <a href="/pricing">Pricing</a>
+  <a href="/accountants">For Accountants</a>
+  <a href="/about">About</a>
+  <a class="nav-buy" href="https://payhip.com/b/xRgK4">Buy $799</a>
+</div>
+</div></nav>
+<header class="hero"><div class="wrap">
+  <span class="pill">Feature</span>
+  <h1>QuickBooks IIF and CSV Import for Migration in FreshLedger Pro</h1>
+  <p class="lead">If you are leaving QuickBooks Desktop because Intuit discontinued your version, raised your subscription price, or pushed you toward QuickBooks Online, you need a way to move your data without retyping years of history. FreshLedger Pro reads QuickBooks IIF files directly to import your chart of accounts, customers, vendors, items, and historical transactions. For data from Xero, Wave, Sage, FreshBooks, or a spreadsheet, the CSV importer handles the same job with field-mapping you control. There is no paid &quot;migration service,&quot; no waiting on a consultant, and no per-record fee. You buy FreshLedger Pro once for $799, install it on your Windows machine, and run the import yourself. The result is a real double-entry general ledger with your opening balances tied out, your customer and vendor records intact, and your transaction history searchable and reportable from day one.</p>
+  <p><a class="cta-btn" href="https://payhip.com/b/xRgK4">Buy FreshLedger Pro &mdash; $799</a></p>
+</div></header>
+
+<section class="section"><div class="wrap prose">
+  <h2>How it works</h2>
+  <p>The migration path depends on where your data lives. From QuickBooks Desktop (Pro, Premier, or Enterprise, US editions), open your company file and use File &gt; Utilities &gt; Export &gt; Lists to IIF Files for master records, and File &gt; Utilities &gt; Export &gt; Transactions for historical activity. QuickBooks writes a tab-delimited IIF file that FreshLedger Pro reads natively. In FreshLedger Pro, choose File &gt; Import &gt; QuickBooks IIF, select the file, and the importer parses the !ACCNT, !CUST, !VEND, !INVITEM, !TRNS, and !SPL records into the equivalent FreshLedger tables. Account types are mapped automatically (Bank, Accounts Receivable, Other Current Asset, Fixed Asset, Accounts Payable, Credit Card, Equity, Income, Cost of Goods Sold, Expense). You review the mapping preview, fix anything ambiguous, and commit. Debits and credits are preserved exactly as exported, so your trial balance should reconcile to the QuickBooks balance sheet on the cutover date. For CSV imports, you export lists and transactions from your current system as CSV. FreshLedger Pro&#39;s CSV wizard lets you map each source column to a target field: account name, date, reference, memo, debit amount, credit amount, customer, vendor, class, tax code. You save the mapping as a template, so subsequent imports from the same source run in one click. For opening balances when no transaction history is being imported, post a single dated journal entry as of your cutover - typically the first day of a fiscal year or quarter - debiting and crediting each account to its tie-out balance, with the offset to Opening Balance Equity, then close that account to Retained Earnings. After import, run a Trial Balance and a Balance Sheet for the cutover date and compare line-by-line to the source system&#39;s reports. Fixed assets imported from QuickBooks come in as historical cost; you then set up MACRS depreciation schedules (5-year, 7-year, 27.5-year residential, 39-year commercial) inside FreshLedger Pro&#39;s fixed-asset module.</p>
+</div></section>
+
+<section class="section"><div class="wrap prose">
+  <h2>Why it matters</h2>
+  <p>Data portability is not a nice-to-have. The IRS requires taxpayers to retain books and records that support items shown on returns for at least three years from the filing date, and longer in cases involving substantial understatement, unfiled returns, or fraud (IRC Section 6501). If your accounting software vendor sunsets your version or your subscription lapses, you still owe the ability to produce general ledger detail, sales tax workpapers, depreciation schedules, payroll registers supporting Form 941 and Form 940 filings, and 1099-NEC backup. Being trapped in a format you cannot read is a real audit-defense problem. The IIF format, while officially deprecated by Intuit in newer QuickBooks Online flows, remains the most complete plain-text export from QuickBooks Desktop, and it preserves the double-entry structure that GAAP and IRS recordkeeping standards expect. CSV import matters for the same reason in reverse: you should never be forced to retype prior-period transactions just because vendor A and vendor B disagree on file format. Manual re-entry also creates real risk - transposed digits change a 1099-NEC threshold determination, a missed transaction skews cost of goods sold, and a wrong opening balance throws off every subsequent reconciliation. A clean, reviewed bulk import with a tied-out trial balance is auditable. Retyping is not. FreshLedger Pro&#39;s importers exist so that the act of changing software does not become a tax compliance event.</p>
+</div></section>
+
+<section class="section"><div class="wrap prose">
+  <h2>Compared to other accounting software</h2>
+  <p>QuickBooks Online accepts IIF imports for lists only in limited cases, and Intuit&#39;s official guidance steers users toward their paid migration assistance or third-party conversion services that often run several hundred dollars per company file. Full historical transaction migration into QBO from QuickBooks Desktop is notoriously incomplete: budgets, reconciliation history, and certain custom fields routinely drop. Xero does not read IIF at all. Xero&#39;s migration path is either their own conversion service (priced per company and per year of history) or third-party tools like Movemybooks, Dataswitcher, and Jet Convert, again at additional cost. Wave has no IIF importer and offers only basic CSV import for transactions, with no journal-level import for opening balances - users frequently end up entering historical balances by hand. QuickBooks Desktop itself reads IIF, but only newer editions, and Intuit has restricted IIF imports in recent versions over data-integrity concerns. FreshLedger Pro takes the opposite stance: IIF and CSV are first-class import paths included in the $799 one-time license. There is no per-file fee, no migration consultant, and no per-year-of-history charge. You can re-run the import as many times as needed in a sandbox copy until your trial balance ties out, then commit to your live file.</p>
+</div></section>
+
+<section class="section"><div class="wrap prose">
+  <div class="tradeoff">
+    <h3>Honest limitations</h3>
+    <p>The IIF importer reads US-edition QuickBooks Desktop files; it does not parse the encrypted .QBB or .QBW binary formats directly, so you must export to IIF first. Attached documents, audit-trail history, and reconciliation status flags are not carried over - reconciled status must be re-marked after import or treated as a starting point. Budgets, memorized transactions, and custom form templates do not import. Payroll history imports as journal-level postings only; per-employee paycheck detail with tax-by-tax breakdowns must be re-keyed if you need pre-cutover paychecks editable in FreshLedger&#39;s payroll module. Multi-currency transactions import at the historical posted amount in home currency; FX rate history is not reconstructed. FreshLedger Pro is Windows-only, so the import itself must be run on a Windows machine or a Windows VM on macOS.</p>
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap"><div class="cta-block"><div class="wrap">
+<h3>Ready to own your books?</h3>
+<p class="sub">One-time-purchase accounting software with built-in payroll, full depreciation handling, and a free Accountant Edition for your CPA.</p>
+<a class="cta-btn" href="https://payhip.com/b/xRgK4">Buy FreshLedger Pro &mdash; $799</a>
+<p class="cta-note">One-time purchase. No subscription. Free Accountant Edition included.</p>
+</div></div></div></section>
+
+<section class="section"><div class="wrap">
+  <h2>Frequently asked questions</h2>
+  <div><div class="faq-item"><div class="faq-q">Which QuickBooks Desktop versions can I migrate from?</div><div class="faq-a">FreshLedger Pro&#39;s IIF importer has been tested against IIF files exported from QuickBooks Desktop Pro, Premier, and Enterprise, US editions, from roughly the 2015 release through the current year. Because IIF is a documented tab-delimited text format, older exports generally work too, though very old files sometimes use account-type codes that need manual review in the mapping preview. Canadian and UK editions export IIF in the same shape but with different default account types and tax codes; those import but require more mapping attention. We do not read encrypted .QBW or .QBB files directly - you must open the company file in QuickBooks and export to IIF first.</div></div><div class="faq-item"><div class="faq-q">Can I migrate from Xero, Wave, or FreshBooks?</div><div class="faq-a">Yes, through the CSV importer. Export your chart of accounts, customer list, vendor list, and a general ledger detail report from your current system as CSV. In FreshLedger Pro, the CSV wizard walks you through mapping source columns to target fields - account, date, debit, credit, memo, reference, customer or vendor, class. Save the mapping as a reusable template. For opening balances without full transaction history, post a single dated journal entry to set each account to its tie-out balance with the offset to Opening Balance Equity, then close that to Retained Earnings. Run a trial balance to confirm the import matches your source reports.</div></div><div class="faq-item"><div class="faq-q">Will my reconciliation history come across?</div><div class="faq-a">No. The IIF format does not export per-transaction reconciliation status with the cleared-date detail needed to reconstruct historical bank reconciliations inside another system. After import, your imported bank and credit card transactions will appear as un-reconciled. The practical workflow is to treat your cutover date as a fresh starting point: confirm the cutover bank balance ties to your last reconciled QuickBooks statement, then reconcile forward from there using statements you download from your bank. Pre-cutover statements remain auditable in your archived QuickBooks file, which you should retain for the IRS recordkeeping window.</div></div><div class="faq-item"><div class="faq-q">How much does migration cost compared to QuickBooks Online or Xero conversion services?</div><div class="faq-a">It is included in the $799 one-time FreshLedger Pro license. There is no per-company-file fee, no per-year-of-history fee, and no separate migration package. By contrast, Intuit-recommended QuickBooks Desktop to QuickBooks Online conversion services and Xero&#39;s recommended conversion partners typically charge several hundred dollars per company file, sometimes more if you have multiple years of history or payroll. If your import does not tie out on the first attempt, you can re-import into a sandbox copy of your FreshLedger company file as many times as you need at no additional cost until the trial balance reconciles.</div></div><div class="faq-item"><div class="faq-q">Do I need accounting knowledge to run the migration?</div><div class="faq-a">Some. FreshLedger Pro is a real double-entry general ledger, not an invoice-only tool, so you should be comfortable reading a trial balance and a balance sheet, and you should understand the difference between a debit and a credit on each account type. If you currently rely on QuickBooks because someone else set it up and you only enter invoices and pay bills, the migration is doable but plan to either work with your bookkeeper for cutover or budget reading time for the included accounting primer. Once the file is set up and tied out, day-to-day data entry is straightforward.</div></div></div>
+</div></section>
+
+<footer class="footer"><div class="wrap">
+<div class="cols">
+<div><h5>Product</h5><ul>
+<li><a href="/pricing">Pricing</a></li>
+<li><a href="/features/depreciation-schedule">Depreciation</a></li>
+<li><a href="/features/payroll-built-in">Payroll</a></li>
+<li><a href="/features/free-accountant-edition">Accountant Edition</a></li>
+<li><a href="/features/iif-csv-import">QuickBooks Import</a></li>
+</ul></div>
+<div><h5>Compare</h5><ul>
+<li><a href="/vs/quickbooks-online">vs QuickBooks Online</a></li>
+<li><a href="/vs/quickbooks-desktop">vs QuickBooks Desktop</a></li>
+<li><a href="/vs/xero">vs Xero</a></li>
+<li><a href="/vs/wave">vs Wave</a></li>
+<li><a href="/vs/sage-50">vs Sage 50</a></li>
+</ul></div>
+<div><h5>Company</h5><ul>
+<li><a href="/about">About</a></li>
+<li><a href="/accountants">For CPAs</a></li>
+<li><a href="mailto:support@buyappsonce.com">Support</a></li>
+<li><a href="https://payhip.com/b/xRgK4">Buy on Payhip</a></li>
+</ul></div>
+</div>
+<p class="copy">&copy; 2026 The Super Simple Software Company &middot; FreshLedger Pro is a one-time purchase. Optional payroll tax-table updates $99/year.</p>
+</div></footer>
+</body></html>

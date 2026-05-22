@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accounting Software for CPAs and Tax Preparers | Desktop</title>
+<meta name="description" content="FreshLedger Pro is desktop accounting software for CPAs and tax preparers: full MACRS depreciation, adjusting entries, and a free Accountant Edition.">
+<link rel="canonical" href="https://freshledgerpro.com/for/cpas-tax-preparers/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Accounting Software for CPAs and Tax Preparers | Desktop">
+<meta property="og:description" content="FreshLedger Pro is desktop accounting software for CPAs and tax preparers: full MACRS depreciation, adjusting entries, and a free Accountant Edition.">
+<meta property="og:url" content="https://freshledgerpro.com/for/cpas-tax-preparers/">
+<meta property="og:image" content="https://freshledgerpro.com/assets/freshledger-og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Accounting Software for CPAs and Tax Preparers | Desktop">
+<meta name="twitter:description" content="FreshLedger Pro is desktop accounting software for CPAs and tax preparers: full MACRS depreciation, adjusting entries, and a free Accountant Edition.">
+<meta name="twitter:image" content="https://freshledgerpro.com/assets/freshledger-og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"FreshLedger Pro","applicationCategory":"FinanceApplication","operatingSystem":"Windows","offers":{"@type":"Offer","price":"799","priceCurrency":"USD","url":"https://payhip.com/b/xRgK4","availability":"https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How does the free Accountant Edition actually work?","acceptedAnswer":{"@type":"Answer","text":"Your client installs FreshLedger Pro on their Windows machine and works in it day-to-day. When they're ready for review, they create a backup file and send it to you. You install the free Accountant Edition on your own Windows workstation, restore the backup, and work in the file directly - posting adjusting journal entries, running trial balances, reviewing the depreciation schedule, reconciling payroll. When you're done, you send the file back. There's no per-client fee, no monthly seat, and no separate login. The Accountant Edition is a no-cost download tied to FreshLedger Pro."}},{"@type":"Question","name":"Can I post adjusting journal entries and reversing entries?","acceptedAnswer":{"@type":"Answer","text":"Yes. FreshLedger Pro is a real double-entry general ledger with unrestricted JE access in the Accountant Edition. You can post standard adjusting entries (accruals, deferrals, depreciation, reclassifications), mark entries as reversing so they flip on the first day of the next period, and tag entries to a specific period for clean trial balance cutoffs. You get an unadjusted trial balance, an adjusted trial balance, and a post-closing trial balance. Entries you post are clearly attributable so the client can see what you changed when they reopen the file."}},{"@type":"Question","name":"Does the depreciation module handle Section 179 and bonus depreciation correctly?","acceptedAnswer":{"@type":"Answer","text":"Yes. Each asset is assigned a MACRS class (5, 7, 15, 27.5, or 39 year, among others), a placed-in-service date, and a convention - half-year, mid-quarter (auto-applied when the 40% Q4 test trips), or mid-month for real property. You can elect Section 179 per asset with the annual dollar limit and taxable-income limitation tracked, including carryforward of disallowed amounts. Bonus depreciation applies at the current statutory percentage with election-out available by class. Output ties to Form 4562 line items. ADS is available where elected or required."}},{"@type":"Question","name":"What about state payroll taxes and multi-state employees?","acceptedAnswer":{"@type":"Answer","text":"The $99/year payroll update ships current Federal withholding tables, Social Security wage base, Medicare rates, and state withholding tables for all 50 states plus DC. Each employee can be assigned a work state for SUI/SIT, and the system computes state withholding accordingly. Local taxes (city, school district, county) are supported for the common jurisdictions but vary - if your client is in a heavy local-tax area like Ohio or Pennsylvania, verify the specific locality is covered before committing. Quarterly Form 941 and annual Form 940 are generated from the same payroll data."}},{"@type":"Question","name":"What if my client is on a Mac or wants to work from their phone?","acceptedAnswer":{"@type":"Answer","text":"FreshLedger Pro is a Windows desktop application. On macOS it runs inside a Windows VM (Parallels, VMware Fusion, UTM), which works but adds setup friction. There is no native macOS build and no native iOS or Android mobile app - so a client who needs to invoice from their phone in the field or snap receipt photos at a job site is not the right fit. For those clients, a cloud tool with mobile is the better recommendation. For desktop-based clients - most professional services, rentals, contractors with an office - it fits cleanly."}}]}</script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#0A1628;line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:#3498DB;text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+.nav{background:#0A1628;color:#fff;padding:16px 0;position:sticky;top:0;z-index:50}
+.nav-inner{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{color:#fff;font-weight:800;font-size:18px;text-decoration:none}
+.brand:hover{text-decoration:none}
+.brand .pro{color:#1ABC9C}
+.nav-links{display:flex;gap:22px;flex-wrap:wrap;align-items:center}
+.nav-links a{color:#cdd5e0;font-size:14px;font-weight:500}
+.nav-links a:hover{color:#fff;text-decoration:none}
+.nav-buy{background:#1ABC9C;color:#0A1628;padding:8px 16px;border-radius:6px;font-weight:700;font-size:14px}
+.nav-buy:hover{background:#15a387;text-decoration:none;color:#0A1628}
+.hero{background:linear-gradient(180deg,#0A1628 0%,#142844 100%);color:#fff;padding:64px 0 56px}
+.hero h1{font-size:40px;line-height:1.15;margin:0 0 16px;font-weight:800;letter-spacing:-0.02em}
+.hero .lead{font-size:19px;color:#cdd5e0;margin:0 0 24px;max-width:760px}
+.pill{display:inline-block;background:rgba(26,188,156,.15);color:#1ABC9C;padding:6px 12px;border-radius:99px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:16px}
+.section{padding:48px 0}
+.section h2{font-size:28px;margin:0 0 18px;letter-spacing:-0.01em}
+.section h3{font-size:20px;margin:24px 0 10px}
+.section p{margin:0 0 14px}
+.prose{font-size:16.5px;line-height:1.7}
+.cta-block{background:#0A1628;color:#fff;padding:40px 0;margin:48px 0;border-radius:14px}
+.cta-block .wrap{display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+.cta-block h3{color:#fff;font-size:24px;margin:0}
+.cta-block .sub{color:#cdd5e0;font-size:15px;margin:0}
+.cta-btn{display:inline-block;background:#1ABC9C;color:#0A1628;padding:14px 28px;border-radius:8px;font-weight:800;font-size:17px;text-decoration:none;transition:background .15s}
+.cta-btn:hover{background:#15a387;text-decoration:none;color:#0A1628}
+.cta-note{color:#94a3b8;font-size:13px;margin-top:6px}
+.grid{display:grid;gap:16px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{background:#f6f8fb;border:1px solid #e3e8ef;border-radius:10px;padding:20px}
+.card h4{margin:0 0 8px;font-size:16px}
+.card p{margin:0;font-size:14.5px;color:#42526e}
+.faq-item{border-bottom:1px solid #e3e8ef;padding:18px 0}
+.faq-item:last-child{border-bottom:none}
+.faq-q{font-weight:700;font-size:16.5px;margin-bottom:8px;color:#0A1628}
+.faq-a{color:#42526e;font-size:15.5px}
+.tag-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.tag{background:#eef2f7;color:#0A1628;padding:5px 11px;border-radius:99px;font-size:12.5px;font-weight:600}
+.tradeoff{background:#fff7ed;border-left:4px solid #f59e0b;padding:18px 22px;border-radius:6px;margin:18px 0}
+.tradeoff h3{margin:0 0 8px;color:#92400e}
+.footer{background:#0A1628;color:#94a3b8;padding:40px 0 32px;margin-top:60px;font-size:14px}
+.footer a{color:#cdd5e0}
+.footer .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.footer h5{color:#fff;font-size:13px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 14px}
+.footer ul{list-style:none;padding:0;margin:0}
+.footer li{margin-bottom:6px}
+.footer .copy{margin-top:30px;padding-top:20px;border-top:1px solid #1f3358;text-align:center;font-size:13px}
+.cross-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+.cross-link{display:block;background:#f6f8fb;border:1px solid #e3e8ef;padding:10px 14px;border-radius:8px;color:#0A1628;font-weight:500;font-size:14.5px;transition:all .15s}
+.cross-link:hover{background:#0A1628;color:#fff;text-decoration:none;border-color:#0A1628}
+@media(max-width:720px){
+  .hero{padding:48px 0 40px}.hero h1{font-size:30px}.hero .lead{font-size:16.5px}
+  .section{padding:36px 0}.section h2{font-size:23px}
+  .grid-3,.grid-2,.cross-grid,.footer .cols{grid-template-columns:1fr}
+  .nav-links{font-size:13px;gap:14px}
+}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="wrap nav-inner">
+<a class="brand" href="/">📒 FreshLedger <span class="pro">Pro</span></a>
+<div class="nav-links">
+  <a href="/features/depreciation-schedule">Features</a>
+  <a href="/pricing">Pricing</a>
+  <a href="/accountants">For Accountants</a>
+  <a href="/about">About</a>
+  <a class="nav-buy" href="https://payhip.com/b/xRgK4">Buy $799</a>
+</div>
+</div></nav>
+<header class="hero"><div class="wrap">
+  <span class="pill">For CPAs and Tax Preparers</span>
+  <h1>Accounting Software for CPAs and Tax Preparers: Review Client Books, Post Adjusting Entries, and Run Depreciation in One Desktop File</h1>
+  <p class="lead">If you prepare returns or review books for small business clients, your real bottleneck isn&#39;t entering invoices - it&#39;s untangling whatever your client gave you. You need a clean trial balance, room to post year-end adjusting journal entries, a depreciation schedule that actually ties to the return, and a way to hand the file back without breaking anything. Cloud bookkeeping tools optimize for the business owner, not the preparer. The chart of accounts is locked down, JE access is buried, and depreciation is an afterthought. FreshLedger Pro is built the other direction: a real double-entry general ledger on Windows desktop, full MACRS depreciation with Section 179 and bonus, and a free Accountant Edition you install on your own machine to review the client&#39;s file. One $799 license per client engagement covers the bookkeeping side; your copy is free.</p>
+  <p><a class="cta-btn" href="https://payhip.com/b/xRgK4">Buy FreshLedger Pro &mdash; $799</a></p>
+</div></header>
+
+<section class="section"><div class="wrap prose">
+  <h2>Why FreshLedger fits CPAs and Tax Preparers</h2>
+  <p>Four capabilities matter most for CPAs and tax preparers reviewing client work in FreshLedger Pro.
+
+First, free Accountant Edition. Your client buys FreshLedger Pro for $799. You install the Accountant Edition on your workstation at no charge. You open their backup file, post adjusting journal entries, run reports, then send the file back. You don&#39;t pay per client and you don&#39;t pay a monthly seat fee to look at their books in January and February.
+
+Second, a real double-entry ledger with unrestricted journal entry access. You can post adjusting entries directly - accrued payroll, prepaid insurance amortization, depreciation true-ups, owner distribution reclassifications, bad debt write-offs - without fighting a UI designed to prevent the business owner from breaking things. You get a working trial balance, an adjusted trial balance, and a post-closing trial balance. Reversing entries are supported for accruals that need to flip on the first of the next period.
+
+Third, full MACRS depreciation built in. FreshLedger Pro tracks assets by MACRS class - 5-year (vehicles, computers), 7-year (office furniture, most equipment), 15-year (qualified improvement property and land improvements), 27.5-year (residential rental), 39-year (nonresidential real). It applies the correct convention (half-year, mid-quarter when the 40% test trips, mid-month for real property), handles Section 179 elections with the income limitation, and computes bonus depreciation at the current phase-down rate. The schedule prints in a format you can tie directly to Form 4562.
+
+Fourth, clean export to the return. Trial balance exports to CSV. The depreciation schedule exports to CSV. Payroll totals reconcile to Form 941 quarterly filings and Form 940 annual FUTA, with year-end W-2 and 1099-NEC generation from the same data file. You&#39;re not retyping numbers from a PDF into your tax software - you&#39;re moving a structured file.</p>
+</div></section>
+
+<section class="section"><div class="wrap prose">
+  <h2>How you'll actually use it</h2>
+  <p>Workflow 1: Year-end review for an S-corp client. The client emails you a backup of their FreshLedger file in mid-January. You open it in the free Accountant Edition. You run an unadjusted trial balance, tie cash to the December bank statements (the client imported them via OFX during the year), then start posting adjustments. You accrue the December payroll that paid on January 3rd, book the depreciation for the new $32,000 truck (5-year MACRS, half-year convention, with a Section 179 election up to the business-income limit), reclassify $18,000 of owner draws out of an expense account into the shareholder distribution equity account, and book the health insurance add-back to the &gt;2% shareholder&#39;s W-2 Box 1. You print the adjusted trial balance and roll it into the 1120-S.
+
+Workflow 2: Rental property depreciation for a Schedule E client. The client owns three single-family rentals. You set up each building as a 27.5-year residential MACRS asset using mid-month convention, with land carved out as non-depreciable. A new roof placed in service in June is set up as a separate 27.5-year asset starting that month. A $4,200 appliance package goes in as 5-year property. FreshLedger computes the current-year depreciation for each asset and prints a schedule that maps line-by-line to Form 4562 and Schedule E.
+
+Workflow 3: Quarterly payroll review for a small employer client. The client runs payroll in FreshLedger throughout the quarter using current-year tax tables (the $99 annual update keeps Federal withholding, Social Security wage base, and state tables current). At quarter end you open the file, run the Form 941 worksheet, tie wages and withholding to the payroll register, and confirm the Federal tax deposits made during the quarter. At year-end the same data feeds W-2s for employees and 1099-NECs for contractors paid $600 or more.</p>
+</div></section>
+
+<section class="section"><div class="wrap prose">
+  <h2>Industry-specific accounting handled</h2>
+  <p>The technical pieces a preparer actually checks are all here. Depreciation follows IRS Pub 946: MACRS GDS as default, with the option to elect ADS for assets used 50% or less for business or where the client wants longer recovery. The half-year convention applies to personal property unless more than 40% of the year&#39;s additions land in Q4, triggering mid-quarter; real property uses mid-month. Section 179 is tracked with the annual dollar limit and the taxable-income limitation, with disallowed amounts carrying forward. Bonus depreciation applies at the current statutory percentage (phasing down from 100% under the TCJA schedule) and can be elected out by class.
+
+On the payroll side, the system computes employer and employee FICA against the current Social Security wage base, applies the Additional Medicare 0.9% over $200,000 of wages, and supports both the 2020+ Form W-4 (no allowances, with Step 2 multi-job and Step 4 adjustments) and pre-2020 W-4s for employees who never refiled. Federal unemployment is tracked for Form 940 with the 0.6% effective rate after state credit. Contractors are tracked separately for 1099-NEC (services) and 1099-MISC (rents, royalties, other).
+
+For S-corp clients, the chart of accounts supports separate equity accounts for capital stock, additional paid-in capital, retained earnings, and shareholder distributions - so AAA reconciliation at year-end is straightforward.</p>
+</div></section>
+
+<section class="section"><div class="wrap prose">
+  <h2>The pricing math for CPAs and Tax Preparers</h2>
+  <p>Your client pays $799 once for FreshLedger Pro. Your Accountant Edition is free. If they run payroll, the $99/year tax table update is optional but practically required for accurate withholding.
+
+Compare that to a cloud subscription where the client pays roughly $90-$200/month ($1,080-$2,400/year) for the tier that includes payroll, plus an accountant seat that may or may not be free. Over a three-year engagement, your client spends $799 + $297 in payroll updates - under $1,100 total - versus $3,000-$7,000 on a subscription. For a CPA managing 30 small-business clients, steering even half of them to a one-time-purchase desktop product is a meaningful client-side cost reduction you can point to in your engagement letter.</p>
+</div></section>
+
+<section class="section"><div class="wrap prose">
+  <div class="tradeoff">
+    <h3>Where FreshLedger is NOT the right fit</h3>
+    <p>FreshLedger Pro is not right for every client you serve. If your client needs real-time multi-user access - a bookkeeper in one office and an AP clerk in another, both in the file at the same time - this is the wrong tool. The file is single-user at a time. If your client runs their business from a phone and expects to snap photos of receipts on the go, there&#39;s no native mobile app. If your client refuses to download bank activity manually, note that FreshLedger does not connect to live bank feeds; transactions come in via CSV, OFX, QFX, or QBO files downloaded from the bank&#39;s website. And if the client is on a Mac without a Windows VM, it won&#39;t run natively. For those clients, recommend a cloud tool. For everyone else, the math and the workflow favor desktop.</p>
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap"><div class="cta-block"><div class="wrap">
+<h3>Ready to own your books?</h3>
+<p class="sub">One-time-purchase accounting software with built-in payroll, full depreciation handling, and a free Accountant Edition for your CPA.</p>
+<a class="cta-btn" href="https://payhip.com/b/xRgK4">Buy FreshLedger Pro &mdash; $799</a>
+<p class="cta-note">One-time purchase. No subscription. Free Accountant Edition included.</p>
+</div></div></div></section>
+
+<section class="section"><div class="wrap">
+  <h2>Frequently asked questions</h2>
+  <div><div class="faq-item"><div class="faq-q">How does the free Accountant Edition actually work?</div><div class="faq-a">Your client installs FreshLedger Pro on their Windows machine and works in it day-to-day. When they&#39;re ready for review, they create a backup file and send it to you. You install the free Accountant Edition on your own Windows workstation, restore the backup, and work in the file directly - posting adjusting journal entries, running trial balances, reviewing the depreciation schedule, reconciling payroll. When you&#39;re done, you send the file back. There&#39;s no per-client fee, no monthly seat, and no separate login. The Accountant Edition is a no-cost download tied to FreshLedger Pro.</div></div><div class="faq-item"><div class="faq-q">Can I post adjusting journal entries and reversing entries?</div><div class="faq-a">Yes. FreshLedger Pro is a real double-entry general ledger with unrestricted JE access in the Accountant Edition. You can post standard adjusting entries (accruals, deferrals, depreciation, reclassifications), mark entries as reversing so they flip on the first day of the next period, and tag entries to a specific period for clean trial balance cutoffs. You get an unadjusted trial balance, an adjusted trial balance, and a post-closing trial balance. Entries you post are clearly attributable so the client can see what you changed when they reopen the file.</div></div><div class="faq-item"><div class="faq-q">Does the depreciation module handle Section 179 and bonus depreciation correctly?</div><div class="faq-a">Yes. Each asset is assigned a MACRS class (5, 7, 15, 27.5, or 39 year, among others), a placed-in-service date, and a convention - half-year, mid-quarter (auto-applied when the 40% Q4 test trips), or mid-month for real property. You can elect Section 179 per asset with the annual dollar limit and taxable-income limitation tracked, including carryforward of disallowed amounts. Bonus depreciation applies at the current statutory percentage with election-out available by class. Output ties to Form 4562 line items. ADS is available where elected or required.</div></div><div class="faq-item"><div class="faq-q">What about state payroll taxes and multi-state employees?</div><div class="faq-a">The $99/year payroll update ships current Federal withholding tables, Social Security wage base, Medicare rates, and state withholding tables for all 50 states plus DC. Each employee can be assigned a work state for SUI/SIT, and the system computes state withholding accordingly. Local taxes (city, school district, county) are supported for the common jurisdictions but vary - if your client is in a heavy local-tax area like Ohio or Pennsylvania, verify the specific locality is covered before committing. Quarterly Form 941 and annual Form 940 are generated from the same payroll data.</div></div><div class="faq-item"><div class="faq-q">What if my client is on a Mac or wants to work from their phone?</div><div class="faq-a">FreshLedger Pro is a Windows desktop application. On macOS it runs inside a Windows VM (Parallels, VMware Fusion, UTM), which works but adds setup friction. There is no native macOS build and no native iOS or Android mobile app - so a client who needs to invoice from their phone in the field or snap receipt photos at a job site is not the right fit. For those clients, a cloud tool with mobile is the better recommendation. For desktop-based clients - most professional services, rentals, contractors with an office - it fits cleanly.</div></div></div>
+</div></section>
+
+<footer class="footer"><div class="wrap">
+<div class="cols">
+<div><h5>Product</h5><ul>
+<li><a href="/pricing">Pricing</a></li>
+<li><a href="/features/depreciation-schedule">Depreciation</a></li>
+<li><a href="/features/payroll-built-in">Payroll</a></li>
+<li><a href="/features/free-accountant-edition">Accountant Edition</a></li>
+<li><a href="/features/iif-csv-import">QuickBooks Import</a></li>
+</ul></div>
+<div><h5>Compare</h5><ul>
+<li><a href="/vs/quickbooks-online">vs QuickBooks Online</a></li>
+<li><a href="/vs/quickbooks-desktop">vs QuickBooks Desktop</a></li>
+<li><a href="/vs/xero">vs Xero</a></li>
+<li><a href="/vs/wave">vs Wave</a></li>
+<li><a href="/vs/sage-50">vs Sage 50</a></li>
+</ul></div>
+<div><h5>Company</h5><ul>
+<li><a href="/about">About</a></li>
+<li><a href="/accountants">For CPAs</a></li>
+<li><a href="mailto:support@buyappsonce.com">Support</a></li>
+<li><a href="https://payhip.com/b/xRgK4">Buy on Payhip</a></li>
+</ul></div>
+</div>
+<p class="copy">&copy; 2026 The Super Simple Software Company &middot; FreshLedger Pro is a one-time purchase. Optional payroll tax-table updates $99/year.</p>
+</div></footer>
+</body></html>

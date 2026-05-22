@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>E-commerce Sellers: Accounting Software for Multi-Channel Books</title>
+<meta name="description" content="FreshLedger Pro is desktop accounting for e-commerce sellers: CSV import from Shopify, Amazon, Etsy, plus inventory cost tracking, COGS, and sales tax.">
+<link rel="canonical" href="https://freshledgerpro.com/for/ecommerce-sellers/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="E-commerce Sellers: Accounting Software for Multi-Channel Books">
+<meta property="og:description" content="FreshLedger Pro is desktop accounting for e-commerce sellers: CSV import from Shopify, Amazon, Etsy, plus inventory cost tracking, COGS, and sales tax.">
+<meta property="og:url" content="https://freshledgerpro.com/for/ecommerce-sellers/">
+<meta property="og:image" content="https://freshledgerpro.com/assets/freshledger-og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="E-commerce Sellers: Accounting Software for Multi-Channel Books">
+<meta name="twitter:description" content="FreshLedger Pro is desktop accounting for e-commerce sellers: CSV import from Shopify, Amazon, Etsy, plus inventory cost tracking, COGS, and sales tax.">
+<meta name="twitter:image" content="https://freshledgerpro.com/assets/freshledger-og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"FreshLedger Pro","applicationCategory":"FinanceApplication","operatingSystem":"Windows","offers":{"@type":"Offer","price":"799","priceCurrency":"USD","url":"https://payhip.com/b/xRgK4","availability":"https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does FreshLedger Pro connect directly to Shopify or Amazon?","acceptedAnswer":{"@type":"Answer","text":"No. There is no live API integration with sales channels. The workflow is: download the payout or settlement CSV from Shopify, Amazon Seller Central, Etsy, eBay, PayPal, or Stripe, then import it into FreshLedger. You map the columns to GL accounts the first time and save the mapping; subsequent imports are a few clicks. For most sellers this takes 15-30 minutes per channel per month. If you want fully automated channel sync with no CSV step, a tool like A2X feeding into a cloud ledger is a better fit than FreshLedger."}},{"@type":"Question","name":"How does FreshLedger handle inventory and COGS for a multi-SKU store?","acceptedAnswer":{"@type":"Answer","text":"Inventory is tracked per SKU at unit cost using FIFO or weighted average - you pick the method and apply it consistently, as the IRS requires. When you receive a purchase order, you enter quantity and landed cost (you can allocate freight and duty across units). When sales import, the system relieves inventory at the appropriate cost layer and posts COGS to the sale period. At year end you run a physical count and post shrinkage adjustments. The result is a real gross margin on your P&L and a defensible inventory number on the balance sheet."}},{"@type":"Question","name":"How do I handle marketplace-collected sales tax versus tax I collect myself?","acceptedAnswer":{"@type":"Answer","text":"Use separate GL accounts. Marketplace-facilitated tax (Amazon, Etsy, eBay, Walmart collect and remit in most states) posts to a tracking account that nets to zero - you record it as collected and immediately as remitted by the marketplace. Tax you collect on your own Shopify or WooCommerce store posts to 2200-Sales Tax Payable as a real liability that you remit on your state return. When you file, the liability account balance is the number you owe. Both flows are captured in your CSV import mapping once you set it up."}},{"@type":"Question","name":"Can my CPA review my books at year end?","acceptedAnswer":{"@type":"Answer","text":"Yes. FreshLedger Pro includes a free Accountant Edition for your CPA. You send them a backup of your company file, they open it in Accountant Edition, make adjusting journal entries (depreciation true-ups, accrual adjustments, owner distributions, M-1 book-to-tax differences), and send the file back. They can also export trial balance, general ledger, and the depreciation schedule directly to whatever tax prep software they use. No subscription, no per-user fee for the accountant."}},{"@type":"Question","name":"I'm an S-corp owner taking a reasonable salary. Does FreshLedger handle that?","acceptedAnswer":{"@type":"Answer","text":"Yes, with the $99/year payroll tax table update. You set yourself up as an employee with a W-4 (2020 or later version), run payroll on whatever schedule you want, and FreshLedger calculates federal withholding, Social Security, Medicare, and federal unemployment. It produces the numbers for Form 941 quarterly and Form 940 annually, and W-2s at year end. State withholding and SUTA are supported for most states. The $99 update is only required in years you actually run payroll - if you skip a year, you skip the fee."}}]}</script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#0A1628;line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:#3498DB;text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+.nav{background:#0A1628;color:#fff;padding:16px 0;position:sticky;top:0;z-index:50}
+.nav-inner{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{color:#fff;font-weight:800;font-size:18px;text-decoration:none}
+.brand:hover{text-decoration:none}
+.brand .pro{color:#1ABC9C}
+.nav-links{display:flex;gap:22px;flex-wrap:wrap;align-items:center}
+.nav-links a{color:#cdd5e0;font-size:14px;font-weight:500}
+.nav-links a:hover{color:#fff;text-decoration:none}
+.nav-buy{background:#1ABC9C;color:#0A1628;padding:8px 16px;border-radius:6px;font-weight:700;font-size:14px}
+.nav-buy:hover{background:#15a387;text-decoration:none;color:#0A1628}
+.hero{background:linear-gradient(180deg,#0A1628 0%,#142844 100%);color:#fff;padding:64px 0 56px}
+.hero h1{font-size:40px;line-height:1.15;margin:0 0 16px;font-weight:800;letter-spacing:-0.02em}
+.hero .lead{font-size:19px;color:#cdd5e0;margin:0 0 24px;max-width:760px}
+.pill{display:inline-block;background:rgba(26,188,156,.15);color:#1ABC9C;padding:6px 12px;border-radius:99px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:16px}
+.section{padding:48px 0}
+.section h2{font-size:28px;margin:0 0 18px;letter-spacing:-0.01em}
+.section h3{font-size:20px;margin:24px 0 10px}
+.section p{margin:0 0 14px}
+.prose{font-size:16.5px;line-height:1.7}
+.cta-block{background:#0A1628;color:#fff;padding:40px 0;margin:48px 0;border-radius:14px}
+.cta-block .wrap{display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+.cta-block h3{color:#fff;font-size:24px;margin:0}
+.cta-block .sub{color:#cdd5e0;font-size:15px;margin:0}
+.cta-btn{display:inline-block;background:#1ABC9C;color:#0A1628;padding:14px 28px;border-radius:8px;font-weight:800;font-size:17px;text-decoration:none;transition:background .15s}
+.cta-btn:hover{background:#15a387;text-decoration:none;color:#0A1628}
+.cta-note{color:#94a3b8;font-size:13px;margin-top:6px}
+.grid{display:grid;gap:16px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{background:#f6f8fb;border:1px solid #e3e8ef;border-radius:10px;padding:20px}
+.card h4{margin:0 0 8px;font-size:16px}
+.card p{margin:0;font-size:14.5px;color:#42526e}
+.faq-item{border-bottom:1px solid #e3e8ef;padding:18px 0}
+.faq-item:last-child{border-bottom:none}
+.faq-q{font-weight:700;font-size:16.5px;margin-bottom:8px;color:#0A1628}
+.faq-a{color:#42526e;font-size:15.5px}
+.tag-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.tag{background:#eef2f7;color:#0A1628;padding:5px 11px;border-radius:99px;font-size:12.5px;font-weight:600}
+.tradeoff{background:#fff7ed;border-left:4px solid #f59e0b;padding:18px 22px;border-radius:6px;margin:18px 0}
+.tradeoff h3{margin:0 0 8px;color:#92400e}
+.footer{background:#0A1628;color:#94a3b8;padding:40px 0 32px;margin-top:60px;font-size:14px}
+.footer a{color:#cdd5e0}
+.footer .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.footer h5{color:#fff;font-size:13px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 14px}
+.footer ul{list-style:none;padding:0;margin:0}
+.footer li{margin-bottom:6px}
+.footer .copy{margin-top:30px;padding-top:20px;border-top:1px solid #1f3358;text-align:center;font-size:13px}
+.cross-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+.cross-link{display:block;background:#f6f8fb;border:1px solid #e3e8ef;padding:10px 14px;border-radius:8px;color:#0A1628;font-weight:500;font-size:14.5px;transition:all .15s}
+.cross-link:hover{background:#0A1628;color:#fff;text-decoration:none;border-color:#0A1628}
+@media(max-width:720px){
+  .hero{padding:48px 0 40px}.hero h1{font-size:30px}.hero .lead{font-size:16.5px}
+  .section{padding:36px 0}.section h2{font-size:23px}
+  .grid-3,.grid-2,.cross-grid,.footer .cols{grid-template-columns:1fr}
+  .nav-links{font-size:13px;gap:14px}
+}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="wrap nav-inner">
+<a class="brand" href="/">📒 FreshLedger <span class="pro">Pro</span></a>
+<div class="nav-links">
+  <a href="/features/depreciation-schedule">Features</a>
+  <a href="/pricing">Pricing</a>
+  <a href="/accountants">For Accountants</a>
+  <a href="/about">About</a>
+  <a class="nav-buy" href="https://payhip.com/b/xRgK4">Buy $799</a>
+</div>
+</div></nav>
+<header class="hero"><div class="wrap">
+  <span class="pill">For E-commerce Sellers</span>
+  <h1>Accounting Software for E-commerce Sellers: Reconcile Shopify, Amazon, and Etsy Payouts to Real COGS and Sales Tax</h1>
+  <p class="lead">If you sell on Shopify, Amazon, Etsy, eBay, or Walmart, your bookkeeping pain is not data entry - it&#39;s reconciliation. Each platform deposits a net payout that already has fees, refunds, chargebacks, marketplace-collected sales tax, and shipping label costs netted out. Your bank shows one number; your gross sales are a different number; your taxable income is a third number. On top of that, you need to track inventory cost per SKU so COGS hits the P&amp;L in the period the unit actually sold, not when you bought the case from your supplier. FreshLedger Pro is a Windows desktop double-entry system built for sellers who want to own their books and stop paying a monthly SaaS bill that scales with their order count. You import a CSV from each channel, map the columns once, and reconcile the payout to gross sales, fees, refunds, and sales tax in a single journal entry.</p>
+  <p><a class="cta-btn" href="https://payhip.com/b/xRgK4">Buy FreshLedger Pro &mdash; $799</a></p>
+</div></header>
+
+<section class="section"><div class="wrap prose">
+  <h2>Why FreshLedger fits E-commerce Sellers</h2>
+  <p>Four FreshLedger Pro capabilities map directly to how an e-commerce seller actually closes the month.
+
+First, CSV/OFX/QFX/QBO import handles any platform. Shopify Payments payout reports, Amazon Settlement reports (the long one with 30+ transaction types), Etsy&#39;s monthly statement, PayPal activity, Stripe balance transactions - they all download as CSV. You map columns to accounts once per channel, save the mapping, and reuse it every month. The import creates a split journal entry: debit cash for the net payout, credit gross sales, debit merchant fees, debit refunds, credit sales tax payable. That&#39;s the entry your CPA actually wants to see.
+
+Second, inventory is tracked at unit cost. When you receive a PO from your supplier, you enter quantity and landed cost (product + freight + duty allocated per unit). When a sale imports, FreshLedger relieves inventory at average cost or FIFO and posts COGS to the period of the sale. Your gross margin on the P&amp;L is real, not a guess.
+
+Third, sales tax liability is a real GL account, not a spreadsheet. Marketplace-facilitated tax (Amazon, Etsy, eBay collect and remit for you in most states) is tracked separately from tax you collected on your own Shopify store and still owe to the state. When you file your state return, the liability account is the number.
+
+Fourth, MACRS depreciation handles the warehouse side of the business. The forklift, the shelving, the label printers, the laptop, the leasehold improvements on your fulfillment space - all of it goes on the asset register with the right class life (5-year for computers, 7-year for office furniture, 15-year for qualified improvement property), the right convention (half-year or mid-quarter per IRS Pub 946), and Section 179 or bonus depreciation elected per asset where it makes sense.</p>
+</div></section>
+
+<section class="section"><div class="wrap prose">
+  <h2>How you'll actually use it</h2>
+  <p>Workflow 1: Monthly Shopify reconciliation. On the first of the month, download the Shopify Payments payout CSV and the orders export. Import the payout CSV into FreshLedger - the saved mapping splits the deposit into gross sales (credit 4000-Sales), processing fees (debit 6100-Merchant Fees), refunds (debit 4900-Refunds), and sales tax collected (credit 2200-Sales Tax Payable). Open the orders export, run the inventory relief routine: each SKU sold is matched to its on-hand cost layer, COGS posts to 5000, inventory credits out of 1300. Total time once the mapping is built: about 20 minutes for a store doing $50K/month.
+
+Workflow 2: Amazon settlement close. Amazon&#39;s settlement report is denser - FBA fees, storage fees, long-term storage fees, removal fees, advertising charges, reserves. Import the settlement CSV. The mapping splits across roughly a dozen accounts: 4000-Sales, 6110-Amazon Referral Fees, 6120-FBA Fulfillment Fees, 6130-Storage Fees, 6200-PPC Advertising, 1310-Amazon Reserve (asset, since it&#39;s your money they&#39;re holding), 2200-Sales Tax Payable (marketplace-collected, tracked but not owed by you). The reserve account reconciles to Amazon&#39;s reported reserve balance at month end.
+
+Workflow 3: Year-end inventory and depreciation close. Run a physical count, enter shrinkage adjustments against 5100-Inventory Shrinkage. Run the depreciation schedule: FreshLedger calculates current-year MACRS for every asset on the register. The $4,200 label printer you bought in Q2 took half-year convention, 5-year class, and you elected Section 179 to expense the full amount - it shows on Form 4562 line 6 with the carryforward calculated if your business income limited the deduction. Print the depreciation schedule and hand it, plus a backup of the company file, to your CPA&#39;s free Accountant Edition.</p>
+</div></section>
+
+<section class="section"><div class="wrap prose">
+  <h2>Industry-specific accounting handled</h2>
+  <p>E-commerce sellers live with a specific set of accounting and tax rules. Inventory must be tracked under IRC Section 471 unless you qualify for the small-business taxpayer exception under Section 471(c) (under the inflation-adjusted gross receipts threshold, currently around $30M). Even if you qualify to expense inventory as non-incidental materials and supplies, most lenders and serious CPAs still want a real perpetual inventory and COGS calculation. Cost methods - FIFO, weighted average, or specific identification - must be applied consistently; LIFO is rare in e-commerce and requires Form 970.
+
+Sales tax post-Wayfair is the other big one. You have economic nexus in any state where you cross the threshold (commonly $100K in sales or 200 transactions, varies by state). Marketplace facilitator laws shift the collection burden to Amazon, Etsy, eBay, and Walmart in most states, but you still report those sales on your state return as gross sales with a marketplace deduction. Direct sales through your own Shopify or WooCommerce store remain your responsibility to collect and remit.
+
+For entity tax, most e-commerce sellers are S-corps or single-member LLCs filing Schedule C. COGS flows to Form 1125-A (for 1120-S) or Schedule C Part III. Section 179 and bonus depreciation elections happen on Form 4562. Contractors paid $600+ for services (photographers, VAs, designers) get 1099-NEC.</p>
+</div></section>
+
+<section class="section"><div class="wrap prose">
+  <h2>The pricing math for E-commerce Sellers</h2>
+  <p>A seller doing $30K-$500K/year in revenue typically pays $30-$70/month for a cloud bookkeeping subscription plus $20-$50/month for an inventory or channel-sync add-on. Call it $80/month conservatively - $960/year, every year, forever, with price increases. FreshLedger Pro is $799 one-time. If you run payroll for yourself as an S-corp owner or for a warehouse employee, the optional payroll tax table update is $99/year - only needed in years you actually run payroll. Year one: $799 (or $898 with payroll). Year two onward: $0, or $99 if you need fresh payroll tables. By year three you&#39;re ahead by roughly $2,000, and the gap widens every year. You also keep working if you cancel nothing, because there is nothing to cancel.</p>
+</div></section>
+
+<section class="section"><div class="wrap prose">
+  <div class="tradeoff">
+    <h3>Where FreshLedger is NOT the right fit</h3>
+    <p>FreshLedger Pro is not the right tool for every e-commerce seller. If you want order data to flow automatically from Shopify or Amazon into your books with no CSV step, you want A2X, Link My Books, or a native cloud integration - we don&#39;t have live API connections to sales channels. If you need your VA in the Philippines and your bookkeeper in Texas both working in the file at the same time, FreshLedger is single-user-at-a-time on a shared file; cloud tools handle that better. If you run your business from your phone and want to check sales on the go, there is no mobile app. And FreshLedger is Windows-only - Mac users run it in Parallels or a Windows VM, which works but is friction. Finally, bank transactions come in via CSV/OFX download, not automatic feeds.</p>
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap"><div class="cta-block"><div class="wrap">
+<h3>Ready to own your books?</h3>
+<p class="sub">One-time-purchase accounting software with built-in payroll, full depreciation handling, and a free Accountant Edition for your CPA.</p>
+<a class="cta-btn" href="https://payhip.com/b/xRgK4">Buy FreshLedger Pro &mdash; $799</a>
+<p class="cta-note">One-time purchase. No subscription. Free Accountant Edition included.</p>
+</div></div></div></section>
+
+<section class="section"><div class="wrap">
+  <h2>Frequently asked questions</h2>
+  <div><div class="faq-item"><div class="faq-q">Does FreshLedger Pro connect directly to Shopify or Amazon?</div><div class="faq-a">No. There is no live API integration with sales channels. The workflow is: download the payout or settlement CSV from Shopify, Amazon Seller Central, Etsy, eBay, PayPal, or Stripe, then import it into FreshLedger. You map the columns to GL accounts the first time and save the mapping; subsequent imports are a few clicks. For most sellers this takes 15-30 minutes per channel per month. If you want fully automated channel sync with no CSV step, a tool like A2X feeding into a cloud ledger is a better fit than FreshLedger.</div></div><div class="faq-item"><div class="faq-q">How does FreshLedger handle inventory and COGS for a multi-SKU store?</div><div class="faq-a">Inventory is tracked per SKU at unit cost using FIFO or weighted average - you pick the method and apply it consistently, as the IRS requires. When you receive a purchase order, you enter quantity and landed cost (you can allocate freight and duty across units). When sales import, the system relieves inventory at the appropriate cost layer and posts COGS to the sale period. At year end you run a physical count and post shrinkage adjustments. The result is a real gross margin on your P&amp;L and a defensible inventory number on the balance sheet.</div></div><div class="faq-item"><div class="faq-q">How do I handle marketplace-collected sales tax versus tax I collect myself?</div><div class="faq-a">Use separate GL accounts. Marketplace-facilitated tax (Amazon, Etsy, eBay, Walmart collect and remit in most states) posts to a tracking account that nets to zero - you record it as collected and immediately as remitted by the marketplace. Tax you collect on your own Shopify or WooCommerce store posts to 2200-Sales Tax Payable as a real liability that you remit on your state return. When you file, the liability account balance is the number you owe. Both flows are captured in your CSV import mapping once you set it up.</div></div><div class="faq-item"><div class="faq-q">Can my CPA review my books at year end?</div><div class="faq-a">Yes. FreshLedger Pro includes a free Accountant Edition for your CPA. You send them a backup of your company file, they open it in Accountant Edition, make adjusting journal entries (depreciation true-ups, accrual adjustments, owner distributions, M-1 book-to-tax differences), and send the file back. They can also export trial balance, general ledger, and the depreciation schedule directly to whatever tax prep software they use. No subscription, no per-user fee for the accountant.</div></div><div class="faq-item"><div class="faq-q">I&#39;m an S-corp owner taking a reasonable salary. Does FreshLedger handle that?</div><div class="faq-a">Yes, with the $99/year payroll tax table update. You set yourself up as an employee with a W-4 (2020 or later version), run payroll on whatever schedule you want, and FreshLedger calculates federal withholding, Social Security, Medicare, and federal unemployment. It produces the numbers for Form 941 quarterly and Form 940 annually, and W-2s at year end. State withholding and SUTA are supported for most states. The $99 update is only required in years you actually run payroll - if you skip a year, you skip the fee.</div></div></div>
+</div></section>
+
+<footer class="footer"><div class="wrap">
+<div class="cols">
+<div><h5>Product</h5><ul>
+<li><a href="/pricing">Pricing</a></li>
+<li><a href="/features/depreciation-schedule">Depreciation</a></li>
+<li><a href="/features/payroll-built-in">Payroll</a></li>
+<li><a href="/features/free-accountant-edition">Accountant Edition</a></li>
+<li><a href="/features/iif-csv-import">QuickBooks Import</a></li>
+</ul></div>
+<div><h5>Compare</h5><ul>
+<li><a href="/vs/quickbooks-online">vs QuickBooks Online</a></li>
+<li><a href="/vs/quickbooks-desktop">vs QuickBooks Desktop</a></li>
+<li><a href="/vs/xero">vs Xero</a></li>
+<li><a href="/vs/wave">vs Wave</a></li>
+<li><a href="/vs/sage-50">vs Sage 50</a></li>
+</ul></div>
+<div><h5>Company</h5><ul>
+<li><a href="/about">About</a></li>
+<li><a href="/accountants">For CPAs</a></li>
+<li><a href="mailto:support@buyappsonce.com">Support</a></li>
+<li><a href="https://payhip.com/b/xRgK4">Buy on Payhip</a></li>
+</ul></div>
+</div>
+<p class="copy">&copy; 2026 The Super Simple Software Company &middot; FreshLedger Pro is a one-time purchase. Optional payroll tax-table updates $99/year.</p>
+</div></footer>
+</body></html>

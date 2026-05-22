@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>941 Form Software | FreshLedger Pro Quarterly Payroll Tax</title>
+<meta name="description" content="Generate Form 941, Form 940 FUTA, and state SUTA worksheets that match IRS line numbers. One-time $799 - no monthly payroll add-on fees.">
+<link rel="canonical" href="https://freshledgerpro.com/features/941-tax-forms/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="941 Form Software | FreshLedger Pro Quarterly Payroll Tax">
+<meta property="og:description" content="Generate Form 941, Form 940 FUTA, and state SUTA worksheets that match IRS line numbers. One-time $799 - no monthly payroll add-on fees.">
+<meta property="og:url" content="https://freshledgerpro.com/features/941-tax-forms/">
+<meta property="og:image" content="https://freshledgerpro.com/assets/freshledger-og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="941 Form Software | FreshLedger Pro Quarterly Payroll Tax">
+<meta name="twitter:description" content="Generate Form 941, Form 940 FUTA, and state SUTA worksheets that match IRS line numbers. One-time $799 - no monthly payroll add-on fees.">
+<meta name="twitter:image" content="https://freshledgerpro.com/assets/freshledger-og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"FreshLedger Pro","applicationCategory":"FinanceApplication","operatingSystem":"Windows","offers":{"@type":"Offer","price":"799","priceCurrency":"USD","url":"https://payhip.com/b/xRgK4","availability":"https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does FreshLedger Pro e-file Form 941 directly with the IRS?","acceptedAnswer":{"@type":"Answer","text":"No. FreshLedger Pro produces a 941 worksheet that matches the IRS form line-for-line, including Schedule B for semiweekly depositors. You transcribe the figures into the IRS fillable PDF or paper Form 941 and submit by mail or through an authorized e-file provider. Tax payments go through EFTPS as normal. This is an intentional design decision - building and maintaining a Modernized e-File (MeF) transmitter relationship is what drives the cost of subscription payroll products. Skipping that step keeps the price at a one-time $799 rather than $50 to $130 per month."}},{"@type":"Question","name":"What happens if I do not buy the $99/year payroll table update?","acceptedAnswer":{"@type":"Answer","text":"The software keeps working with whatever tax tables are currently installed. You will not lose access to prior payroll data, 941 worksheets, or the general ledger. However, federal withholding tables, Social Security wage base, state SUTA wage bases, and state withholding formulas change every year. If you run payroll into a new year without updating, your withholding amounts and FUTA/SUTA calculations will be based on prior-year rules. The $99/year update is optional but practically necessary if you are actively running payroll year over year."}},{"@type":"Question","name":"Does it handle the 2020+ redesigned Form W-4?","acceptedAnswer":{"@type":"Answer","text":"Yes. Employee records support both pre-2020 W-4s (with allowances) and the redesigned 2020+ W-4 (with Step 2 multiple jobs checkbox, Step 3 dependent credits in dollars, Step 4a other income, Step 4b deductions, and Step 4c additional withholding). The federal income tax withholding calculation uses the IRS Publication 15-T percentage method tables appropriate to the W-4 version the employee filed. You do not need to ask employees to refile a new W-4; both formats coexist."}},{"@type":"Question","name":"Can it produce Schedule B for semiweekly depositors?","acceptedAnswer":{"@type":"Answer","text":"Yes. When you mark an employer as a semiweekly schedule depositor in the payroll setup, the 941 worksheet generates Schedule B (Report of Tax Liability for Semiweekly Schedule Depositors) showing daily tax liability by deposit date for each month of the quarter. You can reconcile this against your EFTPS deposit confirmations before filing. Monthly schedule depositors instead see the Line 16 monthly tax liability breakdown on the 941 itself. The software determines deposit schedule based on the lookback period rules in IRS Publication 15."}},{"@type":"Question","name":"What about state SUTA - which states are supported?","acceptedAnswer":{"@type":"Answer","text":"All 50 states plus DC have a SUTA worksheet template with the state's wage base, contribution rate field (you enter your assigned experience rate), and quarterly contribution report layout. State income tax withholding tables are included for states that have an income tax. The worksheet is what you use to transcribe into your state's online filing portal - FreshLedger Pro does not directly connect to state unemployment agencies. Local taxes (city wage taxes, school district taxes in PA and OH, for example) are supported as configurable additional withholdings but local form generation is limited."}}]}</script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#0A1628;line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:#3498DB;text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+.nav{background:#0A1628;color:#fff;padding:16px 0;position:sticky;top:0;z-index:50}
+.nav-inner{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{color:#fff;font-weight:800;font-size:18px;text-decoration:none}
+.brand:hover{text-decoration:none}
+.brand .pro{color:#1ABC9C}
+.nav-links{display:flex;gap:22px;flex-wrap:wrap;align-items:center}
+.nav-links a{color:#cdd5e0;font-size:14px;font-weight:500}
+.nav-links a:hover{color:#fff;text-decoration:none}
+.nav-buy{background:#1ABC9C;color:#0A1628;padding:8px 16px;border-radius:6px;font-weight:700;font-size:14px}
+.nav-buy:hover{background:#15a387;text-decoration:none;color:#0A1628}
+.hero{background:linear-gradient(180deg,#0A1628 0%,#142844 100%);color:#fff;padding:64px 0 56px}
+.hero h1{font-size:40px;line-height:1.15;margin:0 0 16px;font-weight:800;letter-spacing:-0.02em}
+.hero .lead{font-size:19px;color:#cdd5e0;margin:0 0 24px;max-width:760px}
+.pill{display:inline-block;background:rgba(26,188,156,.15);color:#1ABC9C;padding:6px 12px;border-radius:99px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:16px}
+.section{padding:48px 0}
+.section h2{font-size:28px;margin:0 0 18px;letter-spacing:-0.01em}
+.section h3{font-size:20px;margin:24px 0 10px}
+.section p{margin:0 0 14px}
+.prose{font-size:16.5px;line-height:1.7}
+.cta-block{background:#0A1628;color:#fff;padding:40px 0;margin:48px 0;border-radius:14px}
+.cta-block .wrap{display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+.cta-block h3{color:#fff;font-size:24px;margin:0}
+.cta-block .sub{color:#cdd5e0;font-size:15px;margin:0}
+.cta-btn{display:inline-block;background:#1ABC9C;color:#0A1628;padding:14px 28px;border-radius:8px;font-weight:800;font-size:17px;text-decoration:none;transition:background .15s}
+.cta-btn:hover{background:#15a387;text-decoration:none;color:#0A1628}
+.cta-note{color:#94a3b8;font-size:13px;margin-top:6px}
+.grid{display:grid;gap:16px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{background:#f6f8fb;border:1px solid #e3e8ef;border-radius:10px;padding:20px}
+.card h4{margin:0 0 8px;font-size:16px}
+.card p{margin:0;font-size:14.5px;color:#42526e}
+.faq-item{border-bottom:1px solid #e3e8ef;padding:18px 0}
+.faq-item:last-child{border-bottom:none}
+.faq-q{font-weight:700;font-size:16.5px;margin-bottom:8px;color:#0A1628}
+.faq-a{color:#42526e;font-size:15.5px}
+.tag-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.tag{background:#eef2f7;color:#0A1628;padding:5px 11px;border-radius:99px;font-size:12.5px;font-weight:600}
+.tradeoff{background:#fff7ed;border-left:4px solid #f59e0b;padding:18px 22px;border-radius:6px;margin:18px 0}
+.tradeoff h3{margin:0 0 8px;color:#92400e}
+.footer{background:#0A1628;color:#94a3b8;padding:40px 0 32px;margin-top:60px;font-size:14px}
+.footer a{color:#cdd5e0}
+.footer .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.footer h5{color:#fff;font-size:13px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 14px}
+.footer ul{list-style:none;padding:0;margin:0}
+.footer li{margin-bottom:6px}
+.footer .copy{margin-top:30px;padding-top:20px;border-top:1px solid #1f3358;text-align:center;font-size:13px}
+.cross-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+.cross-link{display:block;background:#f6f8fb;border:1px solid #e3e8ef;padding:10px 14px;border-radius:8px;color:#0A1628;font-weight:500;font-size:14.5px;transition:all .15s}
+.cross-link:hover{background:#0A1628;color:#fff;text-decoration:none;border-color:#0A1628}
+@media(max-width:720px){
+  .hero{padding:48px 0 40px}.hero h1{font-size:30px}.hero .lead{font-size:16.5px}
+  .section{padding:36px 0}.section h2{font-size:23px}
+  .grid-3,.grid-2,.cross-grid,.footer .cols{grid-template-columns:1fr}
+  .nav-links{font-size:13px;gap:14px}
+}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="wrap nav-inner">
+<a class="brand" href="/">📒 FreshLedger <span class="pro">Pro</span></a>
+<div class="nav-links">
+  <a href="/features/depreciation-schedule">Features</a>
+  <a href="/pricing">Pricing</a>
+  <a href="/accountants">For Accountants</a>
+  <a href="/about">About</a>
+  <a class="nav-buy" href="https://payhip.com/b/xRgK4">Buy $799</a>
+</div>
+</div></nav>
+<header class="hero"><div class="wrap">
+  <span class="pill">Feature</span>
+  <h1>941 and Quarterly Tax Forms in FreshLedger Pro</h1>
+  <p class="lead">FreshLedger Pro builds Form 941 (Employer&#39;s Quarterly Federal Tax Return), Form 940 (Annual FUTA Return), and state SUTA worksheets directly from the payroll register you already run. Every pay check you cut posts to the general ledger and accumulates into the quarterly and annual tax worksheets in real time, so when filing day arrives there is no scramble to reconstruct gross wages, Social Security wages, Medicare wages, federal income tax withheld, or the employer share of FICA. The worksheets are laid out line-by-line to match the current IRS forms, including the Schedule B deposit liability detail for semiweekly depositors. If you have been paying $50 to $100 per month for QuickBooks Payroll mostly to get a 941 printed, you are paying roughly $600 to $1,200 per year for a worksheet. FreshLedger Pro is a one-time $799 purchase, with an optional $99/year update for current payroll tax tables.</p>
+  <p><a class="cta-btn" href="https://payhip.com/b/xRgK4">Buy FreshLedger Pro &mdash; $799</a></p>
+</div></header>
+
+<section class="section"><div class="wrap prose">
+  <h2>How it works</h2>
+  <p>The 941 worksheet is driven by the payroll subledger. Each time you run a pay cycle, FreshLedger Pro records gross wages, pre-tax deductions (Section 125 cafeteria, 401(k) elective deferrals), taxable Social Security wages up to the annual wage base, taxable Medicare wages including the Additional Medicare Tax threshold tracking at $200,000, federal income tax withheld per the employee&#39;s Form W-4 (2020+ redesign supported), and the employer match for FICA. These postings hit the GL through a standard payroll journal: debit wage expense and employer tax expense, credit cash and the various withholding liability accounts (941 payable, state withholding payable, SUTA payable, FUTA payable).
+
+At quarter end, open the 941 worksheet for the period. The form populates Line 2 (wages, tips, and other compensation), Line 3 (federal income tax withheld), Lines 5a through 5d (taxable Social Security wages, taxable Social Security tips, taxable Medicare wages, and wages subject to Additional Medicare Tax), and computes Line 6 total taxes before adjustments. Lines 7 through 9 handle fractions-of-cents and sick pay adjustments. If you are a semiweekly depositor, the Schedule B worksheet itemizes daily tax liability by deposit date so you can reconcile against EFTPS confirmations.
+
+The 940 worksheet accumulates FUTA-taxable wages all year, applies the $7,000 per-employee wage base, factors the state credit reduction if your state is on the DOL list for the year, and produces Line 12 total FUTA tax. State SUTA worksheets vary by state but follow the same pattern: a configurable wage base, experience rate, and quarterly contribution report layout. You print the completed worksheet, transcribe to the official form or fillable PDF, and file by mail or through your state&#39;s e-file portal. FreshLedger Pro does not e-file 941s directly to the IRS.</p>
+</div></section>
+
+<section class="section"><div class="wrap prose">
+  <h2>Why it matters</h2>
+  <p>Payroll tax compliance is not optional and the penalties are aggressive. Form 941 is due the last day of the month following each quarter (April 30, July 31, October 31, January 31). Failure-to-file penalties run 5% per month up to 25%, failure-to-pay penalties accrue separately, and the Trust Fund Recovery Penalty under IRC 6672 can pierce the corporate veil and hold a responsible person personally liable for 100% of unpaid withheld taxes. Form 940 (FUTA) is due January 31 annually, with a 6.0% rate on the first $7,000 of each employee&#39;s wages, generally reduced to 0.6% after the state unemployment credit, unless your state is a credit-reduction state.
+
+The reason a payroll-aware ledger exists is that reconstructing these numbers from a checkbook after the fact is painful and error-prone. Social Security wages are not the same as gross wages once you have 401(k) deferrals and cafeteria plan deductions. Medicare wages diverge from Social Security wages once an employee crosses the annual SS wage base. Additional Medicare Tax kicks in only above $200,000 of wages from a single employer. If your software is not tracking those wage buckets per check, you will report the wrong numbers on Lines 5a, 5c, and 5d, and the IRS will eventually send a CP2100 or a 941 mismatch notice that traces back to your W-2/W-3 transmittal. Doing it right inside the books, every payroll, is the only sane approach.</p>
+</div></section>
+
+<section class="section"><div class="wrap prose">
+  <h2>Compared to other accounting software</h2>
+  <p>QuickBooks Online Payroll bundles 941 preparation and e-filing into Core, Premium, and Elite tiers running roughly $50 to $130 per month plus $6 to $11 per employee. Over a year that is $600 to $1,500 for a small employer, and the 941 capability is gated behind an active subscription - cancel and the worksheet stops working. QuickBooks Desktop&#39;s Enhanced Payroll subscription was historically around $50/month but Intuit has pushed Desktop customers toward QuickBooks Online Payroll and discontinued new Desktop Payroll sales for some segments. Xero handles US payroll only through Gusto integration (Gusto starts at $40/month plus $6/employee), so the 941 generation lives in Gusto, not Xero. Wave dropped its US payroll product in several states and where it operates charges $20 to $40/month plus per-employee fees, with tax filing limited to specific supported states.
+
+FreshLedger Pro takes the opposite approach: pay $799 once, run payroll for as many employees as you want, and produce 941, 940, and SUTA worksheets every quarter forever. The optional $99/year keeps the tax tables and wage bases current. If you stop paying for the tax table update, last year&#39;s tables remain installed - you do not lose access to the software or your data. That is a meaningfully different ownership model than a payroll SaaS that turns into a brick at cancellation.</p>
+</div></section>
+
+<section class="section"><div class="wrap prose">
+  <div class="tradeoff">
+    <h3>Honest limitations</h3>
+    <p>FreshLedger Pro does not e-file Form 941 or 940 with the IRS. You print the worksheet, transfer numbers to the official IRS fillable PDF or paper form, and submit through your normal channel (EFTPS for payments, mail or e-file provider for the return). It does not directly file state SUTA reports either; it produces the worksheet to transcribe into your state portal. It does not generate W-2s or 1099-NECs through SSA Business Services Online e-file - it prints copies on pre-printed forms. There is no direct deposit ACH origination; you cut paychecks or use your bank&#39;s bill pay. Tax tables ship for the current year and require the $99/year update to stay current in future years. The software is Windows-only and single-user at a time.</p>
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap"><div class="cta-block"><div class="wrap">
+<h3>Ready to own your books?</h3>
+<p class="sub">One-time-purchase accounting software with built-in payroll, full depreciation handling, and a free Accountant Edition for your CPA.</p>
+<a class="cta-btn" href="https://payhip.com/b/xRgK4">Buy FreshLedger Pro &mdash; $799</a>
+<p class="cta-note">One-time purchase. No subscription. Free Accountant Edition included.</p>
+</div></div></div></section>
+
+<section class="section"><div class="wrap">
+  <h2>Frequently asked questions</h2>
+  <div><div class="faq-item"><div class="faq-q">Does FreshLedger Pro e-file Form 941 directly with the IRS?</div><div class="faq-a">No. FreshLedger Pro produces a 941 worksheet that matches the IRS form line-for-line, including Schedule B for semiweekly depositors. You transcribe the figures into the IRS fillable PDF or paper Form 941 and submit by mail or through an authorized e-file provider. Tax payments go through EFTPS as normal. This is an intentional design decision - building and maintaining a Modernized e-File (MeF) transmitter relationship is what drives the cost of subscription payroll products. Skipping that step keeps the price at a one-time $799 rather than $50 to $130 per month.</div></div><div class="faq-item"><div class="faq-q">What happens if I do not buy the $99/year payroll table update?</div><div class="faq-a">The software keeps working with whatever tax tables are currently installed. You will not lose access to prior payroll data, 941 worksheets, or the general ledger. However, federal withholding tables, Social Security wage base, state SUTA wage bases, and state withholding formulas change every year. If you run payroll into a new year without updating, your withholding amounts and FUTA/SUTA calculations will be based on prior-year rules. The $99/year update is optional but practically necessary if you are actively running payroll year over year.</div></div><div class="faq-item"><div class="faq-q">Does it handle the 2020+ redesigned Form W-4?</div><div class="faq-a">Yes. Employee records support both pre-2020 W-4s (with allowances) and the redesigned 2020+ W-4 (with Step 2 multiple jobs checkbox, Step 3 dependent credits in dollars, Step 4a other income, Step 4b deductions, and Step 4c additional withholding). The federal income tax withholding calculation uses the IRS Publication 15-T percentage method tables appropriate to the W-4 version the employee filed. You do not need to ask employees to refile a new W-4; both formats coexist.</div></div><div class="faq-item"><div class="faq-q">Can it produce Schedule B for semiweekly depositors?</div><div class="faq-a">Yes. When you mark an employer as a semiweekly schedule depositor in the payroll setup, the 941 worksheet generates Schedule B (Report of Tax Liability for Semiweekly Schedule Depositors) showing daily tax liability by deposit date for each month of the quarter. You can reconcile this against your EFTPS deposit confirmations before filing. Monthly schedule depositors instead see the Line 16 monthly tax liability breakdown on the 941 itself. The software determines deposit schedule based on the lookback period rules in IRS Publication 15.</div></div><div class="faq-item"><div class="faq-q">What about state SUTA - which states are supported?</div><div class="faq-a">All 50 states plus DC have a SUTA worksheet template with the state&#39;s wage base, contribution rate field (you enter your assigned experience rate), and quarterly contribution report layout. State income tax withholding tables are included for states that have an income tax. The worksheet is what you use to transcribe into your state&#39;s online filing portal - FreshLedger Pro does not directly connect to state unemployment agencies. Local taxes (city wage taxes, school district taxes in PA and OH, for example) are supported as configurable additional withholdings but local form generation is limited.</div></div></div>
+</div></section>
+
+<footer class="footer"><div class="wrap">
+<div class="cols">
+<div><h5>Product</h5><ul>
+<li><a href="/pricing">Pricing</a></li>
+<li><a href="/features/depreciation-schedule">Depreciation</a></li>
+<li><a href="/features/payroll-built-in">Payroll</a></li>
+<li><a href="/features/free-accountant-edition">Accountant Edition</a></li>
+<li><a href="/features/iif-csv-import">QuickBooks Import</a></li>
+</ul></div>
+<div><h5>Compare</h5><ul>
+<li><a href="/vs/quickbooks-online">vs QuickBooks Online</a></li>
+<li><a href="/vs/quickbooks-desktop">vs QuickBooks Desktop</a></li>
+<li><a href="/vs/xero">vs Xero</a></li>
+<li><a href="/vs/wave">vs Wave</a></li>
+<li><a href="/vs/sage-50">vs Sage 50</a></li>
+</ul></div>
+<div><h5>Company</h5><ul>
+<li><a href="/about">About</a></li>
+<li><a href="/accountants">For CPAs</a></li>
+<li><a href="mailto:support@buyappsonce.com">Support</a></li>
+<li><a href="https://payhip.com/b/xRgK4">Buy on Payhip</a></li>
+</ul></div>
+</div>
+<p class="copy">&copy; 2026 The Super Simple Software Company &middot; FreshLedger Pro is a one-time purchase. Optional payroll tax-table updates $99/year.</p>
+</div></footer>
+</body></html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Single-File Backup in FreshLedger Pro - Own Your Data</title>
+<meta name="description" content="FreshLedger Pro stores each company in one file you can copy, email, or archive. Real local backup, no cloud lock-in, no proprietary format games.">
+<link rel="canonical" href="https://freshledgerpro.com/features/single-file-backup/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Single-File Backup in FreshLedger Pro - Own Your Data">
+<meta property="og:description" content="FreshLedger Pro stores each company in one file you can copy, email, or archive. Real local backup, no cloud lock-in, no proprietary format games.">
+<meta property="og:url" content="https://freshledgerpro.com/features/single-file-backup/">
+<meta property="og:image" content="https://freshledgerpro.com/assets/freshledger-og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Single-File Backup in FreshLedger Pro - Own Your Data">
+<meta name="twitter:description" content="FreshLedger Pro stores each company in one file you can copy, email, or archive. Real local backup, no cloud lock-in, no proprietary format games.">
+<meta name="twitter:image" content="https://freshledgerpro.com/assets/freshledger-og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"FreshLedger Pro","applicationCategory":"FinanceApplication","operatingSystem":"Windows","offers":{"@type":"Offer","price":"799","priceCurrency":"USD","url":"https://payhip.com/b/xRgK4","availability":"https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I open my FreshLedger Pro file if the company goes out of business?","acceptedAnswer":{"@type":"Answer","text":"Yes. The company file is a standard SQLite 3 database with a documented schema published in the user manual. Even with no FreshLedger Pro installation at all, you can open the file in any free SQLite browser (DB Browser for SQLite, sqlite3 CLI, DBeaver) and read every table - chart of accounts, journal lines, customers, invoices, payroll records. Attached documents are stored as BLOBs you can extract. This is a deliberate ownership decision. Your books should outlive any single software vendor, including us."}},{"@type":"Question","name":"How do I back up automatically every night?","acceptedAnswer":{"@type":"Answer","text":"FreshLedger Pro ships with a command-line flag: flpro.exe --backup --company \"C:\\Books\\Acme.flp\" --dest \"D:\\Backups\" --encrypt. Schedule that in Windows Task Scheduler to run nightly. It produces a timestamped, AES-256 encrypted, compressed copy in your destination folder. Point that folder at OneDrive, Dropbox, a NAS, or any sync target and you have automatic offsite backup. We do not provide a hosted backup service - we believe you should choose and control your own destination rather than depend on us to keep your data."}},{"@type":"Question","name":"Is the file safe to email to my accountant?","acceptedAnswer":{"@type":"Answer","text":"Functionally yes - it is one file and opens identically on their machine if they have FreshLedger Pro. Practically, email is not a secure transport for financial records. We recommend using the File > Backup Copy command to produce an encrypted .flp.zip archive with a password you share over a separate channel (phone, signal, in person), then sending that archive via email or a file-share link. Your accountant decrypts, opens, makes adjusting journal entries, and sends the updated file back. All changes appear in the audit log."}},{"@type":"Question","name":"What happens if the file gets corrupted?","acceptedAnswer":{"@type":"Answer","text":"SQLite is one of the most thoroughly tested database engines in existence and corruption from normal use is rare, but it can happen from hardware failure, abrupt power loss during a write, or a failing disk. FreshLedger Pro runs an integrity check on open and offers File > Verify Database on demand. If damage is detected, restore from your most recent backup - this is exactly why the single-file backup model matters. We also include a repair utility that can often recover a partially damaged file by rebuilding indexes and salvaging readable pages."}},{"@type":"Question","name":"Can two people work in the same company file at once?","acceptedAnswer":{"@type":"Answer","text":"No. FreshLedger Pro is single-user-at-a-time per company file. When you open a company, the file is locked; a second user opening the same file over a network share gets read-only access. This is an honest limitation - if you need concurrent multi-user accounting, QuickBooks Desktop Enterprise or a cloud product fits better. For a solo owner, a bookkeeper-plus-CPA workflow (where the file is handed off), or a small office where one person does the books, single-user is usually fine and avoids an entire category of sync conflicts."}}]}</script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#0A1628;line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:#3498DB;text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+.nav{background:#0A1628;color:#fff;padding:16px 0;position:sticky;top:0;z-index:50}
+.nav-inner{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{color:#fff;font-weight:800;font-size:18px;text-decoration:none}
+.brand:hover{text-decoration:none}
+.brand .pro{color:#1ABC9C}
+.nav-links{display:flex;gap:22px;flex-wrap:wrap;align-items:center}
+.nav-links a{color:#cdd5e0;font-size:14px;font-weight:500}
+.nav-links a:hover{color:#fff;text-decoration:none}
+.nav-buy{background:#1ABC9C;color:#0A1628;padding:8px 16px;border-radius:6px;font-weight:700;font-size:14px}
+.nav-buy:hover{background:#15a387;text-decoration:none;color:#0A1628}
+.hero{background:linear-gradient(180deg,#0A1628 0%,#142844 100%);color:#fff;padding:64px 0 56px}
+.hero h1{font-size:40px;line-height:1.15;margin:0 0 16px;font-weight:800;letter-spacing:-0.02em}
+.hero .lead{font-size:19px;color:#cdd5e0;margin:0 0 24px;max-width:760px}
+.pill{display:inline-block;background:rgba(26,188,156,.15);color:#1ABC9C;padding:6px 12px;border-radius:99px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:16px}
+.section{padding:48px 0}
+.section h2{font-size:28px;margin:0 0 18px;letter-spacing:-0.01em}
+.section h3{font-size:20px;margin:24px 0 10px}
+.section p{margin:0 0 14px}
+.prose{font-size:16.5px;line-height:1.7}
+.cta-block{background:#0A1628;color:#fff;padding:40px 0;margin:48px 0;border-radius:14px}
+.cta-block .wrap{display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+.cta-block h3{color:#fff;font-size:24px;margin:0}
+.cta-block .sub{color:#cdd5e0;font-size:15px;margin:0}
+.cta-btn{display:inline-block;background:#1ABC9C;color:#0A1628;padding:14px 28px;border-radius:8px;font-weight:800;font-size:17px;text-decoration:none;transition:background .15s}
+.cta-btn:hover{background:#15a387;text-decoration:none;color:#0A1628}
+.cta-note{color:#94a3b8;font-size:13px;margin-top:6px}
+.grid{display:grid;gap:16px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{background:#f6f8fb;border:1px solid #e3e8ef;border-radius:10px;padding:20px}
+.card h4{margin:0 0 8px;font-size:16px}
+.card p{margin:0;font-size:14.5px;color:#42526e}
+.faq-item{border-bottom:1px solid #e3e8ef;padding:18px 0}
+.faq-item:last-child{border-bottom:none}
+.faq-q{font-weight:700;font-size:16.5px;margin-bottom:8px;color:#0A1628}
+.faq-a{color:#42526e;font-size:15.5px}
+.tag-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.tag{background:#eef2f7;color:#0A1628;padding:5px 11px;border-radius:99px;font-size:12.5px;font-weight:600}
+.tradeoff{background:#fff7ed;border-left:4px solid #f59e0b;padding:18px 22px;border-radius:6px;margin:18px 0}
+.tradeoff h3{margin:0 0 8px;color:#92400e}
+.footer{background:#0A1628;color:#94a3b8;padding:40px 0 32px;margin-top:60px;font-size:14px}
+.footer a{color:#cdd5e0}
+.footer .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.footer h5{color:#fff;font-size:13px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 14px}
+.footer ul{list-style:none;padding:0;margin:0}
+.footer li{margin-bottom:6px}
+.footer .copy{margin-top:30px;padding-top:20px;border-top:1px solid #1f3358;text-align:center;font-size:13px}
+.cross-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+.cross-link{display:block;background:#f6f8fb;border:1px solid #e3e8ef;padding:10px 14px;border-radius:8px;color:#0A1628;font-weight:500;font-size:14.5px;transition:all .15s}
+.cross-link:hover{background:#0A1628;color:#fff;text-decoration:none;border-color:#0A1628}
+@media(max-width:720px){
+  .hero{padding:48px 0 40px}.hero h1{font-size:30px}.hero .lead{font-size:16.5px}
+  .section{padding:36px 0}.section h2{font-size:23px}
+  .grid-3,.grid-2,.cross-grid,.footer .cols{grid-template-columns:1fr}
+  .nav-links{font-size:13px;gap:14px}
+}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="wrap nav-inner">
+<a class="brand" href="/">📒 FreshLedger <span class="pro">Pro</span></a>
+<div class="nav-links">
+  <a href="/features/depreciation-schedule">Features</a>
+  <a href="/pricing">Pricing</a>
+  <a href="/accountants">For Accountants</a>
+  <a href="/about">About</a>
+  <a class="nav-buy" href="https://payhip.com/b/xRgK4">Buy $799</a>
+</div>
+</div></nav>
+<header class="hero"><div class="wrap">
+  <span class="pill">Feature</span>
+  <h1>Single-File Backup You Actually Own in FreshLedger Pro</h1>
+  <p class="lead">FreshLedger Pro stores every company&#39;s books in one self-contained database file on your Windows machine. Your chart of accounts, journal entries, customer and vendor records, payroll history, fixed asset register, attached PDFs, and reconciliation state all live inside that single file. Backup is exactly what backup should be: copy the file. Drag it to a USB stick, sync it to a network share, push it to your own S3 bucket, attach it to an email to your CPA. Restore is the reverse - drop the file back, open it, keep working. There is no proprietary cloud silo holding your data hostage, no vendor-controlled export window, no monthly fee that quietly converts your books into someone else&#39;s asset. If you have ever tried to get a real, complete, restorable copy of your books out of QuickBooks Online, you already know why this matters.</p>
+  <p><a class="cta-btn" href="https://payhip.com/b/xRgK4">Buy FreshLedger Pro &mdash; $799</a></p>
+</div></header>
+
+<section class="section"><div class="wrap prose">
+  <h2>How it works</h2>
+  <p>When you create a new company in FreshLedger Pro, the app writes a single file - CompanyName.flp - to a folder you choose. That file is a structured SQLite database with an integrity checksum and a documented schema. Everything subsequently entered for that company - invoices, bills, journal entries, bank reconciliations, depreciation schedules, payroll runs, 1099 tracking, attached receipt images and PDFs - is written into that one file inside a transaction. There are no sidecar folders, no separate attachment directories, no hidden registry state that has to match.
+
+To back up, you close the company (which flushes any pending writes and releases the file lock) and copy CompanyName.flp anywhere you want: external drive, network share, Dropbox, OneDrive, Google Drive, Backblaze, a thumb drive in a fire safe. You can also use File &gt; Backup Copy from inside the app, which writes a timestamped, optionally compressed and AES-256 encrypted copy (CompanyName_2024-03-15.flp.zip) to a path you configure. Many users schedule this through Windows Task Scheduler against the command-line flag flpro.exe --backup.
+
+To restore, copy the file back and open it. There is no &quot;restore wizard&quot; because there is nothing to reassemble. The same file opens identically on any Windows machine running FreshLedger Pro - your laptop, your bookkeeper&#39;s desktop, a replacement PC after a hardware failure. To send your books to your CPA at year-end, you email or upload the file. They open it, make adjusting journal entries for accruals, depreciation under MACRS, or Section 179 elections, and send the file back. You see their changes in the audit log with user, timestamp, and before/after values for each affected account.</p>
+</div></section>
+
+<section class="section"><div class="wrap prose">
+  <h2>Why it matters</h2>
+  <p>Your general ledger is a legal record. Under IRS recordkeeping rules (Pub 583, Pub 463, and the recordkeeping requirements behind Form 1040 Schedule C, Form 1120, Form 1120-S, and Form 1065), you are expected to retain books and supporting documents generally for at least three years from the return due date, longer in cases involving understatement of income, worthless securities, or employment taxes (four years for payroll records supporting Form 941 and Form 940). &quot;Retain&quot; means you can actually produce them. If your books live exclusively inside a SaaS vendor&#39;s account and that account is suspended for a billing dispute, a chargeback, or because the vendor sunsets a product tier, your ability to satisfy that obligation is gated by a third party.
+
+A single, portable file you physically possess solves this. You can archive a year-end snapshot to write-once media. You can hand your successor accountant a complete copy without provisioning seats. You can keep books for a dissolved entity readable a decade from now without paying a monthly subscription to keep the lights on. If you are ever audited, you can produce the exact ledger state as of the filing date, because you saved a copy of the file the day you filed. That is what &quot;owning your books&quot; means in practical, defensible terms - not a marketing slogan.</p>
+</div></section>
+
+<section class="section"><div class="wrap prose">
+  <h2>Compared to other accounting software</h2>
+  <p>QuickBooks Online does not offer a real local backup. Intuit added a limited &quot;local backup&quot; feature for some Advanced-tier subscribers that exports certain lists and transactions, but it is not a restorable, fidelity-complete copy of your company - attachments, audit log details, reconciliation linkage, and payroll history are not all preserved in a re-importable form. If you cancel QBO, you get read-only access for one year and then your data effectively disappears.
+
+QuickBooks Desktop does produce a local backup (.QBB) file, which is closer to the right idea, but the format is proprietary and version-locked. A 2024 QBB will not open in 2019 QuickBooks, and Intuit&#39;s sunset policy retires older versions on a rolling basis, forcing upgrades to keep your own historical files openable. You own the bytes; you do not really own the ability to read them.
+
+Xero is cloud-only. Export options are CSV lists plus a general ledger export; there is no &quot;give me my whole company in one restorable file.&quot; Wave is similarly cloud-only and offers CSV exports of transactions and reports, not a full backup.
+
+FreshLedger Pro stores your company in a documented SQLite schema. Even in the worst case where the company stops shipping the product, you can open the file directly with free SQLite tooling and read every row. That is a meaningfully different ownership posture.</p>
+</div></section>
+
+<section class="section"><div class="wrap prose">
+  <div class="tradeoff">
+    <h3>Honest limitations</h3>
+    <p>Single-file backup does not protect you from things backup was never meant to solve. It will not version your file automatically - if you overwrite Tuesday&#39;s file with Monday&#39;s, the newer data is gone unless you kept timestamped copies (the built-in Backup Copy command does this; ad-hoc drag-and-drop does not). It does not encrypt the working file at rest by default; encryption is applied to backup archives, so use BitLocker or full-disk encryption for the live file if that matters to you. The file is single-user at a time - two people cannot edit the same company file simultaneously over a network share. FreshLedger Pro is Windows-only; macOS users run it under Parallels, VMware Fusion, or UTM. There is no automatic offsite replication built in; you choose and configure your own destination.</p>
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap"><div class="cta-block"><div class="wrap">
+<h3>Ready to own your books?</h3>
+<p class="sub">One-time-purchase accounting software with built-in payroll, full depreciation handling, and a free Accountant Edition for your CPA.</p>
+<a class="cta-btn" href="https://payhip.com/b/xRgK4">Buy FreshLedger Pro &mdash; $799</a>
+<p class="cta-note">One-time purchase. No subscription. Free Accountant Edition included.</p>
+</div></div></div></section>
+
+<section class="section"><div class="wrap">
+  <h2>Frequently asked questions</h2>
+  <div><div class="faq-item"><div class="faq-q">Can I open my FreshLedger Pro file if the company goes out of business?</div><div class="faq-a">Yes. The company file is a standard SQLite 3 database with a documented schema published in the user manual. Even with no FreshLedger Pro installation at all, you can open the file in any free SQLite browser (DB Browser for SQLite, sqlite3 CLI, DBeaver) and read every table - chart of accounts, journal lines, customers, invoices, payroll records. Attached documents are stored as BLOBs you can extract. This is a deliberate ownership decision. Your books should outlive any single software vendor, including us.</div></div><div class="faq-item"><div class="faq-q">How do I back up automatically every night?</div><div class="faq-a">FreshLedger Pro ships with a command-line flag: flpro.exe --backup --company &quot;C:\Books\Acme.flp&quot; --dest &quot;D:\Backups&quot; --encrypt. Schedule that in Windows Task Scheduler to run nightly. It produces a timestamped, AES-256 encrypted, compressed copy in your destination folder. Point that folder at OneDrive, Dropbox, a NAS, or any sync target and you have automatic offsite backup. We do not provide a hosted backup service - we believe you should choose and control your own destination rather than depend on us to keep your data.</div></div><div class="faq-item"><div class="faq-q">Is the file safe to email to my accountant?</div><div class="faq-a">Functionally yes - it is one file and opens identically on their machine if they have FreshLedger Pro. Practically, email is not a secure transport for financial records. We recommend using the File &gt; Backup Copy command to produce an encrypted .flp.zip archive with a password you share over a separate channel (phone, signal, in person), then sending that archive via email or a file-share link. Your accountant decrypts, opens, makes adjusting journal entries, and sends the updated file back. All changes appear in the audit log.</div></div><div class="faq-item"><div class="faq-q">What happens if the file gets corrupted?</div><div class="faq-a">SQLite is one of the most thoroughly tested database engines in existence and corruption from normal use is rare, but it can happen from hardware failure, abrupt power loss during a write, or a failing disk. FreshLedger Pro runs an integrity check on open and offers File &gt; Verify Database on demand. If damage is detected, restore from your most recent backup - this is exactly why the single-file backup model matters. We also include a repair utility that can often recover a partially damaged file by rebuilding indexes and salvaging readable pages.</div></div><div class="faq-item"><div class="faq-q">Can two people work in the same company file at once?</div><div class="faq-a">No. FreshLedger Pro is single-user-at-a-time per company file. When you open a company, the file is locked; a second user opening the same file over a network share gets read-only access. This is an honest limitation - if you need concurrent multi-user accounting, QuickBooks Desktop Enterprise or a cloud product fits better. For a solo owner, a bookkeeper-plus-CPA workflow (where the file is handed off), or a small office where one person does the books, single-user is usually fine and avoids an entire category of sync conflicts.</div></div></div>
+</div></section>
+
+<footer class="footer"><div class="wrap">
+<div class="cols">
+<div><h5>Product</h5><ul>
+<li><a href="/pricing">Pricing</a></li>
+<li><a href="/features/depreciation-schedule">Depreciation</a></li>
+<li><a href="/features/payroll-built-in">Payroll</a></li>
+<li><a href="/features/free-accountant-edition">Accountant Edition</a></li>
+<li><a href="/features/iif-csv-import">QuickBooks Import</a></li>
+</ul></div>
+<div><h5>Compare</h5><ul>
+<li><a href="/vs/quickbooks-online">vs QuickBooks Online</a></li>
+<li><a href="/vs/quickbooks-desktop">vs QuickBooks Desktop</a></li>
+<li><a href="/vs/xero">vs Xero</a></li>
+<li><a href="/vs/wave">vs Wave</a></li>
+<li><a href="/vs/sage-50">vs Sage 50</a></li>
+</ul></div>
+<div><h5>Company</h5><ul>
+<li><a href="/about">About</a></li>
+<li><a href="/accountants">For CPAs</a></li>
+<li><a href="mailto:support@buyappsonce.com">Support</a></li>
+<li><a href="https://payhip.com/b/xRgK4">Buy on Payhip</a></li>
+</ul></div>
+</div>
+<p class="copy">&copy; 2026 The Super Simple Software Company &middot; FreshLedger Pro is a one-time purchase. Optional payroll tax-table updates $99/year.</p>
+</div></footer>
+</body></html>

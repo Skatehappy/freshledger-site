@@ -1,0 +1,8 @@
+{
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/vs/:competitor", "destination": "/vs/:competitor/index.html" },
+    { "source": "/for/:type", "destination": "/for/:type/index.html" },
+    { "source": "/features/:feature", "destination": "/features/:feature/index.html" }
+  ]
+}

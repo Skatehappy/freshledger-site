@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accounting Software for Freelancers and Sole Proprietors</title>
+<meta name="description" content="FreshLedger Pro handles freelancer income tracking, 1099-NEC prep, and Schedule C categories. $799 one-time, no subscription. Windows desktop, CPA-ready.">
+<link rel="canonical" href="https://freshledgerpro.com/for/freelancers/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Accounting Software for Freelancers and Sole Proprietors">
+<meta property="og:description" content="FreshLedger Pro handles freelancer income tracking, 1099-NEC prep, and Schedule C categories. $799 one-time, no subscription. Windows desktop, CPA-ready.">
+<meta property="og:url" content="https://freshledgerpro.com/for/freelancers/">
+<meta property="og:image" content="https://freshledgerpro.com/assets/freshledger-og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Accounting Software for Freelancers and Sole Proprietors">
+<meta name="twitter:description" content="FreshLedger Pro handles freelancer income tracking, 1099-NEC prep, and Schedule C categories. $799 one-time, no subscription. Windows desktop, CPA-ready.">
+<meta name="twitter:image" content="https://freshledgerpro.com/assets/freshledger-og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"FreshLedger Pro","applicationCategory":"FinanceApplication","operatingSystem":"Windows","offers":{"@type":"Offer","price":"799","priceCurrency":"USD","url":"https://payhip.com/b/xRgK4","availability":"https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Will FreshLedger produce everything my CPA needs for my Schedule C?","acceptedAnswer":{"@type":"Answer","text":"Yes. FreshLedger ships with a Schedule C Worksheet report that totals income and expenses by the exact line numbers on the form, plus a Form 8829 worksheet for the home office deduction and a mileage report for line 9. Your CPA also gets the free Accountant Edition, opens your file directly, posts any adjusting entries for depreciation or accruals, and returns it. Most CPAs prefer this to receiving a PDF or a spreadsheet because the underlying transactions are all queryable and the audit trail is intact."}},{"@type":"Question","name":"Can FreshLedger print 1099-NEC forms for the contractors I pay?","acceptedAnswer":{"@type":"Answer","text":"Yes. You flag each vendor as 1099-eligible when you set them up and store their W-9 details (legal name, address, TIN). Throughout the year FreshLedger accumulates payments to that vendor. In January the 1099 module shows every vendor and highlights those who crossed the $600 reporting threshold. You print 1099-NEC copies for the contractor, for your records, and for the IRS, plus the Form 1096 transmittal. You provide the preprinted IRS forms; FreshLedger aligns and prints the data."}},{"@type":"Question","name":"Do I need the $99/year payroll update if I am a solo freelancer?","acceptedAnswer":{"@type":"Answer","text":"No. The $99 annual update covers federal and state payroll tax tables, which only matter if you are running W-2 payroll - paying yourself as an S-corp owner-employee, for instance, or paying an employee. A pure sole proprietor with no employees does not run payroll; you just take owner draws, which are not a payroll event. You pay $799 once and that is the entire cost. If your situation later changes and you incorporate, you can add the payroll update then."}},{"@type":"Question","name":"How does importing my bank activity work without automatic feeds?","acceptedAnswer":{"@type":"Answer","text":"You log into your bank's website once a month, choose the export option, and download the prior month's transactions as a CSV, OFX, QFX, or QBO file. Every major US bank supports at least one of these formats. In FreshLedger you choose Import Bank Transactions, select the file, and review a list where each transaction has a suggested category based on prior matches with similar payees. You confirm or change categories, post, and reconcile. For a typical freelancer that is ten to fifteen minutes a month."}},{"@type":"Question","name":"I am on a Mac. Can I still use FreshLedger?","acceptedAnswer":{"@type":"Answer","text":"Only inside a Windows virtual machine. FreshLedger Pro is a native Windows desktop application; there is no Mac build and no plan for one in the near term. Mac users run it under Parallels Desktop, VMware Fusion, or UTM with a Windows 10 or 11 license. That works reliably but it is an extra step and an extra cost. If running a VM sounds annoying and you do not already have a Windows machine available, a cloud-based competitor is probably a better fit for your setup, even with the subscription cost."}}]}</script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#0A1628;line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:#3498DB;text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+.nav{background:#0A1628;color:#fff;padding:16px 0;position:sticky;top:0;z-index:50}
+.nav-inner{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{color:#fff;font-weight:800;font-size:18px;text-decoration:none}
+.brand:hover{text-decoration:none}
+.brand .pro{color:#1ABC9C}
+.nav-links{display:flex;gap:22px;flex-wrap:wrap;align-items:center}
+.nav-links a{color:#cdd5e0;font-size:14px;font-weight:500}
+.nav-links a:hover{color:#fff;text-decoration:none}
+.nav-buy{background:#1ABC9C;color:#0A1628;padding:8px 16px;border-radius:6px;font-weight:700;font-size:14px}
+.nav-buy:hover{background:#15a387;text-decoration:none;color:#0A1628}
+.hero{background:linear-gradient(180deg,#0A1628 0%,#142844 100%);color:#fff;padding:64px 0 56px}
+.hero h1{font-size:40px;line-height:1.15;margin:0 0 16px;font-weight:800;letter-spacing:-0.02em}
+.hero .lead{font-size:19px;color:#cdd5e0;margin:0 0 24px;max-width:760px}
+.pill{display:inline-block;background:rgba(26,188,156,.15);color:#1ABC9C;padding:6px 12px;border-radius:99px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:16px}
+.section{padding:48px 0}
+.section h2{font-size:28px;margin:0 0 18px;letter-spacing:-0.01em}
+.section h3{font-size:20px;margin:24px 0 10px}
+.section p{margin:0 0 14px}
+.prose{font-size:16.5px;line-height:1.7}
+.cta-block{background:#0A1628;color:#fff;padding:40px 0;margin:48px 0;border-radius:14px}
+.cta-block .wrap{display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+.cta-block h3{color:#fff;font-size:24px;margin:0}
+.cta-block .sub{color:#cdd5e0;font-size:15px;margin:0}
+.cta-btn{display:inline-block;background:#1ABC9C;color:#0A1628;padding:14px 28px;border-radius:8px;font-weight:800;font-size:17px;text-decoration:none;transition:background .15s}
+.cta-btn:hover{background:#15a387;text-decoration:none;color:#0A1628}
+.cta-note{color:#94a3b8;font-size:13px;margin-top:6px}
+.grid{display:grid;gap:16px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{background:#f6f8fb;border:1px solid #e3e8ef;border-radius:10px;padding:20px}
+.card h4{margin:0 0 8px;font-size:16px}
+.card p{margin:0;font-size:14.5px;color:#42526e}
+.faq-item{border-bottom:1px solid #e3e8ef;padding:18px 0}
+.faq-item:last-child{border-bottom:none}
+.faq-q{font-weight:700;font-size:16.5px;margin-bottom:8px;color:#0A1628}
+.faq-a{color:#42526e;font-size:15.5px}
+.tag-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.tag{background:#eef2f7;color:#0A1628;padding:5px 11px;border-radius:99px;font-size:12.5px;font-weight:600}
+.tradeoff{background:#fff7ed;border-left:4px solid #f59e0b;padding:18px 22px;border-radius:6px;margin:18px 0}
+.tradeoff h3{margin:0 0 8px;color:#92400e}
+.footer{background:#0A1628;color:#94a3b8;padding:40px 0 32px;margin-top:60px;font-size:14px}
+.footer a{color:#cdd5e0}
+.footer .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.footer h5{color:#fff;font-size:13px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 14px}
+.footer ul{list-style:none;padding:0;margin:0}
+.footer li{margin-bottom:6px}
+.footer .copy{margin-top:30px;padding-top:20px;border-top:1px solid #1f3358;text-align:center;font-size:13px}
+.cross-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+.cross-link{display:block;background:#f6f8fb;border:1px solid #e3e8ef;padding:10px 14px;border-radius:8px;color:#0A1628;font-weight:500;font-size:14.5px;transition:all .15s}
+.cross-link:hover{background:#0A1628;color:#fff;text-decoration:none;border-color:#0A1628}
+@media(max-width:720px){
+  .hero{padding:48px 0 40px}.hero h1{font-size:30px}.hero .lead{font-size:16.5px}
+  .section{padding:36px 0}.section h2{font-size:23px}
+  .grid-3,.grid-2,.cross-grid,.footer .cols{grid-template-columns:1fr}
+  .nav-links{font-size:13px;gap:14px}
+}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="wrap nav-inner">
+<a class="brand" href="/">📒 FreshLedger <span class="pro">Pro</span></a>
+<div class="nav-links">
+  <a href="/features/depreciation-schedule">Features</a>
+  <a href="/pricing">Pricing</a>
+  <a href="/accountants">For Accountants</a>
+  <a href="/about">About</a>
+  <a class="nav-buy" href="https://payhip.com/b/xRgK4">Buy $799</a>
+</div>
+</div></nav>
+<header class="hero"><div class="wrap">
+  <span class="pill">For Freelancers and Sole Proprietors</span>
+  <h1>Accounting Software for Freelancers and Sole Proprietors: Simple Income, Expense, and Schedule C Tracking Without the Monthly Bill</h1>
+  <p class="lead">If you freelance, run a one-person consultancy, or operate as a sole proprietor, your accounting problem is not complicated - it is repetitive and tax-driven. You need to track client income, separate business expenses from personal, log mileage and home-office costs, and arrive at a clean Schedule C in April without paying a monthly software bill for the privilege. Most cloud tools were built for ten-person businesses and charge accordingly. FreshLedger Pro is a Windows desktop app you buy once for $799. It is a full double-entry accounting system with expense categories already mapped to Schedule C lines, 1099-NEC tracking for contractors you pay, and a free Accountant Edition you hand to your CPA at year end. There is no monthly fee, no per-client surcharge, and no forced upgrade cycle. The tradeoff is honest: you do bank imports yourself via CSV/OFX, and the file lives on your PC.</p>
+  <p><a class="cta-btn" href="https://payhip.com/b/xRgK4">Buy FreshLedger Pro &mdash; $799</a></p>
+</div></header>
+
+<section class="section"><div class="wrap prose">
+  <h2>Why FreshLedger fits Freelancers and Sole Proprietors</h2>
+  <p>FreshLedger Pro maps to the actual work a freelancer does over a tax year, not to features designed for businesses ten times your size.
+
+Schedule C expense categories built in. Expense accounts ship pre-mapped to Schedule C line items - advertising (line 8), car and truck (line 9), contract labor (line 11), office expense (line 18), supplies (line 22), travel (line 24a), meals (line 24b at 50%), utilities (line 25), and the home office worksheet feeding Form 8829. You categorize a transaction once and it lands in the right place at year end.
+
+1099-NEC tracking. When you pay a subcontractor - a designer, a VA, another freelancer - you flag the vendor as 1099-eligible and enter their W-9 details. FreshLedger accumulates payments through the year and prints 1099-NEC forms and the 1096 transmittal in January. It also flags vendors who crossed the $600 threshold so you do not miss one.
+
+Mileage and vehicle log. A mileage worksheet records business trips with date, purpose, and miles. At year end it computes the standard mileage deduction at the current IRS rate or the actual-expense method, whichever you elect on Schedule C line 9.
+
+Invoicing tied to income. You invoice clients from inside the same ledger that tracks the income. Payments received hit accounts receivable and revenue correctly - no double entry, no spreadsheet reconciliation.
+
+Quarterly estimated tax worksheet. A built-in worksheet projects self-employment tax (Schedule SE) and federal estimated payments (Form 1040-ES) based on year-to-date net income, so you know what to send the IRS each quarter.
+
+Free Accountant Edition. Your CPA installs the Accountant Edition at no cost, opens your file directly, posts adjusting journal entries, and hands it back. No exporting, no PDF-emailing, no reformatting.</p>
+</div></section>
+
+<section class="section"><div class="wrap prose">
+  <h2>How you'll actually use it</h2>
+  <p>Workflow 1: Monthly bookkeeping for a freelance designer. On the first of the month you log into your bank&#39;s website and download last month&#39;s transactions as an OFX or QFX file. In FreshLedger you choose Import Bank Transactions, point to the file, and the import screen shows each line with a suggested category based on prior coding. Stripe deposits get coded to revenue, the Adobe Creative Cloud charge to software subscriptions (Schedule C line 18 office expense or 22 supplies, your choice), the coworking membership to rent (line 20b). You confirm, post, and reconcile against the bank&#39;s ending balance. Fifteen minutes, done.
+
+Workflow 2: Paying a subcontractor and issuing a 1099-NEC. Mid-year you hire a developer for $4,200 across three projects. You set the vendor up once, check the 1099-eligible box, and store the W-9 information. Each payment posts to contract labor (Schedule C line 11). In January you open the 1099 module, review the vendor list - FreshLedger highlights the developer as over the $600 threshold - print 1099-NEC copies for the recipient and the IRS, and print Form 1096 as the transmittal.
+
+Workflow 3: Year-end Schedule C handoff. In late January you reconcile December, run the Schedule C Worksheet report, and run the Profit and Loss by month. You email your CPA the FreshLedger company file. Your CPA opens it in the free Accountant Edition, posts adjusting entries for depreciation on the laptop you bought in March (5-year MACRS, half-year convention, Section 179 elected for the full $1,800), books the home office deduction from Form 8829, finalizes Schedule C and Schedule SE, and returns the file with adjusting entries already posted so your opening balances next year are correct.</p>
+</div></section>
+
+<section class="section"><div class="wrap prose">
+  <h2>Industry-specific accounting handled</h2>
+  <p>Sole proprietors file Schedule C (Form 1040) for the business and Schedule SE for self-employment tax on net earnings - currently 15.3% on the first portion of net earnings subject to Social Security plus 2.9% Medicare on the rest, with the employer-equivalent half deductible above the line. FreshLedger&#39;s expense chart aligns to the Schedule C line numbering so the year-end report reads like the form itself.
+
+For assets, MACRS rules in IRS Publication 946 apply. A laptop or camera is 5-year property; office furniture is 7-year; qualified improvement property is 15-year. Most freelance asset purchases fall under Section 179 expensing or 100% (phasing down) bonus depreciation, but the half-year convention - or mid-quarter, if more than 40% of asset basis is placed in service in Q4 - still governs the calculation when you do not elect to expense. FreshLedger handles all three conventions and the class lives correctly.
+
+For a home office, the actual-expense method via Form 8829 requires tracking utilities, insurance, rent or mortgage interest, and depreciation on the business-use percentage of the home (39-year nonresidential when owned). The simplified method ($5 per square foot, capped) is also supported as a one-line entry.
+
+For contractors you pay $600 or more in a calendar year for services, you must issue Form 1099-NEC by January 31 and file Form 1096 as the transmittal. FreshLedger tracks vendor totals and prints both.</p>
+</div></section>
+
+<section class="section"><div class="wrap prose">
+  <h2>The pricing math for Freelancers and Sole Proprietors</h2>
+  <p>QuickBooks Online Self-Employed runs roughly $15-20 per month, and the Simple Start tier most freelancers eventually upgrade to is $30-35 per month - call it $360 to $420 per year, climbing. Over five years that is $1,800 to $2,100, and the price has historically risen most years. FreshLedger Pro is $799 once. If you ever run payroll - say you incorporate later or hire a part-time assistant - the optional payroll tax table update is $99 per year, and only in years you actually run payroll. A freelancer with no employees pays $799 total and never sees another invoice. Break-even against QuickBooks Online Simple Start is roughly two years; everything after that is money you keep.</p>
+</div></section>
+
+<section class="section"><div class="wrap prose">
+  <div class="tradeoff">
+    <h3>Where FreshLedger is NOT the right fit</h3>
+    <p>FreshLedger is not the right tool for every freelancer. If you want transactions to appear automatically from your bank without you downloading a file, FreshLedger does not do that - there is no live bank feed, only CSV/OFX/QFX/QBO import. If you work primarily from a phone and want to snap receipts and invoice from the road, there is no native mobile app; you would be remoting into your PC. If you are on a Mac and unwilling to run a Windows VM (Parallels, UTM, or similar), pick a different tool. And if you have never seen a double-entry ledger before, expect a real learning curve in week one - this is full accounting software, not a glorified invoice pad. For many freelancers those tradeoffs are fine. For some they are not, and that is worth knowing up front.</p>
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap"><div class="cta-block"><div class="wrap">
+<h3>Ready to own your books?</h3>
+<p class="sub">One-time-purchase accounting software with built-in payroll, full depreciation handling, and a free Accountant Edition for your CPA.</p>
+<a class="cta-btn" href="https://payhip.com/b/xRgK4">Buy FreshLedger Pro &mdash; $799</a>
+<p class="cta-note">One-time purchase. No subscription. Free Accountant Edition included.</p>
+</div></div></div></section>
+
+<section class="section"><div class="wrap">
+  <h2>Frequently asked questions</h2>
+  <div><div class="faq-item"><div class="faq-q">Will FreshLedger produce everything my CPA needs for my Schedule C?</div><div class="faq-a">Yes. FreshLedger ships with a Schedule C Worksheet report that totals income and expenses by the exact line numbers on the form, plus a Form 8829 worksheet for the home office deduction and a mileage report for line 9. Your CPA also gets the free Accountant Edition, opens your file directly, posts any adjusting entries for depreciation or accruals, and returns it. Most CPAs prefer this to receiving a PDF or a spreadsheet because the underlying transactions are all queryable and the audit trail is intact.</div></div><div class="faq-item"><div class="faq-q">Can FreshLedger print 1099-NEC forms for the contractors I pay?</div><div class="faq-a">Yes. You flag each vendor as 1099-eligible when you set them up and store their W-9 details (legal name, address, TIN). Throughout the year FreshLedger accumulates payments to that vendor. In January the 1099 module shows every vendor and highlights those who crossed the $600 reporting threshold. You print 1099-NEC copies for the contractor, for your records, and for the IRS, plus the Form 1096 transmittal. You provide the preprinted IRS forms; FreshLedger aligns and prints the data.</div></div><div class="faq-item"><div class="faq-q">Do I need the $99/year payroll update if I am a solo freelancer?</div><div class="faq-a">No. The $99 annual update covers federal and state payroll tax tables, which only matter if you are running W-2 payroll - paying yourself as an S-corp owner-employee, for instance, or paying an employee. A pure sole proprietor with no employees does not run payroll; you just take owner draws, which are not a payroll event. You pay $799 once and that is the entire cost. If your situation later changes and you incorporate, you can add the payroll update then.</div></div><div class="faq-item"><div class="faq-q">How does importing my bank activity work without automatic feeds?</div><div class="faq-a">You log into your bank&#39;s website once a month, choose the export option, and download the prior month&#39;s transactions as a CSV, OFX, QFX, or QBO file. Every major US bank supports at least one of these formats. In FreshLedger you choose Import Bank Transactions, select the file, and review a list where each transaction has a suggested category based on prior matches with similar payees. You confirm or change categories, post, and reconcile. For a typical freelancer that is ten to fifteen minutes a month.</div></div><div class="faq-item"><div class="faq-q">I am on a Mac. Can I still use FreshLedger?</div><div class="faq-a">Only inside a Windows virtual machine. FreshLedger Pro is a native Windows desktop application; there is no Mac build and no plan for one in the near term. Mac users run it under Parallels Desktop, VMware Fusion, or UTM with a Windows 10 or 11 license. That works reliably but it is an extra step and an extra cost. If running a VM sounds annoying and you do not already have a Windows machine available, a cloud-based competitor is probably a better fit for your setup, even with the subscription cost.</div></div></div>
+</div></section>
+
+<footer class="footer"><div class="wrap">
+<div class="cols">
+<div><h5>Product</h5><ul>
+<li><a href="/pricing">Pricing</a></li>
+<li><a href="/features/depreciation-schedule">Depreciation</a></li>
+<li><a href="/features/payroll-built-in">Payroll</a></li>
+<li><a href="/features/free-accountant-edition">Accountant Edition</a></li>
+<li><a href="/features/iif-csv-import">QuickBooks Import</a></li>
+</ul></div>
+<div><h5>Compare</h5><ul>
+<li><a href="/vs/quickbooks-online">vs QuickBooks Online</a></li>
+<li><a href="/vs/quickbooks-desktop">vs QuickBooks Desktop</a></li>
+<li><a href="/vs/xero">vs Xero</a></li>
+<li><a href="/vs/wave">vs Wave</a></li>
+<li><a href="/vs/sage-50">vs Sage 50</a></li>
+</ul></div>
+<div><h5>Company</h5><ul>
+<li><a href="/about">About</a></li>
+<li><a href="/accountants">For CPAs</a></li>
+<li><a href="mailto:support@buyappsonce.com">Support</a></li>
+<li><a href="https://payhip.com/b/xRgK4">Buy on Payhip</a></li>
+</ul></div>
+</div>
+<p class="copy">&copy; 2026 The Super Simple Software Company &middot; FreshLedger Pro is a one-time purchase. Optional payroll tax-table updates $99/year.</p>
+</div></footer>
+</body></html>

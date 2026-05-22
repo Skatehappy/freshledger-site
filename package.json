@@ -1,0 +1,15 @@
+{
+  "name": "freshledger-site",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "generate:content": "node scripts/generate-content.js",
+    "generate:pages": "node scripts/build-pages.js",
+    "generate:all": "npm run generate:content && npm run generate:pages",
+    "dev": "npx serve public -p 5173"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.27.0",
+    "dotenv": "^16.3.1"
+  }
+}
