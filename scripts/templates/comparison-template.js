@@ -1,5 +1,18 @@
 import { SITE_CONFIG } from '../data/config.js';
 import { head, nav, ctaBlock, footer, escapeHtml, productJsonLd, faqJsonLd } from './shared-components.js';
+import { FEATURE_ROWS, FRESHLEDGER_VALUES, COMPETITOR_MATRIX } from '../data/feature-matrix.js';
+
+function renderMatrix(competitor) {
+  const compVals = COMPETITOR_MATRIX[competitor.slug] || {};
+  const rows = FEATURE_ROWS.map(r => {
+    const fl = FRESHLEDGER_VALUES[r.key] || '—';
+    const co = compVals[r.key] || '—';
+    return `<tr><td>${escapeHtml(r.label)}</td><td>${escapeHtml(fl)}</td><td>${escapeHtml(co)}</td></tr>`;
+  }).join('');
+  return `<div style="overflow-x:auto"><table class="matrix"><thead><tr>
+    <th>Feature</th><th>FreshLedger Pro</th><th>${escapeHtml(competitor.name)}</th>
+  </tr></thead><tbody>${rows}</tbody></table></div>`;
+}
 
 export function renderComparison(competitor, content) {
   const path = `/vs/${competitor.slug}/`;
@@ -40,6 +53,11 @@ ${nav()}
 <section class="section"><div class="wrap prose">
   <h2>Where ${escapeHtml(competitor.name)} wins</h2>
   <p>${escapeHtml(wins)}</p>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <h2>FreshLedger Pro vs ${escapeHtml(competitor.name)} at a glance</h2>
+  ${renderMatrix(competitor)}
 </div></section>
 
 <section class="section"><div class="wrap prose">

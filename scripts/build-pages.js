@@ -11,6 +11,7 @@ import { renderFeature } from './templates/feature-template.js';
 import { renderAccountants } from './templates/accountants-template.js';
 import { renderPricing } from './templates/pricing-template.js';
 import { renderAbout } from './templates/about-template.js';
+import { renderFeaturesOverview } from './templates/features-overview-template.js';
 
 const PUBLIC_DIR = 'public';
 const GENERATED_DIR = path.join('scripts', 'data', 'generated');
@@ -35,7 +36,8 @@ stats.homepage++;
 writePage(path.join(PUBLIC_DIR, 'pricing'), renderPricing());
 writePage(path.join(PUBLIC_DIR, 'about'), renderAbout());
 writePage(path.join(PUBLIC_DIR, 'accountants'), renderAccountants());
-stats.utility = 3;
+writePage(path.join(PUBLIC_DIR, 'features'), renderFeaturesOverview());
+stats.utility = 4;
 
 for (const c of COMPETITORS) {
   const content = readGenerated('vs', c.slug);
@@ -63,6 +65,7 @@ const urls = [
   `<url><loc>https://${SITE_CONFIG.domain}/pricing</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>`,
   `<url><loc>https://${SITE_CONFIG.domain}/accountants</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>`,
   `<url><loc>https://${SITE_CONFIG.domain}/about</loc><priority>0.5</priority><changefreq>monthly</changefreq></url>`,
+  `<url><loc>https://${SITE_CONFIG.domain}/features</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>`,
   ...COMPETITORS.map(c => fs.existsSync(path.join(PUBLIC_DIR, 'vs', c.slug, 'index.html')) ? `<url><loc>https://${SITE_CONFIG.domain}/vs/${c.slug}</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>` : null),
   ...BUSINESS_TYPES.map(b => fs.existsSync(path.join(PUBLIC_DIR, 'for', b.slug, 'index.html')) ? `<url><loc>https://${SITE_CONFIG.domain}/for/${b.slug}</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>` : null),
   ...FEATURES.map(f => fs.existsSync(path.join(PUBLIC_DIR, 'features', f.slug, 'index.html')) ? `<url><loc>https://${SITE_CONFIG.domain}/features/${f.slug}</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>` : null)

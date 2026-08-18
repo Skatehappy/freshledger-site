@@ -5,16 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>FreshLedger Pro vs Manager.io: Honest Comparison 2024</title>
 <meta name="description" content="FreshLedger Pro ($799 one-time, full US payroll) vs Manager.io (free desktop, $49/mo cloud). Honest 5-year cost math and where each wins.">
-<link rel="canonical" href="https://freshledgerpro.com/vs/manager-io/">
+<link rel="canonical" href="https://www.freshledgerpro.com/vs/manager-io">
 <meta property="og:type" content="website">
 <meta property="og:title" content="FreshLedger Pro vs Manager.io: Honest Comparison 2024">
 <meta property="og:description" content="FreshLedger Pro ($799 one-time, full US payroll) vs Manager.io (free desktop, $49/mo cloud). Honest 5-year cost math and where each wins.">
-<meta property="og:url" content="https://freshledgerpro.com/vs/manager-io/">
-<meta property="og:image" content="https://freshledgerpro.com/assets/freshledger-og.png">
+<meta property="og:url" content="https://www.freshledgerpro.com/vs/manager-io">
+<meta property="og:image" content="https://www.freshledgerpro.com/assets/freshledger-og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="FreshLedger Pro vs Manager.io: Honest Comparison 2024">
 <meta name="twitter:description" content="FreshLedger Pro ($799 one-time, full US payroll) vs Manager.io (free desktop, $49/mo cloud). Honest 5-year cost math and where each wins.">
-<meta name="twitter:image" content="https://freshledgerpro.com/assets/freshledger-og.png">
+<meta name="twitter:image" content="https://www.freshledgerpro.com/assets/freshledger-og.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"FreshLedger Pro","applicationCategory":"FinanceApplication","operatingSystem":"Windows","offers":{"@type":"Offer","price":"799","priceCurrency":"USD","url":"https://payhip.com/b/xRgK4","availability":"https://schema.org/InStock"}}</script>
@@ -32,6 +32,13 @@ a{color:#3498DB;text-decoration:none}a:hover{text-decoration:underline}
 .nav-links{display:flex;gap:22px;flex-wrap:wrap;align-items:center}
 .nav-links a{color:#cdd5e0;font-size:14px;font-weight:500}
 .nav-links a:hover{color:#fff;text-decoration:none}
+.nav-drop{position:relative;display:inline-block}
+.nav-drop>a{cursor:pointer}
+.nav-drop>a::after{content:" \25BE";font-size:11px;color:#8fa3bd}
+.nav-drop-menu{display:none;position:absolute;top:100%;left:0;background:#fff;color:#0A1628;border:1px solid #cdd5e0;border-radius:8px;padding:8px 0;min-width:230px;box-shadow:0 8px 24px rgba(0,0,0,.18);z-index:60}
+.nav-drop:hover .nav-drop-menu,.nav-drop:focus-within .nav-drop-menu{display:block}
+.nav-drop-menu a{display:block;padding:8px 16px;font-size:14px;color:#0A1628;text-decoration:none}
+.nav-drop-menu a:hover{background:#f6f8fb;text-decoration:none}
 .nav-buy{background:#1ABC9C;color:#0A1628;padding:8px 16px;border-radius:6px;font-weight:700;font-size:14px}
 .nav-buy:hover{background:#15a387;text-decoration:none;color:#0A1628}
 .hero{background:linear-gradient(180deg,#0A1628 0%,#142844 100%);color:#fff;padding:64px 0 56px}
@@ -62,6 +69,12 @@ a{color:#3498DB;text-decoration:none}a:hover{text-decoration:underline}
 .faq-a{color:#42526e;font-size:15.5px}
 .tag-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .tag{background:#eef2f7;color:#0A1628;padding:5px 11px;border-radius:99px;font-size:12.5px;font-weight:600}
+.matrix{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.5px}
+.matrix th,.matrix td{padding:11px 14px;border-bottom:1px solid #e3e8ef;text-align:left;vertical-align:top}
+.matrix thead th{background:#0A1628;color:#fff;font-weight:700;border-bottom:none}
+.matrix tbody tr:nth-child(odd){background:#f6f8fb}
+.matrix td:nth-child(2){color:#0A1628;font-weight:600}
+.matrix td:first-child{font-weight:600;color:#42526e;width:30%}
 .tradeoff{background:#fff7ed;border-left:4px solid #f59e0b;padding:18px 22px;border-radius:6px;margin:18px 0}
 .tradeoff h3{margin:0 0 8px;color:#92400e}
 .footer{background:#0A1628;color:#94a3b8;padding:40px 0 32px;margin-top:60px;font-size:14px}
@@ -86,7 +99,10 @@ a{color:#3498DB;text-decoration:none}a:hover{text-decoration:underline}
 <nav class="nav"><div class="wrap nav-inner">
 <a class="brand" href="/">📒 FreshLedger <span class="pro">Pro</span></a>
 <div class="nav-links">
-  <a href="/features/depreciation-schedule">Features</a>
+  <a href="/features">Features</a>
+  <div class="nav-drop"><a tabindex="0">Compare</a>
+    <div class="nav-drop-menu"><a href="/vs/quickbooks-online">vs QuickBooks Online</a><a href="/vs/quickbooks-desktop">vs QuickBooks Desktop</a><a href="/vs/xero">vs Xero</a><a href="/vs/wave">vs Wave</a><a href="/vs/freshbooks">vs FreshBooks</a><a href="/vs/sage-50">vs Sage 50</a><a href="/vs/zoho-books">vs Zoho Books</a><a href="/vs/zipbooks">vs ZipBooks</a><a href="/vs/bench">vs Bench</a><a href="/vs/gnucash">vs GnuCash</a><a href="/vs/patriot-software">vs Patriot</a><a href="/vs/manager-io">vs Manager.io</a></div>
+  </div>
   <a href="/pricing">Pricing</a>
   <a href="/accountants">For Accountants</a>
   <a href="/about">About</a>
@@ -132,6 +148,13 @@ Second, cross-platform and international. Manager.io runs natively on Windows, m
 Third, multi-user cloud access. Manager.io Cloud or Server Edition lets multiple users work in the same file simultaneously from anywhere. FreshLedger Pro&#39;s data file is single-user at a time. If you have a bookkeeper in one city, an owner in another, and need both logged in concurrently, Manager.io Cloud at $49/month is the cleaner answer. The subscription cost buys real collaboration capability you can&#39;t replicate on a desktop file.</p>
 </div></section>
 
+<section class="section"><div class="wrap">
+  <h2>FreshLedger Pro vs Manager.io at a glance</h2>
+  <div style="overflow-x:auto"><table class="matrix"><thead><tr>
+    <th>Feature</th><th>FreshLedger Pro</th><th>Manager.io</th>
+  </tr></thead><tbody><tr><td>Price</td><td>$799 once</td><td>Desktop free, cloud $49/mo, server $250 once</td></tr><tr><td>Payroll</td><td>Included</td><td>Basic (non-US tax tables limited)</td></tr><tr><td>Check printing</td><td>Included</td><td>Included</td></tr><tr><td>MACRS depreciation</td><td>Included</td><td>Not included (manual)</td></tr><tr><td>Fixed asset register</td><td>Included</td><td>Included (basic)</td></tr><tr><td>941 / 940 / W-2 forms</td><td>Included</td><td>Not included (US forms)</td></tr><tr><td>1099-NEC</td><td>Included</td><td>Not included</td></tr><tr><td>Accountant package export</td><td>Included</td><td>Open file directly</td></tr><tr><td>ACH / direct deposit</td><td>Included</td><td>Not included</td></tr><tr><td>Recurring transactions</td><td>Included</td><td>Included</td></tr><tr><td>Local data / no cloud</td><td>Yes</td><td>Yes (desktop) / cloud option</td></tr><tr><td>Mobile app</td><td>No</td><td>No</td></tr></tbody></table></div>
+</div></section>
+
 <section class="section"><div class="wrap prose">
   <div class="tradeoff">
     <h3>Honest tradeoff</h3>
@@ -172,7 +195,14 @@ Third, multi-user cloud access. Manager.io Cloud or Server Edition lets multiple
 <li><a href="/vs/quickbooks-desktop">vs QuickBooks Desktop</a></li>
 <li><a href="/vs/xero">vs Xero</a></li>
 <li><a href="/vs/wave">vs Wave</a></li>
+<li><a href="/vs/freshbooks">vs FreshBooks</a></li>
 <li><a href="/vs/sage-50">vs Sage 50</a></li>
+<li><a href="/vs/zoho-books">vs Zoho Books</a></li>
+<li><a href="/vs/zipbooks">vs ZipBooks</a></li>
+<li><a href="/vs/bench">vs Bench</a></li>
+<li><a href="/vs/gnucash">vs GnuCash</a></li>
+<li><a href="/vs/patriot-software">vs Patriot</a></li>
+<li><a href="/vs/manager-io">vs Manager.io</a></li>
 </ul></div>
 <div><h5>Company</h5><ul>
 <li><a href="/about">About</a></li>
