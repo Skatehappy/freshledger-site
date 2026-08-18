@@ -1,6 +1,10 @@
 export const SITE_CONFIG = {
   name: "FreshLedger Pro",
-  domain: "freshledgerpro.com",
+  // Canonical host = www. The live Vercel deployment serves https://www.freshledgerpro.com at 200
+  // and 308-redirects the apex (https://freshledgerpro.com) to www. Declaring the apex as canonical
+  // (as this site did at the May 2026 relaunch) made every canonical/sitemap URL a redirect hop —
+  // the deindexing root cause. `domain` feeds canonical, og/twitter image, sitemap, and robots.
+  domain: "www.freshledgerpro.com",
   payhipUrl: "https://payhip.com/b/xRgK4",
   price: 799,
   payrollUpdatePrice: 99,

@@ -7,7 +7,11 @@ export function escapeHtml(s) {
 }
 
 export function head({ title, description, canonicalPath, jsonLd = [] }) {
-  const canonical = `https://${SITE_CONFIG.domain}${canonicalPath}`;
+  // Canonical must equal the served 200 URL exactly, matching the sitemap: no trailing slash
+  // (cleanUrls:true, trailingSlash:false). Templates historically passed a trailing-slash path
+  // (e.g. "/pricing/"), which disagreed with the no-slash sitemap and internal links.
+  const normPath = canonicalPath === '/' ? '/' : canonicalPath.replace(/\/+$/, '');
+  const canonical = `https://${SITE_CONFIG.domain}${normPath}`;
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -41,6 +45,13 @@ a{color:${SITE_CONFIG.accentBlue};text-decoration:none}a:hover{text-decoration:u
 .nav-links{display:flex;gap:22px;flex-wrap:wrap;align-items:center}
 .nav-links a{color:#cdd5e0;font-size:14px;font-weight:500}
 .nav-links a:hover{color:#fff;text-decoration:none}
+.nav-drop{position:relative;display:inline-block}
+.nav-drop>a{cursor:pointer}
+.nav-drop>a::after{content:" \\25BE";font-size:11px;color:#8fa3bd}
+.nav-drop-menu{display:none;position:absolute;top:100%;left:0;background:#fff;color:${SITE_CONFIG.primaryColor};border:1px solid #cdd5e0;border-radius:8px;padding:8px 0;min-width:230px;box-shadow:0 8px 24px rgba(0,0,0,.18);z-index:60}
+.nav-drop:hover .nav-drop-menu,.nav-drop:focus-within .nav-drop-menu{display:block}
+.nav-drop-menu a{display:block;padding:8px 16px;font-size:14px;color:${SITE_CONFIG.primaryColor};text-decoration:none}
+.nav-drop-menu a:hover{background:#f6f8fb;text-decoration:none}
 .nav-buy{background:${SITE_CONFIG.accentColor};color:${SITE_CONFIG.primaryColor};padding:8px 16px;border-radius:6px;font-weight:700;font-size:14px}
 .nav-buy:hover{background:#15a387;text-decoration:none;color:${SITE_CONFIG.primaryColor}}
 .hero{background:linear-gradient(180deg,${SITE_CONFIG.primaryColor} 0%,#142844 100%);color:#fff;padding:64px 0 56px}
@@ -71,6 +82,12 @@ a{color:${SITE_CONFIG.accentBlue};text-decoration:none}a:hover{text-decoration:u
 .faq-a{color:#42526e;font-size:15.5px}
 .tag-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .tag{background:#eef2f7;color:${SITE_CONFIG.primaryColor};padding:5px 11px;border-radius:99px;font-size:12.5px;font-weight:600}
+.matrix{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.5px}
+.matrix th,.matrix td{padding:11px 14px;border-bottom:1px solid #e3e8ef;text-align:left;vertical-align:top}
+.matrix thead th{background:${SITE_CONFIG.primaryColor};color:#fff;font-weight:700;border-bottom:none}
+.matrix tbody tr:nth-child(odd){background:#f6f8fb}
+.matrix td:nth-child(2){color:${SITE_CONFIG.primaryColor};font-weight:600}
+.matrix td:first-child{font-weight:600;color:#42526e;width:30%}
 .tradeoff{background:#fff7ed;border-left:4px solid #f59e0b;padding:18px 22px;border-radius:6px;margin:18px 0}
 .tradeoff h3{margin:0 0 8px;color:#92400e}
 .footer{background:${SITE_CONFIG.primaryColor};color:#94a3b8;padding:40px 0 32px;margin-top:60px;font-size:14px}
@@ -94,11 +111,32 @@ a{color:${SITE_CONFIG.accentBlue};text-decoration:none}a:hover{text-decoration:u
 <body>`;
 }
 
+// All 12 competitor slugs in the order they appear in nav + footer.
+const COMPETITOR_LINKS = [
+  { slug: 'quickbooks-online',  label: 'QuickBooks Online' },
+  { slug: 'quickbooks-desktop', label: 'QuickBooks Desktop' },
+  { slug: 'xero',               label: 'Xero' },
+  { slug: 'wave',               label: 'Wave' },
+  { slug: 'freshbooks',         label: 'FreshBooks' },
+  { slug: 'sage-50',            label: 'Sage 50' },
+  { slug: 'zoho-books',         label: 'Zoho Books' },
+  { slug: 'zipbooks',           label: 'ZipBooks' },
+  { slug: 'bench',              label: 'Bench' },
+  { slug: 'gnucash',            label: 'GnuCash' },
+  { slug: 'patriot-software',   label: 'Patriot' },
+  { slug: 'manager-io',         label: 'Manager.io' },
+];
+
 export function nav() {
+  const compareItems = COMPETITOR_LINKS.map(c =>
+    `<a href="/vs/${c.slug}">vs ${escapeHtml(c.label)}</a>`).join('');
   return `<nav class="nav"><div class="wrap nav-inner">
 <a class="brand" href="/">${SITE_CONFIG.brandIcon} FreshLedger <span class="pro">Pro</span></a>
 <div class="nav-links">
-  <a href="/features/depreciation-schedule">Features</a>
+  <a href="/features">Features</a>
+  <div class="nav-drop"><a tabindex="0">Compare</a>
+    <div class="nav-drop-menu">${compareItems}</div>
+  </div>
   <a href="/pricing">Pricing</a>
   <a href="/accountants">For Accountants</a>
   <a href="/about">About</a>
@@ -127,11 +165,7 @@ export function footer() {
 <li><a href="/features/iif-csv-import">QuickBooks Import</a></li>
 </ul></div>
 <div><h5>Compare</h5><ul>
-<li><a href="/vs/quickbooks-online">vs QuickBooks Online</a></li>
-<li><a href="/vs/quickbooks-desktop">vs QuickBooks Desktop</a></li>
-<li><a href="/vs/xero">vs Xero</a></li>
-<li><a href="/vs/wave">vs Wave</a></li>
-<li><a href="/vs/sage-50">vs Sage 50</a></li>
+${COMPETITOR_LINKS.map(c => `<li><a href="/vs/${c.slug}">vs ${escapeHtml(c.label)}</a></li>`).join('\n')}
 </ul></div>
 <div><h5>Company</h5><ul>
 <li><a href="/about">About</a></li>
