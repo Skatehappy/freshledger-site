@@ -24,7 +24,7 @@ export const FEATURES = [
     targetQueries: ["accounting software with local backup", "offline accounting software"],
     competitorWeakness: "QuickBooks Online users have no real local backup; QBD uses a proprietary format" },
   { name: "No Subscription, Ever", slug: "no-subscription",
-    angle: "$799 once. $99/year only if you want payroll tax-table updates, and that is optional.",
+    angle: "$799 once. No subscription and no recurring charges.",
     targetQueries: ["accounting software no subscription", "one time purchase accounting software"],
     competitorWeakness: "Every major competitor is subscription-only" },
   { name: "941 and Quarterly Tax Forms", slug: "941-tax-forms",

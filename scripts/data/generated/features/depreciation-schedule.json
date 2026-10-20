@@ -26,7 +26,7 @@
     },
     {
       "q": "Is this a separate paid add-on like Intuit's Fixed Asset Manager?",
-      "a": "No. The fixed asset register and MACRS depreciation engine are part of the base FreshLedger Pro license at $799 one-time. There is no separate module to buy and no monthly subscription. The only optional recurring cost is the $99/year payroll tax table update, which only applies if you run payroll - it has nothing to do with depreciation. Depreciation tables (MACRS percentages, conventions, recovery classes) are statutory and do not change yearly, so they are bundled with the application."
+      "a": "No. The fixed asset register and MACRS depreciation engine are part of the base FreshLedger Pro license at $799 one-time. There is no separate module to buy and no monthly subscription. Depreciation tables (MACRS percentages, conventions, recovery classes) are statutory and do not change yearly, so they are bundled with the application."
     }
   ]
 }

@@ -4,7 +4,7 @@ import { head, nav, ctaBlock, footer, productJsonLd } from './shared-components.
 export function renderPricing() {
   return `${head({
     title: `Pricing - ${SITE_CONFIG.name}: $${SITE_CONFIG.price} One-Time, No Subscription`,
-    description: `FreshLedger Pro costs $${SITE_CONFIG.price} once. Optional $${SITE_CONFIG.payrollUpdatePrice}/${SITE_CONFIG.payrollUpdatePeriod} for payroll tax-table updates. No subscription, no per-user fees, no per-company fees.`,
+    description: `FreshLedger Pro costs $${SITE_CONFIG.price} once. No subscription, no per-user fees, no per-company fees.`,
     canonicalPath: '/pricing/',
     jsonLd: [productJsonLd()]
   })}
@@ -31,10 +31,7 @@ ${nav()}
   </ul>
 
   <h2>What costs extra</h2>
-  <p>Exactly one thing, and only if you run payroll:</p>
-  <ul>
-    <li><strong>$${SITE_CONFIG.payrollUpdatePrice}/${SITE_CONFIG.payrollUpdatePeriod}</strong> &mdash; payroll tax-table update subscription. Federal withholding tables, FICA limits, FUTA/SUTA wage bases all change every year. The update keeps your payroll calculations correct for the new year. Skip the update and your payroll will still run, just with the prior year's tables.</li>
-  </ul>
+  <p>Nothing is sold on a recurring basis. Payroll tax tables are the ones current when your FreshLedger Pro version was released. Federal withholding tables, FICA limits and FUTA/SUTA wage bases change every year, so confirm them each January. An annual tax-table update plan is not currently sold.</p>
 
   <h2>What does NOT cost extra</h2>
   <ul>

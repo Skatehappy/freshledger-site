@@ -21,7 +21,7 @@ ${nav()}
   <h1>${escapeHtml(SITE_CONFIG.name)}</h1>
   <p class="lead">${escapeHtml(SITE_CONFIG.tagline)}</p>
   <p style="margin-top:24px"><a class="cta-btn" href="${SITE_CONFIG.payhipUrl}">Buy FreshLedger Pro &mdash; $${SITE_CONFIG.price}</a></p>
-  <p style="color:#94a3b8;font-size:14px;margin-top:10px">One-time purchase. $${SITE_CONFIG.payrollUpdatePrice}/${SITE_CONFIG.payrollUpdatePeriod} optional payroll tax-table updates.</p>
+  <p style="color:#94a3b8;font-size:14px;margin-top:10px">One-time purchase. No subscription.</p>
 </div></header>
 
 <section class="section"><div class="wrap">
@@ -56,7 +56,7 @@ ${nav()}
   <div class="prose" style="max-width:800px">
     <p>QuickBooks Online costs $360 to $2,400 a year. QuickBooks Desktop ended perpetual licenses for new customers. Xero is $180 to $960 a year. Wave's payroll is paywalled. The "free" tools either don't do payroll or don't do real double-entry.</p>
     <p>FreshLedger Pro is a real Windows desktop double-entry accounting system with built-in payroll, full MACRS depreciation, QuickBooks IIF/CSV import, bank reconciliation, and a free Accountant Edition you give to your CPA. You pay once. Your data lives on your computer. Backing up means copying a file.</p>
-    <p>The optional $${SITE_CONFIG.payrollUpdatePrice}/${SITE_CONFIG.payrollUpdatePeriod} keeps payroll tax tables current for the next year. That is the only recurring spend, and only if you run payroll. Everything else &mdash; bookkeeping, depreciation, reports, IIF import, Accountant Edition &mdash; is yours forever.</p>
+    <p>There is no recurring spend. Bookkeeping, payroll, depreciation, reports, IIF import and the Accountant Edition are yours to keep. Payroll tax tables are the ones current when your version was released, so confirm withholding rates each January.</p>
   </div>
 </div></section>
 

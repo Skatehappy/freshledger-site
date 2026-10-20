@@ -7,8 +7,6 @@ export const SITE_CONFIG = {
   domain: "www.freshledgerpro.com",
   payhipUrl: "https://payhip.com/b/xRgK4",
   price: 799,
-  payrollUpdatePrice: 99,
-  payrollUpdatePeriod: "year",
   primaryColor: "#0A1628",
   accentColor: "#1ABC9C",
   accentBlue: "#3498DB",

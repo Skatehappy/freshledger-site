@@ -174,7 +174,7 @@ ${COMPETITOR_LINKS.map(c => `<li><a href="/vs/${c.slug}">vs ${escapeHtml(c.label
 <li><a href="${SITE_CONFIG.payhipUrl}">Buy on Payhip</a></li>
 </ul></div>
 </div>
-<p class="copy">&copy; ${new Date().getFullYear()} The Super Simple Software Company &middot; FreshLedger Pro is a one-time purchase. Optional payroll tax-table updates $${SITE_CONFIG.payrollUpdatePrice}/${SITE_CONFIG.payrollUpdatePeriod}.</p>
+<p class="copy">&copy; ${new Date().getFullYear()} The Super Simple Software Company &middot; FreshLedger Pro is a one-time purchase.</p>
 </div></footer>
 </body></html>`;
 }
