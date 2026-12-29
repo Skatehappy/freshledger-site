@@ -10,6 +10,7 @@ import { renderBusinessType } from './templates/business-type-template.js';
 import { renderFeature } from './templates/feature-template.js';
 import { renderAccountants } from './templates/accountants-template.js';
 import { renderPricing } from './templates/pricing-template.js';
+import { renderAccountantDownload } from './templates/accountant-download-template.js';
 import { renderAbout } from './templates/about-template.js';
 import { renderFeaturesOverview } from './templates/features-overview-template.js';
 
@@ -37,7 +38,8 @@ writePage(path.join(PUBLIC_DIR, 'pricing'), renderPricing());
 writePage(path.join(PUBLIC_DIR, 'about'), renderAbout());
 writePage(path.join(PUBLIC_DIR, 'accountants'), renderAccountants());
 writePage(path.join(PUBLIC_DIR, 'features'), renderFeaturesOverview());
-stats.utility = 4;
+writePage(path.join(PUBLIC_DIR, 'accountant-download'), renderAccountantDownload());
+stats.utility = 5;
 
 for (const c of COMPETITORS) {
   const content = readGenerated('vs', c.slug);

@@ -12,6 +12,8 @@ export const SITE_CONFIG = {
   accentBlue: "#3498DB",
   brandIcon: "\u{1F4D2}",
   tagline: "One-time-purchase accounting software with built-in payroll, depreciation schedules, and a free Accountant Edition for your CPA.",
+  // PLACEHOLDER until the $0 Accountant Edition product is published on Payhip: put its Payhip link here.
+  accountantUrl: '/accountant-download',
   supportEmail: "support@buyappsonce.com",
   ogImage: "/assets/freshledger-og.png"
 };

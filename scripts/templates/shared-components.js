@@ -6,6 +6,10 @@ export function escapeHtml(s) {
     .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
 }
 
+export function linkAccountant(html) {
+  return html.split('free $0 Accountant Edition download').join(`<a href="${SITE_CONFIG.accountantUrl}">free $0 Accountant Edition download</a>`);
+}
+
 export function head({ title, description, canonicalPath, jsonLd = [] }) {
   // Canonical must equal the served 200 URL exactly, matching the sitemap: no trailing slash
   // (cleanUrls:true, trailingSlash:false). Templates historically passed a trailing-slash path
@@ -150,7 +154,7 @@ export function ctaBlock() {
 <h3>Ready to own your books?</h3>
 <p class="sub">${SITE_CONFIG.tagline}</p>
 <a class="cta-btn" href="${SITE_CONFIG.payhipUrl}">Buy FreshLedger Pro &mdash; $${SITE_CONFIG.price}</a>
-<p class="cta-note">One-time purchase. No subscription. Free Accountant Edition included.</p>
+<p class="cta-note">One-time purchase. No subscription. Free Accountant Edition for your CPA.</p>
 </div></div></div></section>`;
 }
 

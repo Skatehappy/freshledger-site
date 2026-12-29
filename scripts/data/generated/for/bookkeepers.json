@@ -15,7 +15,7 @@
     },
     {
       "q": "How does the Free Accountant Edition work at year-end?",
-      "a": "You or the client's CPA install the free Accountant Edition, a separate build (ask support@buyappsonce.com for the installer). In the client's file you use Send to Accountant to make a signed .accountantpkg file and give it to the reviewer; the Accountant Edition does not open company files or backups. The reviewer adds adjusting journal entries or reclassifies expenses and returns a .accountantreturn file, which you bring in with Import Adjustments. The books are locked through the package date, and only one package can be out at a time."
+      "a": "You or the client's CPA install the free $0 Accountant Edition download. In the client's file you use Send to Accountant to make a signed .accountantpkg file and give it to the reviewer; the Accountant Edition does not open company files or backups. The reviewer adds adjusting journal entries or reclassifies expenses and returns a .accountantreturn file, which you bring in with Import Adjustments. The books are locked through the package date, and only one package can be out at a time."
     },
     {
       "q": "Can I import historical data from QuickBooks or another system when I onboard a new client?",

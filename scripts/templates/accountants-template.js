@@ -37,7 +37,7 @@ ${nav()}
   <p>QuickBooks Accountant Desktop is an annual paid product. The Accountant Edition for FreshLedger is free, always. Your overhead per client is $0.</p>
 
   <h2>Where to download</h2>
-  <p>Email <a href="mailto:${SITE_CONFIG.supportEmail}">${SITE_CONFIG.supportEmail}</a> for the Accountant Edition installer.</p>
+  <p>The Accountant Edition is a separate download, free on Payhip: <a href="${SITE_CONFIG.accountantUrl}">get the free $0 Accountant Edition</a>.</p>
 </div></section>
 
 ${ctaBlock()}
