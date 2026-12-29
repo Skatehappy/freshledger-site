@@ -173,6 +173,7 @@ ${COMPETITOR_LINKS.map(c => `<li><a href="/vs/${c.slug}">vs ${escapeHtml(c.label
 </ul></div>
 <div><h5>Company</h5><ul>
 <li><a href="/about">About</a></li>
+<li><a href="/license">License Agreement</a></li>
 <li><a href="/accountants">For CPAs</a></li>
 <li><a href="mailto:${SITE_CONFIG.supportEmail}">Support</a></li>
 <li><a href="${SITE_CONFIG.payhipUrl}">Buy on Payhip</a></li>

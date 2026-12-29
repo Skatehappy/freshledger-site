@@ -13,6 +13,7 @@ import { renderPricing } from './templates/pricing-template.js';
 import { renderAccountantDownload } from './templates/accountant-download-template.js';
 import { renderAbout } from './templates/about-template.js';
 import { renderFeaturesOverview } from './templates/features-overview-template.js';
+import { renderLicense } from './templates/license-template.js';
 
 const PUBLIC_DIR = 'public';
 const GENERATED_DIR = path.join('scripts', 'data', 'generated');
@@ -39,7 +40,8 @@ writePage(path.join(PUBLIC_DIR, 'about'), renderAbout());
 writePage(path.join(PUBLIC_DIR, 'accountants'), renderAccountants());
 writePage(path.join(PUBLIC_DIR, 'features'), renderFeaturesOverview());
 writePage(path.join(PUBLIC_DIR, 'accountant-download'), renderAccountantDownload());
-stats.utility = 5;
+writePage(path.join(PUBLIC_DIR, 'license'), renderLicense());
+stats.utility = 6;
 
 for (const c of COMPETITORS) {
   const content = readGenerated('vs', c.slug);
@@ -67,6 +69,7 @@ const urls = [
   `<url><loc>https://${SITE_CONFIG.domain}/pricing</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>`,
   `<url><loc>https://${SITE_CONFIG.domain}/accountants</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>`,
   `<url><loc>https://${SITE_CONFIG.domain}/about</loc><priority>0.5</priority><changefreq>monthly</changefreq></url>`,
+  `<url><loc>https://${SITE_CONFIG.domain}/license</loc><priority>0.3</priority><changefreq>yearly</changefreq></url>`,
   `<url><loc>https://${SITE_CONFIG.domain}/features</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>`,
   ...COMPETITORS.map(c => fs.existsSync(path.join(PUBLIC_DIR, 'vs', c.slug, 'index.html')) ? `<url><loc>https://${SITE_CONFIG.domain}/vs/${c.slug}</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>` : null),
   ...BUSINESS_TYPES.map(b => fs.existsSync(path.join(PUBLIC_DIR, 'for', b.slug, 'index.html')) ? `<url><loc>https://${SITE_CONFIG.domain}/for/${b.slug}</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>` : null),
