@@ -2,6 +2,8 @@ import { SITE_CONFIG } from '../data/config.js';
 import { head, nav, ctaBlock, footer, escapeHtml, productJsonLd, faqJsonLd } from './shared-components.js';
 import { FEATURE_ROWS, FRESHLEDGER_VALUES, COMPETITOR_MATRIX } from '../data/feature-matrix.js';
 
+const UPDATE_NOTE = `<p style="font-size:14px;color:#42526e">$${SITE_CONFIG.price} is the license, for businesses you own or operate. It includes 12 months of updates; after that, tax-table and version updates are optional at $99 per year ($1,195 over five years if you take every one). Five-year figures here that show FreshLedger Pro at $${SITE_CONFIG.price} are the license alone.</p>`;
+
 function renderMatrix(competitor) {
   const compVals = COMPETITOR_MATRIX[competitor.slug] || {};
   const rows = FEATURE_ROWS.map(r => {
@@ -43,6 +45,7 @@ ${nav()}
     <span class="tag">5-yr cost ${escapeHtml(competitor.fiveYearCost)}</span>
     <span class="tag">FreshLedger: $${SITE_CONFIG.price} once</span>
   </div>
+  ${UPDATE_NOTE}
 </div></section>
 
 <section class="section"><div class="wrap prose">

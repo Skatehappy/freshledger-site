@@ -1,6 +1,8 @@
 import { SITE_CONFIG } from '../data/config.js';
 import { head, nav, ctaBlock, footer, escapeHtml, productJsonLd, faqJsonLd } from './shared-components.js';
 
+const UPDATE_NOTE = `<p style="font-size:14px;color:#42526e">$${SITE_CONFIG.price} is the license, for businesses you own or operate. It includes 12 months of updates; after that, tax-table and version updates are optional at $99 per year ($1,195 over five years if you take every one). Five-year figures here that show FreshLedger Pro at $${SITE_CONFIG.price} are the license alone.</p>`;
+
 export function renderBusinessType(bt, content) {
   const path = `/for/${bt.slug}/`;
   const faqHtml = (content.faq || []).map(f =>
@@ -39,6 +41,7 @@ ${nav()}
 <section class="section"><div class="wrap prose">
   <h2>The pricing math for ${escapeHtml(bt.name)}</h2>
   <p>${escapeHtml(content.pricingForThisBuyer)}</p>
+  ${UPDATE_NOTE}
 </div></section>
 
 <section class="section"><div class="wrap prose">

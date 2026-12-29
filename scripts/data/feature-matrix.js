@@ -21,16 +21,16 @@ export const FEATURE_ROWS = [
 ];
 
 export const FRESHLEDGER_VALUES = {
-  price: '$799 once',
-  payroll: 'Included',
+  price: '$799 once (optional $99/yr updates after year 1)',
+  payroll: 'Included (some states by import)',
   check_printing: 'Included',
   macrs: 'Included',
   fixed_assets: 'Included',
-  tax_forms: 'Included',
-  form_1099: 'Included',
+  tax_forms: 'Printable forms, no e-file',
+  form_1099: 'Printable form, no e-file',
   accountant: 'Included',
-  ach: 'Included',
-  recurring: 'Included',
+  ach: 'File you upload to your bank',
+  recurring: 'Included (you post what is due)',
   local_data: 'Yes',
   mobile_app: 'No',
 };

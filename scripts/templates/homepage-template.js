@@ -11,7 +11,7 @@ export function renderHomepage() {
 
   return `${head({
     title: `${SITE_CONFIG.name} - One-Time-Purchase Accounting + Payroll for $${SITE_CONFIG.price}`,
-    description: `Full double-entry bookkeeping, built-in payroll with 941 and W-2, and complete MACRS depreciation. $${SITE_CONFIG.price} once. No subscription. Free Accountant Edition.`,
+    description: `Full double-entry bookkeeping, built-in payroll with printable 941 and W-2 forms, and MACRS depreciation. $${SITE_CONFIG.price} once. No subscription. Free Accountant Edition.`,
     canonicalPath: '/',
     jsonLd: [productJsonLd()]
   })}
@@ -45,7 +45,7 @@ ${nav()}
 
 <section class="section"><div class="wrap">
   <h2>How it compares</h2>
-  <p>Most accounting tools are subscriptions. Most one-time tools have no payroll. FreshLedger Pro is the one that gives you both, plus full depreciation, in a single $${SITE_CONFIG.price} purchase.</p>
+  <p>Most accounting tools are subscriptions. FreshLedger Pro gives you bookkeeping, payroll and depreciation in a single $${SITE_CONFIG.price} purchase.</p>
   <div class="cross-grid">
     ${featuredComps.map(c => `<a class="cross-link" href="/vs/${c.slug}">vs ${escapeHtml(c.name)}</a>`).join('')}
   </div>
@@ -55,8 +55,8 @@ ${nav()}
   <h2>Why this exists</h2>
   <div class="prose" style="max-width:800px">
     <p>QuickBooks Online costs $360 to $2,400 a year. QuickBooks Desktop ended perpetual licenses for new customers. Xero is $180 to $960 a year. Wave's payroll is paywalled. The "free" tools either don't do payroll or don't do real double-entry.</p>
-    <p>FreshLedger Pro is a real Windows desktop double-entry accounting system with built-in payroll, full MACRS depreciation, QuickBooks IIF/CSV import, bank reconciliation, and a free Accountant Edition you give to your CPA. You pay once. Your data lives on your computer. Backing up means copying a file.</p>
-    <p>There is no recurring spend. Bookkeeping, payroll, depreciation, reports, IIF import and the Accountant Edition are yours to keep. Payroll tax tables are the ones current when your version was released, so confirm withholding rates each January.</p>
+    <p>FreshLedger Pro is a real Windows desktop double-entry accounting system with built-in payroll, MACRS depreciation, QuickBooks IIF/CSV import, bank reconciliation, and a free Accountant Edition you give to your CPA. You pay once. Your data lives on your computer. Backing up means copying a file.</p>
+    <p>There is no required recurring payment; after the first 12 months, tax-table and version updates are optional at $99 per year. Bookkeeping, payroll, depreciation, reports, IIF import and the Accountant Edition are yours to keep. Payroll tax tables are the ones current when your version was released, so confirm withholding rates each January. State withholding is not computed for every state, and nothing is e-filed.</p>
   </div>
 </div></section>
 

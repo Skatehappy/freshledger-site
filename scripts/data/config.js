@@ -11,7 +11,7 @@ export const SITE_CONFIG = {
   accentColor: "#1ABC9C",
   accentBlue: "#3498DB",
   brandIcon: "\u{1F4D2}",
-  tagline: "One-time-purchase accounting software with built-in payroll, full depreciation handling, and a free Accountant Edition for your CPA.",
+  tagline: "One-time-purchase accounting software with built-in payroll, depreciation schedules, and a free Accountant Edition for your CPA.",
   supportEmail: "support@buyappsonce.com",
   ogImage: "/assets/freshledger-og.png"
 };

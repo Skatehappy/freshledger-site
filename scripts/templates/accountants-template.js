@@ -4,7 +4,7 @@ import { head, nav, ctaBlock, footer, productJsonLd } from './shared-components.
 export function renderAccountants() {
   return `${head({
     title: `For Accountants and CPAs - ${SITE_CONFIG.name} Accountant Edition (Free)`,
-    description: `Free Accountant Edition for CPAs reviewing FreshLedger client books. Post adjusting entries, run reports, export corrections back to the client. CPA pays $0.`,
+    description: `Free Accountant Edition for CPAs reviewing FreshLedger client books. Open a client package, run reports, post adjusting entries and return them to the client. CPA pays $0.`,
     canonicalPath: '/accountants/',
     jsonLd: [productJsonLd()]
   })}
@@ -17,28 +17,27 @@ ${nav()}
 
 <section class="section"><div class="wrap prose">
   <h2>How it works</h2>
-  <p>FreshLedger Pro stores each company's books in a single SQLite file. When tax season hits, your client emails you the file (or shares it through any file-share they like &mdash; Dropbox, Drive, email, USB). You open it in the Accountant Edition, which is a separate, free download.</p>
+  <p>Your client chooses <strong>Send to Accountant</strong> in FreshLedger Pro and picks a through-date. FreshLedger makes one signed accountant package, a snapshot of the books, which your client sends you by email, USB or any file share. You open it in the Accountant Edition, a separate free download. The Accountant Edition opens only these packages, not the client's company file or backups. Sending a package locks the client's books through the package date, and only one package can be out at a time.</p>
   <p>The Accountant Edition can:</p>
   <ul>
-    <li>Open client packages and run full reports (P&L, Balance Sheet, Trial Balance, General Ledger, Account Detail, Sales Tax Liability, Payroll Summary, etc.)</li>
-    <li>Post adjusting journal entries flagged as accountant entries</li>
-    <li>Reclassify transactions in bulk</li>
-    <li>Reconcile prior periods</li>
-    <li>Export corrections back to the client as a small adjustments file they import in one click</li>
-    <li>Generate year-end depreciation schedules and post the year's depreciation expense</li>
+    <li>Open a client package and run its reports and ledgers (P&L, Balance Sheet, Trial Balance, General Ledger, Audit Trail, aging and more)</li>
+    <li>Post your own adjusting journal entries</li>
+    <li>Reclassify expenses, with one adjusting entry for each</li>
+    <li>Run Books Doctor to report integrity problems (it does not repair them there)</li>
+    <li>Return your adjusting entries to the client as a small file they bring in with Import Adjustments</li>
   </ul>
 
   <h2>What you cannot do in Accountant Edition</h2>
-  <p>Edit the client's customers/vendors/items list. Run their payroll. Process their day-to-day transactions. Those stay in the client's copy &mdash; the Accountant Edition is for review and adjustment, not operational bookkeeping.</p>
+  <p>Edit the client's customers, vendors or items. Run their payroll. Process their day-to-day transactions. Reconcile accounts, post depreciation runs or change entries the client made. Those stay in the client's copy &mdash; the Accountant Edition is for review and adjustment, not operational bookkeeping.</p>
 
-  <h2>How CPAs already use it</h2>
-  <p>The typical pattern: the client closes the year, sends you the file, you spend a couple hours on adjusting entries (depreciation, accruals, owner draws, reclassifications), export the adjustments file, email it back. They double-click the adjustments file, FreshLedger applies the entries, the books are closed. No portal logins, no proprietary cloud, no per-client subscription tax on you.</p>
+  <h2>A typical round trip</h2>
+  <p>The client closes the year and sends you a package. You post your adjusting entries (accruals, owner draws, reclassifications and so on), choose Finalize and Return Package, and send the return file back. The client reviews your entries and accepts them with Import Adjustments. No portal logins, no cloud, no per-client subscription.</p>
 
   <h2>Compared to QuickBooks Accountant Desktop</h2>
   <p>QuickBooks Accountant Desktop is an annual paid product. The Accountant Edition for FreshLedger is free, always. Your overhead per client is $0.</p>
 
   <h2>Where to download</h2>
-  <p>The Accountant Edition download link is on your client's purchase confirmation, or email <a href="mailto:${SITE_CONFIG.supportEmail}">${SITE_CONFIG.supportEmail}</a> and we'll send it directly.</p>
+  <p>Email <a href="mailto:${SITE_CONFIG.supportEmail}">${SITE_CONFIG.supportEmail}</a> for the Accountant Edition installer.</p>
 </div></section>
 
 ${ctaBlock()}
