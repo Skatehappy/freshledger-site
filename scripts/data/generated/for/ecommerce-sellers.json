@@ -27,7 +27,7 @@
     },
     {
       "q": "I'm an S-corp owner taking a reasonable salary. Does FreshLedger handle that?",
-      "a": "You set yourself up as an employee with a W-4 (2020 or later), run payroll on your schedule, and FreshLedger calculates federal withholding, Social Security, Medicare, and federal unemployment. It produces Form 941, Form 940 and W-2 PDFs; it does not e-file. State withholding is computed for every state that taxes wages for 2026 pay dates (not DC), with a shorter list for 2027."
+      "a": "You set yourself up as an employee with a W-4 (2020 or later), run payroll on your schedule, and FreshLedger calculates federal withholding, Social Security, Medicare, and federal unemployment. It produces Form 941, Form 940 and W-2 PDFs; it does not e-file. State withholding is computed for every state that taxes wages for 2026 pay dates (not DC), with a shorter list for 2027. Arkansas employees who claim the low-income tax rates (Form AR4EC line 5) are not calculated for 2026 or 2027; use Import Payroll for them."
     }
   ]
 }

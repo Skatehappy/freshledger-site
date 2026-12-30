@@ -23,7 +23,7 @@
     },
     {
       "q": "What about state payroll taxes and multi-state employees?",
-      "a": "Each employee has a work state, and state withholding is computed for every state that taxes wages for 2026 pay dates (not DC) and a shorter list for 2027; other states use Import Payroll. Local taxes are computed for some cities - verify the specific locality before committing. Form 941 and Form 940 PDFs come from the same payroll data."
+      "a": "Each employee has a work state, and state withholding is computed for every state that taxes wages for 2026 pay dates (not DC) and a shorter list for 2027; other states use Import Payroll. Arkansas employees who claim the low-income tax rates (Form AR4EC line 5) are not calculated for 2026 or 2027; use Import Payroll for them. Local taxes are computed for some cities - verify the specific locality before committing. Form 941 and Form 940 PDFs come from the same payroll data."
     },
     {
       "q": "What if my client is on a Mac or wants to work from their phone?",
