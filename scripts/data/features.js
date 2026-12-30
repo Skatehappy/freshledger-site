@@ -12,7 +12,7 @@ export const FEATURES = [
     targetQueries: ["import quickbooks iif", "migrate from quickbooks"],
     competitorWeakness: "Most QB alternatives require manual re-entry or paid migration services" },
   { name: "Bank Reconciliation", slug: "bank-reconciliation",
-    angle: "Import statement files, auto-categorize with bank rules, and reconcile to the statement",
+    angle: "Import statement files or sync an optional SimpleFIN bank feed, categorize with bank rules, and reconcile to the statement",
     targetQueries: ["bank reconciliation software", "accounting software auto categorization"],
     competitorWeakness: "Auto-categorization rule customization varies widely across competitors" },
   { name: "Free Accountant Edition for Your CPA", slug: "free-accountant-edition",

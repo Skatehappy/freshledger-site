@@ -21,6 +21,8 @@ ${nav()}
     <li>Full double-entry general ledger</li>
     <li>Customers, vendors, invoicing, bills, expenses</li>
     <li>Bank reconciliation, statement file import and auto-categorization rules</li>
+    <li>Optional bank feeds through SimpleFIN, a separate service with its own terms and price paid to SimpleFIN: you press Sync, review each line and import it. Tested with the SimpleFIN demo account only, not with a real bank connection. Not in the Accountant Edition.</li>
+    <li>Income tax worksheets: Schedule C, Schedule SE, 1120, 1120-S with K-1, 1120-H, 990-T and 990-EZ, plus an income tax summary. Worksheets only: they are not tax returns and are not filed.</li>
     <li>Built-in payroll: pay runs, paychecks, W-4 (2020+), and printable 941, 940, W-2 and 1099-NEC forms (no e-filing; some states by Import Payroll)</li>
     <li>MACRS (GDS and ADS), Section 179 and bonus depreciation, with import of assets and prior depreciation</li>
     <li>QuickBooks IIF import, and CSV import of bank statements and transaction lists</li>
@@ -44,7 +46,7 @@ ${nav()}
   </ul>
 
   <h2>Honest about the limits</h2>
-  <p>FreshLedger Pro is a Windows desktop app. There is no Mac or mobile build. It is single-user at a time per file. There is no automatic bank-feed integration &mdash; you import transactions from your bank's CSV/OFX/QFX/QBO download. It does not e-file tax forms, does not include income tax worksheets, does not compute state withholding for every state, and the installer is not code-signed. If those constraints don't work for you, FreshLedger is not the right tool, and we'd rather tell you that now than after you bought it.</p>
+  <p>FreshLedger Pro is a Windows desktop app. There is no Mac or mobile build. It is single-user at a time per file. There is no automatic bank syncing &mdash; you import your bank's CSV/OFX/QFX/QBO download, or press Sync on the optional SimpleFIN bank feed. It does not e-file tax forms, its income tax worksheets are not tax returns, it does not compute state withholding for every state, and the installer is not code-signed. If those constraints don't work for you, FreshLedger is not the right tool, and we'd rather tell you that now than after you bought it.</p>
 </div></section>
 
 ${ctaBlock()}
