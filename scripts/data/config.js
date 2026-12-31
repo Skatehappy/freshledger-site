@@ -14,6 +14,8 @@ export const SITE_CONFIG = {
   tagline: "One-time-purchase accounting software with built-in payroll, depreciation schedules, and a free Accountant Edition for your CPA.",
   // PLACEHOLDER until the $0 Accountant Edition product is published on Payhip: put its Payhip link here.
   accountantUrl: '/accountant-download',
+  // Licensor and seller of FreshLedger (BuyAppsOnce is only the store name). Same wording as the app and its agreement.
+  legalName: "Robert Francis, doing business as The Super Simple Software Company",
   supportEmail: "support@buyappsonce.com",
   ogImage: "/assets/freshledger-og.png"
 };

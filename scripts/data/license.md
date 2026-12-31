@@ -1,8 +1,8 @@
 # FreshLedger License Agreement
 
-Version FL-EULA-2, dated 2026-12-29. It takes effect on the date you accept it.
+Version FL-EULA-3, dated 2026-12-31. It takes effect on the date you accept it.
 
-This is an agreement between you and BuyAppsOnce ("we", "us"), the maker of FreshLedger Pro. Contact: support@buyappsonce.com. By clicking "Accept and Continue" you agree to it. If you do not agree, click "Decline"; FreshLedger will close and nothing will be saved.
+This is an agreement between you and Robert Francis, doing business as The Super Simple Software Company ("we", "us"), the maker, licensor and seller of FreshLedger Pro. BuyAppsOnce is the name of the store. Contact: support@buyappsonce.com. By clicking "Accept and Continue" you agree to it. If you do not agree, click "Decline"; FreshLedger will close and nothing will be saved.
 
 ## 1. What you are licensed to do
 

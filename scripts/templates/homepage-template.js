@@ -17,7 +17,7 @@ export function renderHomepage() {
   })}
 ${nav()}
 <header class="hero"><div class="wrap">
-  <span class="pill">Accounting &amp; Payroll &middot; The Super Simple Software Company</span>
+  <span class="pill">Accounting &amp; Payroll &middot; ${SITE_CONFIG.legalName}</span>
   <h1>${escapeHtml(SITE_CONFIG.name)}</h1>
   <p class="lead">${escapeHtml(SITE_CONFIG.tagline)}</p>
   <p style="margin-top:24px"><a class="cta-btn" href="${SITE_CONFIG.payhipUrl}">Buy FreshLedger Pro &mdash; $${SITE_CONFIG.price}</a></p>

@@ -4,7 +4,7 @@ import { head, nav, ctaBlock, footer, productJsonLd } from './shared-components.
 export function renderAbout() {
   return `${head({
     title: `About - The Super Simple Software Company`,
-    description: `The Super Simple Software Company builds one-time-purchase software for nonprofits, clubs, small businesses, and accountants. FreshLedger Pro is our accounting + payroll product.`,
+    description: `${SITE_CONFIG.legalName}, builds one-time-purchase software for nonprofits, clubs, small businesses, and accountants. FreshLedger Pro is our accounting + payroll product.`,
     canonicalPath: '/about/',
     jsonLd: [productJsonLd()]
   })}
@@ -12,6 +12,7 @@ ${nav()}
 <header class="hero"><div class="wrap">
   <span class="pill">About</span>
   <h1>The Super Simple Software Company</h1>
+  <p class="lead">${SITE_CONFIG.legalName}.</p>
   <p class="lead">We build one-time-purchase software for buyers who do not want recurring software bills.</p>
 </div></header>
 
@@ -24,7 +25,7 @@ ${nav()}
   <p>Real bookkeepers, S-corp owners, CPAs reviewing client work, landlords with depreciation schedules to manage, contractors tagging income and expenses by job, restaurants running payroll, nonprofits tagging money by program, and people who just want their books to live on their own computer.</p>
 
   <h2>Who we are</h2>
-  <p>Rob Francis is the developer. The portfolio includes FreshLedger Pro (accounting), BoardroomHQ (board governance), VolunteerDesk (volunteer scheduling), CrewClock (timeclock), RinkOps (ice arena operations), EstateSafe Pro (estate management), and a handful of others. Every product is one-time-purchase. Every product runs locally or on the customer's own Supabase instance &mdash; we are never in the middle of your data.</p>
+  <p>${SITE_CONFIG.legalName}, is the developer, licensor and seller. BuyAppsOnce is the name of the store. The portfolio includes FreshLedger Pro (accounting), BoardroomHQ (board governance), VolunteerDesk (volunteer scheduling), CrewClock (timeclock), RinkOps (ice arena operations), EstateSafe Pro (estate management), and a handful of others. Every product is one-time-purchase. Every product runs locally or on the customer's own Supabase instance &mdash; we are never in the middle of your data.</p>
 
   <h2>How to get help</h2>
   <p>Email <a href="mailto:${SITE_CONFIG.supportEmail}">${SITE_CONFIG.supportEmail}</a>. We are a small shop with a single developer, so response time is best-effort &mdash; usually within a business day. We do not have phone support. We do not have live chat. If you need 24/7 enterprise support, we are not the right vendor, and that's fine.</p>

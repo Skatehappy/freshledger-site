@@ -180,7 +180,7 @@ ${COMPETITOR_LINKS.map(c => `<li><a href="/vs/${c.slug}">vs ${escapeHtml(c.label
 </ul></div>
 </div>
 <p style="font-size:13px">Optional SimpleFIN bank feed (not in the Accountant Edition): a separate service with its own terms and price, paid to SimpleFIN. It syncs only when you press a button, and it has been tested with the SimpleFIN demo account only, not with a real bank connection.</p>
-<p class="copy">&copy; ${new Date().getFullYear()} The Super Simple Software Company &middot; FreshLedger Pro is a one-time purchase.</p>
+<p class="copy">&copy; ${new Date().getFullYear()} ${SITE_CONFIG.legalName} &middot; FreshLedger Pro is a one-time purchase.</p>
 </div></footer>
 </body></html>`;
 }
