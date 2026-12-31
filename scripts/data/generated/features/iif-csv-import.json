@@ -10,7 +10,7 @@
   "faq": [
     {
       "q": "Which QuickBooks Desktop versions can I migrate from?",
-      "a": "FreshLedger Pro reads IIF, QuickBooks Desktop's tab-delimited export format, and Transaction Detail by Account CSV reports. We do not state a tested list of QuickBooks years or editions, so try your files first with the 30-day trial. Books are kept in U.S. dollars. We do not read .QBW or .QBB files directly - you must open the company file in QuickBooks and export to IIF first."
+      "a": "FreshLedger Pro reads IIF, QuickBooks Desktop's tab-delimited export format, and Transaction Detail by Account CSV reports. We do not state a tested list of QuickBooks years or editions. Keep your QuickBooks file and compare a trial balance after you import. Books are kept in U.S. dollars. We do not read .QBW or .QBB files directly - you must open the company file in QuickBooks and export to IIF first."
     },
     {
       "q": "Can I migrate from Xero, Wave, or FreshBooks?",
