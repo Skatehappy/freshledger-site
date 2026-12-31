@@ -22,7 +22,7 @@ ${nav()}
   <p>So that's what we build.</p>
 
   <h2>Who FreshLedger Pro is for</h2>
-  <p>Real bookkeepers, S-corp owners, CPAs reviewing client work, landlords with depreciation schedules to manage, contractors tagging income and expenses by job, restaurants running payroll, nonprofits tagging money by program, and people who just want their books to live on their own computer.</p>
+  <p>S-corp owners, CPAs reviewing client work, landlords with depreciation schedules to manage, contractors tagging income and expenses by job, restaurants running payroll, nonprofits tagging money by program, and people who just want their books to live on their own computer.</p>
 
   <h2>Who we are</h2>
   <p>${SITE_CONFIG.legalName}, is the developer, licensor and seller. BuyAppsOnce is the name of the store. The portfolio includes FreshLedger Pro (accounting), BoardroomHQ (board governance), VolunteerDesk (volunteer scheduling), CrewClock (timeclock), RinkOps (ice arena operations), EstateSafe Pro (estate management), and a handful of others. Every product is one-time-purchase. Every product runs locally or on the customer's own Supabase instance &mdash; we are never in the middle of your data.</p>

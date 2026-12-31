@@ -37,7 +37,7 @@ ${nav()}
 
 <section class="section" style="background:#f6f8fb"><div class="wrap">
   <h2>Built for the buyer who said "no more subscriptions"</h2>
-  <p>FreshLedger Pro is the desktop accounting tool for people who do real bookkeeping &mdash; S-corp owners, bookkeepers, CPAs, landlords, contractors, nonprofits &mdash; and who do not want to pay $30 to $200 a month forever to do it.</p>
+  <p>FreshLedger Pro is the desktop accounting tool for people who do real bookkeeping &mdash; S-corp owners, landlords, contractors, nonprofits &mdash; and who do not want to pay $30 to $200 a month forever to do it.</p>
   <div class="cross-grid">
     ${featuredFor.map(b => `<a class="cross-link" href="/for/${b.slug}">For ${escapeHtml(b.name)}</a>`).join('')}
   </div>

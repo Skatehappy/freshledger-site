@@ -1,5 +1,8 @@
 {
   "cleanUrls": true,
+  "redirects": [
+    { "source": "/for/bookkeepers", "destination": "/accountants", "permanent": false }
+  ],
   "rewrites": [
     { "source": "/vs/:competitor", "destination": "/vs/:competitor/index.html" },
     { "source": "/for/:type", "destination": "/for/:type/index.html" },

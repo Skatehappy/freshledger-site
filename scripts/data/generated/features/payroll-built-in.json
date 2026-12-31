@@ -18,7 +18,7 @@
     },
     {
       "q": "Can it e-file Form 941 and W-2s directly?",
-      "a": "No, and we want to be honest about that. FreshLedger Pro saves Form 941 as a PDF, and it prints W-2 copies for employees and your records. It makes no electronic file for the SSA or the IRS, and W-2 Copy A from FreshLedger is for your records only. You file the 941 yourself, and file W-2s with the SSA through Business Services Online or on official forms."
+      "a": "No, and we want to be honest about that. FreshLedger Pro saves Form 941 as a PDF, and it prints W-2 copies for employees and your records. It makes no electronic file for the IRS, the SSA W-2 file is coming in an update, and W-2 Copy A from FreshLedger is for your records only. You file the 941 yourself, and file W-2s with the SSA through Business Services Online or on official forms."
     },
     {
       "q": "What about state payroll taxes and SUTA?",

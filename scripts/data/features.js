@@ -33,6 +33,6 @@ export const FEATURES = [
     competitorWeakness: "QuickBooks Payroll handles 941 but costs $50-100/month extra" },
   { name: "Multi-Company File Support", slug: "multi-company-files",
     angle: "A separate company file for each business you own or operate, with no per-company fee. Client businesses need their own license.",
-    targetQueries: ["multi company accounting software", "bookkeeper accounting software multiple clients"],
+    targetQueries: ["multi company accounting software"],
     competitorWeakness: "QuickBooks Online charges per company; Xero charges per organization" }
 ];
